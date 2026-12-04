@@ -39,16 +39,16 @@ const breadcrumb = [{ name: nearby, url: directory }, ...(place ? [{ name: title
         <a class="google-maps-btn" href={map}>{directions}</a>
         <figure>
           <img src={place[3]} alt={title} style="width:100%;max-height:28rem;object-fit:contain" />
-          <figcaption><a href={place[5]}>{title}</a></figcaption>
+          <figcaption><a href={place[4]}>{title}</a></figcaption>
         </figure>
         <h2>{about}</h2>
         <p class="about-text">{place[6][languageIndex][1]}</p>
-        {place[4] && <p>{place[4]}</p>}
+        {place[5] && <p>{place[5]}</p>}
         <h2>{info}</h2>
         <dl>
           <dt>{location}</dt><dd>{place[2]}</dd>
           <dt>{startingPoint}</dt><dd><a href={map}>{place[1]}</a></dd>
-          <dt>{hours}</dt><dd><a href={place[5]}>{hoursText}</a></dd>
+          <dt>{hours}</dt><dd><a href={place[4]}>{hoursText}</a></dd>
         </dl>
         <h2>{highlights}</h2>
         <p class="about-text">{place[6][languageIndex][2]}</p>
@@ -56,7 +56,7 @@ const breadcrumb = [{ name: nearby, url: directory }, ...(place ? [{ name: title
         <p><a href={map}>{place[1]} · {place[2]}</a></p>
         <h2>{reviews}</h2>
         <p><a href={map}>{reviews}</a></p>
-        <p><a href={place[5]}>{sources}</a></p>
+        <p><a href={place[4]}>{sources}</a></p>
         <h2>{more}</h2>
       </>
     )}
