@@ -134,6 +134,196 @@ export const places = [
         "Santa Rosa del Conlara"
       ]
     ]
+  ],
+  [
+    "capilla-del-rosario",
+    "Capilla Histórica Nuestra Señora del Rosario",
+    "Plaza Marqués de Sobremonte, Villa de Merlo, San Luis",
+    "https://visitarsanluis.com/storage/app/uploads/public/636/98d/16d/thumb_5758_934_518_0_0_crop.webp",
+    "https://visitarsanluis.com/localidad/villa-de-merlo/capilla-nuestra-senora-del-rosario",
+    null,
+    [
+      [
+        "Adobe y vigas de algarrobo frente a la plaza fundacional",
+        "La capilla ya figuraba en un inventario de 1751, antes de la fundación de Merlo, y fue declarada Monumento Histórico Nacional en 1961. La nave es pequeña y los gruesos muros de adobe sostienen vigas de algarrobo.",
+        "Desde la vereda de la plaza encuadrá la fachada; después buscá la galería lateral sur y su campanario. Si hay un oficio, dejá la visita interior para otro momento.",
+        "",
+        "Llegá a pie a la Plaza Marqués de Sobremonte y buscá la capilla histórica frente a ella. Después seguí a la Casa del Poeta, a unas cuatro cuadras."
+      ],
+      [
+        "Adobe walls and carob beams across from Merlo’s founding square",
+        "The chapel appears in a 1751 inventory, before Merlo was founded, and became a National Historic Monument in 1961. Thick adobe walls support carob beams over its small nave.",
+        "Frame the façade from the pavement by the square, then look along the south gallery toward the bell tower. If a service is underway, come back for the interior.",
+        "",
+        "Walk to Plaza Marqués de Sobremonte and look for the historic chapel facing it. Continue about four blocks to the poet’s house."
+      ],
+      [
+        "从建城广场看土坯墙和角豆木梁",
+        "小堂在 1751 年的清册上已有记载，早于梅尔洛建城，1961 年被列为国家历史古迹。厚重的土坯墙托着小堂中殿上方的角豆木梁。",
+        "从广场一侧的人行道拍正立面，再沿南侧廊道看钟楼。遇到礼拜时，可改在其他时间进堂。",
+        "",
+        "步行到索夫雷蒙特侯爵广场，历史小堂就在广场对面。参观后步行约四个街区，可到诗人故居。"
+      ],
+      [
+        "Adobe e travi di carrubo davanti alla piazza storica",
+        "La cappella compare in un inventario del 1751, prima della fondazione di Merlo, ed è Monumento storico nazionale dal 1961. Le spesse pareti di adobe reggono le travi di carrubo sopra la piccola navata.",
+        "Inquadra la facciata dal marciapiede della piazza e poi cerca il portico sud e il campanile. Se è in corso una funzione, torna più tardi per visitare l’interno.",
+        "",
+        "Raggiungi a piedi Plaza Marqués de Sobremonte e cerca la cappella storica di fronte alla piazza. La Casa del Poeta è a circa quattro isolati."
+      ]
+    ]
+  ],
+  [
+    "casa-del-poeta-aguero",
+    "Casa del Poeta Antonio Esteban Agüero",
+    "Poeta Agüero 380, Villa de Merlo, San Luis",
+    "https://agenciasanluis.com/wp-content/uploads/2025/04/CASA-DEL-POETA-9.jpg",
+    "https://villademerlo.tur.ar/casa-del-poeta-aguero/",
+    null,
+    [
+      [
+        "Manuscritos, muebles y patios en la casa del poeta",
+        "La vivienda de arquitectura colonial conserva muebles, fotografías y algunos escritos originales de Antonio Esteban Agüero. En 1992 fue declarada patrimonio cultural provincial y hoy funciona como museo y espacio cultural.",
+        "Leé primero los textos de sala y después mirá los objetos domésticos para ubicar al poeta en su vida cotidiana. En el patio, aprovechá el contraste entre los corredores y el espacio abierto.",
+        "",
+        "Desde la plaza fundacional, caminá unas cuatro cuadras hasta Poeta Agüero 380. Usá la ficha del centro cultural para consultar la agenda antes de salir."
+      ],
+      [
+        "Manuscripts, furniture and courtyards at the poet’s house",
+        "This colonial-style home preserves furniture, photographs and some original writing by Antonio Esteban Agüero. It was designated provincial cultural heritage in 1992 and now serves as a museum and cultural venue.",
+        "Read the gallery texts before looking at the household objects for a sense of the poet’s daily life. In the courtyard, look at how the covered passages frame the open space.",
+        "",
+        "Walk about four blocks from the founding square to Poeta Agüero 380. Check the cultural centre’s listing for events before you go."
+      ],
+      [
+        "在诗人故居看手稿、家具与庭院",
+        "这座殖民时期风格的住宅保存了安东尼奥·埃斯特班·阿圭罗的家具、照片和部分手稿。建筑于 1992 年列入省级文化遗产，现在是博物馆兼文化空间。",
+        "先读展厅说明，再看生活用品，顺着陈列了解诗人的日常。到了庭院，留意有顶走廊如何围合露天空间。",
+        "",
+        "从建城广场步行约四个街区，抵达 Poeta Agüero 380。出发前可通过文化中心页面查看活动安排。"
+      ],
+      [
+        "Manoscritti, arredi e cortili nella casa del poeta",
+        "La casa in stile coloniale conserva mobili, fotografie e alcuni scritti originali di Antonio Esteban Agüero. Patrimonio culturale provinciale dal 1992, oggi è un museo e uno spazio culturale.",
+        "Leggi prima i pannelli, poi osserva gli oggetti domestici per conoscere la vita quotidiana del poeta. Nel cortile guarda come i portici incorniciano lo spazio aperto.",
+        "",
+        "Dalla piazza storica cammina per circa quattro isolati fino a Poeta Agüero 380. Prima di uscire, consulta la scheda del centro culturale per gli eventi."
+      ]
+    ]
+  ],
+  [
+    "casa-museo-palmira-scrosoppi",
+    "Casa Museo Palmira Scrosoppi",
+    "Av. del Sol 676, Villa de Merlo, San Luis",
+    "https://agenciasanluis.com/wp-content/uploads/2026/01/PALMIRA-SCROSOPPI-2.jpg",
+    "https://villademerlo.gob.ar/mi-ciudad/turismo-y-cultura/index.php",
+    "Municipalidad de Villa de Merlo · Cultura",
+    [
+      [
+        "Pintura local y muestras colectivas en la antigua casa de Palmira",
+        "Palmira Scrosoppi enseñó dibujo en Merlo y su casa fue lugar de encuentro de artistas. La sede cultural municipal tiene tres salas y una programación que incluye pintura, fotografía, escultura y talleres.",
+        "Recorré las salas en el orden de la muestra y compará cómo distintos artistas representan las sierras. Consultá al personal antes de fotografiar las obras.",
+        "",
+        "Buscá Av. del Sol 676, cerca de La Luna. Si preferís una segunda parada después de la plaza y la Casa del Poeta, recorré la avenida a pie y dejá tiempo para la muestra."
+      ],
+      [
+        "Local painting and group exhibitions in Palmira’s former home",
+        "Palmira Scrosoppi taught drawing in Merlo, and her home became a meeting place for artists. The municipal cultural venue has three galleries and a programme of painting, photography, sculpture and workshops.",
+        "Follow the exhibition through the galleries and compare how artists depict the hills. Ask staff before photographing artwork.",
+        "",
+        "Head to Av. del Sol 676 near La Luna. If you’re continuing from the square and poet’s house, walk along the avenue and leave time for the exhibition."
+      ],
+      [
+        "在帕尔米拉旧居看本地绘画和联展",
+        "帕尔米拉·斯克罗索皮曾在梅尔洛教授素描，她的家也是当地艺术家的聚会处。市立文化场馆设有三间展厅，举办绘画、摄影、雕塑展览和工作坊。",
+        "按当期展览的顺序走，比较不同艺术家笔下的山峦。拍摄作品前先问馆员。",
+        "",
+        "到太阳大道 676 号，在 La Luna 附近。从广场和诗人故居继续游览时，可沿大道步行，并给展览预留时间。"
+      ],
+      [
+        "Pittura locale e mostre collettive nell’antica casa di Palmira",
+        "Palmira Scrosoppi insegnò disegno a Merlo e la sua casa fu un punto d’incontro per gli artisti. Il centro culturale comunale ha tre sale e ospita pittura, fotografia, scultura e laboratori.",
+        "Segui l’ordine della mostra e confronta il modo in cui gli artisti rappresentano le sierras. Chiedi al personale prima di fotografare le opere.",
+        "",
+        "Cerca Av. del Sol 676, vicino a La Luna. Se arrivi dalla piazza e dalla Casa del Poeta, percorri il viale a piedi e lascia tempo per la mostra."
+      ]
+    ]
+  ],
+  [
+    "balneario-el-talar",
+    "Balneario El Talar",
+    "Arroyo Los Molles, Los Molles, San Luis",
+    "https://losmolles.gob.ar/wp-content/uploads/2025/06/eltalarfondo-1024x512.jpg",
+    "https://losmolles.gob.ar/camping-el-talar/",
+    null,
+    [
+      [
+        "Piletas y camping junto al arroyo Los Molles",
+        "El complejo ocupa un predio arbolado al pie de las Comechingones. La municipalidad describe zonas de carpas, mesas, asadores, sanitarios y tres piletas, una de ellas con rampa de acceso.",
+        "Empezá por el sector de las piletas y seguí hacia el arroyo para una vista del predio y la sierra. Si querés hacer Siete Saltos, preguntá en el complejo por el servicio de guías y planificá la excursión aparte.",
+        "",
+        "Desde Villa de Merlo, bajá por la Ruta Provincial 1 hacia Los Molles y seguí la navegación hasta el complejo junto al arroyo. Para continuar al dique, retomá la ruta hacia Cortaderas."
+      ],
+      [
+        "Pools and camping beside Los Molles stream",
+        "The complex sits on wooded grounds at the foot of the Comechingones. The municipality lists tent pitches, tables, grills, toilets and three pools, one with an access ramp.",
+        "Start by the pools and continue to the stream for a view of the grounds and the hills. For Siete Saltos, ask about the guide service at the complex and plan that hike separately.",
+        "",
+        "From Villa de Merlo take Provincial Route 1 south toward Los Molles, then follow directions to the streamside complex. Rejoin the road toward Cortaderas for the dam."
+      ],
+      [
+        "洛斯莫列斯溪旁的泳池和营地",
+        "浴场位于科梅钦戈内斯山脚的林地。市政府列出的设施包括帐篷区、桌椅、烤炉、卫生间和三座泳池，其中一座有入水坡道。",
+        "先看泳池区，再沿开放区域走到溪边，将林地和山坡一起取景。想去七瀑布，可在浴场咨询向导服务，并单独安排徒步时间。",
+        "",
+        "从梅尔洛沿 1 号省道向南到洛斯莫列斯，再按地图前往溪边的浴场。下一站去水坝时，回到省道继续往科尔塔德拉斯。"
+      ],
+      [
+        "Piscine e campeggio lungo il torrente Los Molles",
+        "Il complesso sorge in un’area alberata ai piedi delle Comechingones. Il comune elenca piazzole per tende, tavoli, barbecue, servizi igienici e tre piscine, una con rampa di accesso.",
+        "Inizia dalle piscine e raggiungi il torrente per una vista sul complesso e sui rilievi. Per i Siete Saltos, chiedi del servizio guide e programma l’escursione a parte.",
+        "",
+        "Da Villa de Merlo prendi la provinciale 1 verso Los Molles e segui le indicazioni per il complesso sul torrente. Per la diga torna sulla provinciale verso Cortaderas."
+      ]
+    ]
+  ],
+  [
+    "dique-piscu-yaco",
+    "Dique Piscu Yaco",
+    "Acceso desde RP 1 km 25,5, Cortaderas, San Luis",
+    "https://agenciasanluis.com/wp-content/uploads/2018/01/Dique-Piscu-Yaco-630x473.jpg",
+    "https://agenciasanluis.com/2024/12/07/1009383-dique-piscu-yaco-un-espejo-de-agua-en-un-imponente-entorno-natural/",
+    "San Luis Agua",
+    [
+      [
+        "Playas serranas y el embalse de Cortaderas",
+        "El embalse se inauguró en 2010 y se alimenta del arroyo La Sepultura. Su nombre significa «aguada de pájaros» y homenajea a Antonio Esteban Agüero. San Luis Agua mantiene la infraestructura del dique.",
+        "Desde el sector de playa, enmarcá el agua entre la orilla y la sierra. Para baño recreativo, usá el sector delimitado y seguí la señalización del día.",
+        "",
+        "Tomá la Ruta Provincial 1 hacia Cortaderas. En el km 25,5 doblá por el acceso asfaltado al dique, de unos dos kilómetros. Es una continuación natural después de El Talar."
+      ],
+      [
+        "Reservoir beaches below the hills of Cortaderas",
+        "The reservoir opened in 2010 and is fed by La Sepultura stream. Its name means ‘watering place for birds’ and honours Antonio Esteban Agüero. San Luis Agua maintains the dam infrastructure.",
+        "From the beach, frame the water between the shoreline and the hills. For swimming, use the marked area and follow the posted signs.",
+        "",
+        "Take Provincial Route 1 toward Cortaderas. At kilometre 25.5 turn onto the paved dam approach, about two kilometres long. This follows naturally after a stop at El Talar."
+      ],
+      [
+        "科尔塔德拉斯水库的山间沙滩",
+        "水库于 2010 年启用，由拉塞普尔图拉溪供水。Piscu Yaco 意为「鸟儿的饮水处」，名称向诗人阿圭罗致敬。大坝设施由 San Luis Agua 维护。",
+        "从沙滩取景，让近处岸线和远处山坡框住水面。下水请走划定区域，并留意当天标识。",
+        "",
+        "沿 1 号省道往科尔塔德拉斯，在 25.5 公里处转入通往水坝的柏油支路，约两公里抵达。可安排在埃尔塔拉尔浴场之后。"
+      ],
+      [
+        "Spiagge e bacino ai piedi dei rilievi di Cortaderas",
+        "Il bacino, inaugurato nel 2010, è alimentato dal torrente La Sepultura. Il nome significa «abbeveratoio degli uccelli» e omaggia Antonio Esteban Agüero. San Luis Agua cura la manutenzione delle infrastrutture della diga.",
+        "Dalla spiaggia inquadra l’acqua tra la riva e la sierra. Per fare il bagno, resta nella zona delimitata e segui la segnaletica del giorno.",
+        "",
+        "Prendi la provinciale 1 verso Cortaderas. Al km 25,5 svolta sull’accesso asfaltato alla diga, lungo circa due chilometri. È una tappa comoda dopo El Talar."
+      ]
+    ]
   ]
 ] as const;
 export const labels = {
@@ -195,3 +385,107 @@ export const labels = {
   ]
 } as const;
 
+
+export const nearbyRoutes = [
+  [
+    "centro-historico",
+    [
+      "capilla-del-rosario",
+      "casa-del-poeta-aguero",
+      "casa-museo-palmira-scrosoppi"
+    ],
+    [
+      [
+        "Centro histórico a pie",
+        "Empezá en la plaza fundacional, seguí a la Casa del Poeta y terminá en la avenida del Sol."
+      ],
+      [
+        "Old town on foot",
+        "Start at the founding square, walk to the poet’s house and finish on Avenida del Sol."
+      ],
+      [
+        "老城步行",
+        "从建城广场出发，步行到诗人故居，最后沿太阳大道参观帕尔米拉故居。"
+      ],
+      [
+        "Centro storico a piedi",
+        "Parti dalla piazza storica, passa dalla Casa del Poeta e termina su Avenida del Sol."
+      ]
+    ]
+  ],
+  [
+    "piedra-blanca",
+    [
+      "museo-lolma",
+      "viejo-molino"
+    ],
+    [
+      [
+        "Piedra Blanca",
+        "Visitá el museo y reservá tiempo para caminar junto al arroyo en El Viejo Molino."
+      ],
+      [
+        "Piedra Blanca",
+        "Visit the museum and allow time for a streamside walk in El Viejo Molino."
+      ],
+      [
+        "彼德拉布兰卡",
+        "先参观洛尔马博物馆，再到旧磨坊保护区沿溪散步。"
+      ],
+      [
+        "Piedra Blanca",
+        "Visita il museo e dedica del tempo alla passeggiata lungo il torrente a El Viejo Molino."
+      ]
+    ]
+  ],
+  [
+    "corredor-sur",
+    [
+      "balneario-el-talar",
+      "dique-piscu-yaco"
+    ],
+    [
+      [
+        "Comechingones sur en auto",
+        "Tomá la RP 1 hacia Los Molles y seguí a Cortaderas para visitar el dique."
+      ],
+      [
+        "Southern Comechingones by car",
+        "Take Provincial Route 1 to Los Molles, then continue to Cortaderas for the dam."
+      ],
+      [
+        "科梅钦戈内斯南线自驾",
+        "沿 1 号省道先到洛斯莫列斯的埃尔塔拉尔浴场，再开往科尔塔德拉斯水坝。"
+      ],
+      [
+        "Comechingones meridionali in auto",
+        "Prendi la provinciale 1 verso Los Molles e prosegui per Cortaderas e la diga."
+      ]
+    ]
+  ],
+  [
+    "otras-excursiones",
+    [
+      "mogote-bayo",
+      "bajo-de-veliz"
+    ],
+    [
+      [
+        "Otras excursiones desde Merlo",
+        "Elegí una caminata en Rincón del Este o una salida hacia Santa Rosa del Conlara."
+      ],
+      [
+        "Other trips from Merlo",
+        "Choose a hike in Rincón del Este or a trip toward Santa Rosa del Conlara."
+      ],
+      [
+        "从梅尔洛出发的其他行程",
+        "可在林孔德尔埃斯特徒步，也可单独安排圣罗莎德尔孔拉拉方向的行程。"
+      ],
+      [
+        "Altre escursioni da Merlo",
+        "Scegli un sentiero a Rincón del Este o un’escursione verso Santa Rosa del Conlara."
+      ]
+    ]
+  ]
+] as const;
