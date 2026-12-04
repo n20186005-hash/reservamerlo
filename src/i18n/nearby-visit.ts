@@ -1,0 +1,1003 @@
+export const visitDetails = {
+  "viejo-molino": [
+    [
+      "Desde Piedra Blanca Arriba, seguí el sendero sombreado hasta el arroyo y regresá por el mismo acceso.",
+      "¿Qué queda del antiguo molino?",
+      "Buscá sus cimientos en el recorrido, sin entrar en zonas cerradas."
+    ],
+    [
+      "Enter from Piedra Blanca Arriba, follow the shaded trail to the stream and return by the same entrance.",
+      "What remains of the old mill?",
+      "Look for its foundations along the trail and stay out of closed areas."
+    ],
+    [
+      "从彼德拉布兰卡上区沿林荫步道走到溪边，再原路返回。",
+      "旧磨坊还留下什么？",
+      "沿步道找旧磨坊的地基，留在开放区域。"
+    ],
+    [
+      "Entra da Piedra Blanca Arriba, segui il sentiero ombreggiato fino al torrente e torna dallo stesso accesso.",
+      "Cosa resta del vecchio mulino?",
+      "Cerca le fondamenta dal sentiero, rispettando le chiusure."
+    ]
+  ],
+  "museo-lolma": [
+    [
+      "Empezá por las fotos familiares, compará radios y vajilla antiguas, y terminá junto a los restos fósiles.",
+      "¿De dónde proceden los restos de gliptodonte?",
+      "Fueron hallados en la zona de Pasos Malos."
+    ],
+    [
+      "Start with family photographs, compare the old radios and tableware, then finish at the fossils.",
+      "Where did the glyptodont remains come from?",
+      "They were found in the Pasos Malos area."
+    ],
+    [
+      "先看家庭老照片，再比较旧收音机和餐具，最后看化石。",
+      "雕齿兽遗骸在哪里出土？",
+      "在帕索斯马洛斯一带。"
+    ],
+    [
+      "Inizia dalle foto di famiglia, confronta radio e stoviglie d’epoca e termina con i fossili.",
+      "Da dove provengono i resti del gliptodonte?",
+      "Dalla zona di Pasos Malos."
+    ]
+  ],
+  "mogote-bayo": [
+    [
+      "En el acceso elegí un recorrido según el tiempo disponible y preguntá por la hora límite de salida.",
+      "¿Cambia la duración según el sendero?",
+      "Sí, Turismo de Merlo describe opciones de unos 40 minutos, una hora y tres horas ida y vuelta."
+    ],
+    [
+      "Choose a trail at the entrance based on the time you have and ask about the last departure.",
+      "Do the trails take different amounts of time?",
+      "Merlo Tourism lists round trips of roughly 40 minutes, one hour and three hours."
+    ],
+    [
+      "在入口按时间选步道，并询问最晚出发时间。",
+      "三条步道耗时一样吗？",
+      "旅游局列出的往返时间约为 40 分钟、1 小时和 3 小时。"
+    ],
+    [
+      "All’ingresso scegli in base al tempo disponibile e chiedi l’ultima partenza.",
+      "I sentieri hanno durate diverse?",
+      "Turismo di Merlo indica percorsi di circa 40 minuti, un’ora e tre ore tra andata e ritorno."
+    ]
+  ],
+  "bajo-de-veliz": [
+    [
+      "Empezá por el acceso del parque y usá el cauce como referencia para observar las capas de roca.",
+      "¿Puedo llevarme un fósil?",
+      "Dejalo en su lugar y avisá al personal si ves una pieza expuesta."
+    ],
+    [
+      "Start at the park entrance and use the streambed as a reference for looking at rock layers.",
+      "Can I take a fossil home?",
+      "Leave it where it is and tell staff if you spot an exposed specimen."
+    ],
+    [
+      "从公园入口出发，借溪床位置观察岩层。",
+      "可以带走化石吗？",
+      "请留在原处，发现裸露化石可告知工作人员。"
+    ],
+    [
+      "Parti dall’ingresso del parco e usa il torrente come riferimento per osservare gli strati rocciosi.",
+      "Posso portare via un fossile?",
+      "Lascialo sul posto e avvisa il personale se ne vedi uno esposto."
+    ]
+  ],
+  "capilla-del-rosario": [
+    [
+      "Mirá la relación con la plaza, acercate a la fachada y recorré el lateral sur hacia el campanario.",
+      "¿Qué material distingue el edificio?",
+      "Muros gruesos de adobe y vigas de algarrobo."
+    ],
+    [
+      "Look across the square, approach the façade and follow the south side toward the bell tower.",
+      "Which materials distinguish the chapel?",
+      "Thick adobe walls and carob beams."
+    ],
+    [
+      "先在广场看小堂的整体位置，再到正面和南侧钟楼。",
+      "哪些材料最值得看？",
+      "厚土坯墙与角豆木梁。"
+    ],
+    [
+      "Guarda la cappella dalla piazza, avvicinati alla facciata e segui il lato sud verso il campanile.",
+      "Quali materiali la caratterizzano?",
+      "Spessi muri di adobe e travi di carrubo."
+    ]
+  ],
+  "casa-del-poeta-aguero": [
+    [
+      "Recorré las salas de la vivienda antes de salir a los corredores del patio.",
+      "¿Qué conviene ver primero?",
+      "Los escritos y fotografías dan contexto a los muebles y objetos domésticos."
+    ],
+    [
+      "Visit the rooms before stepping out to the courtyard passages.",
+      "What should I see first?",
+      "The manuscripts and photographs give context to the furniture and household objects."
+    ],
+    [
+      "先走住宅展厅，再到庭院走廊。",
+      "优先看什么？",
+      "先看手稿和照片，再看家具和生活物品，就更容易理解陈列。"
+    ],
+    [
+      "Visita le stanze prima di uscire nei portici del cortile.",
+      "Da dove conviene iniziare?",
+      "Manoscritti e fotografie aiutano a capire arredi e oggetti domestici."
+    ]
+  ],
+  "casa-museo-palmira-scrosoppi": [
+    [
+      "Desde la avenida del Sol, entrá al museo y seguí el orden de la exposición.",
+      "¿La muestra siempre es la misma?",
+      "La sede programa muestras colectivas y talleres, así que mirá la cartelera antes de salir."
+    ],
+    [
+      "Enter from Avenida del Sol and follow the exhibition order.",
+      "Is the display always the same?",
+      "The venue schedules group shows and workshops, so check the programme before leaving."
+    ],
+    [
+      "从太阳大道进馆，按当期展览的顺序走。",
+      "展品一直一样吗？",
+      "馆内安排联展与工作坊，出门前可先查看活动表。"
+    ],
+    [
+      "Entra da Avenida del Sol e segui l’ordine della mostra.",
+      "L’esposizione è sempre la stessa?",
+      "La sede programma mostre collettive e laboratori: consulta il calendario."
+    ]
+  ],
+  "balneario-el-talar": [
+    [
+      "Ubicá las piletas al llegar, buscá un lugar de descanso y acercate por el sector habilitado al arroyo.",
+      "¿Hay una pileta con acceso por rampa?",
+      "La ficha municipal incluye una; preguntá al llegar por el acceso del día."
+    ],
+    [
+      "Locate the pools on arrival, choose a place to rest, then approach the stream through the designated area.",
+      "Is there a pool with ramp access?",
+      "The municipal listing includes one; ask about access on arrival."
+    ],
+    [
+      "抵达后先找泳池和休息区，再走开放通道到溪边。",
+      "有带坡道的泳池吗？",
+      "市政府列出一座，入场时可问当天的开放情况。"
+    ],
+    [
+      "Individua le piscine, scegli dove sostare e raggiungi il torrente dall’area aperta al pubblico.",
+      "C’è una piscina con rampa?",
+      "La scheda comunale ne indica una; chiedi all’arrivo."
+    ]
+  ],
+  "dique-piscu-yaco": [
+    [
+      "Desde el acceso seguí hacia las playas y buscá una vista de la ribera con la sierra al fondo.",
+      "¿Dónde conviene bañarse?",
+      "Únicamente en el sector delimitado cuando esté habilitado."
+    ],
+    [
+      "Follow the approach to the beaches and look for a view with the hills behind the shoreline.",
+      "Where should I swim?",
+      "Use the marked area when it is open for swimming."
+    ],
+    [
+      "从入口往沙滩走，在岸边找能带入远山的位置。",
+      "哪里可以下水？",
+      "只在开放时进入现场划定的游泳区。"
+    ],
+    [
+      "Dall’accesso raggiungi le spiagge e cerca un punto con i monti dietro la riva.",
+      "Dove ci si può bagnare?",
+      "Nell’area delimitata quando è aperta."
+    ]
+  ],
+  "plaza-sobremonte": [
+    [
+      "Empezá por el aljibe, buscá el mástil y cruzá hacia el frente de la capilla.",
+      "¿Qué detalles protege la ordenanza municipal?",
+      "Incluye el aljibe, el busto de San Martín y las farolas de estilo colonial."
+    ],
+    [
+      "Start at the cistern, look for the flagpole and cross toward the chapel frontage.",
+      "Which details does the municipal ordinance protect?",
+      "They include the cistern, the San Martín bust and the colonial-style lamps."
+    ],
+    [
+      "从旧水井走到旗杆，再往小堂正面。",
+      "市政条例保护哪些细节？",
+      "包括旧水井、圣马丁半身像和殖民风格路灯。"
+    ],
+    [
+      "Parti dalla cisterna, cerca l’asta della bandiera e attraversa verso la cappella.",
+      "Quali dettagli tutela l’ordinanza comunale?",
+      "Tra questi, la cisterna, il busto di San Martín e i lampioni in stile coloniale."
+    ]
+  ],
+  "museo-kurteff": [
+    [
+      "Recorré las vitrinas desde las piezas más pequeñas hasta las esculturas de mayor formato.",
+      "¿Dónde se nota el trabajo del metal?",
+      "Mirá bordes, uniones y cambios entre superficies pulidas y rugosas."
+    ],
+    [
+      "Move from the smaller works in the cases to the larger sculptures.",
+      "Where can I see how the metal was worked?",
+      "Look at edges, joints and transitions between polished and rough surfaces."
+    ],
+    [
+      "从展柜里的小件看到大件雕塑。",
+      "怎样辨认金属加工手法？",
+      "看边缘、接缝以及抛光面与粗糙面的过渡。"
+    ],
+    [
+      "Passa dai pezzi piccoli nelle vetrine alle sculture più grandi.",
+      "Dove si vede la lavorazione del metallo?",
+      "Osserva bordi, giunzioni e passaggi tra superfici levigate e ruvide."
+    ]
+  ],
+  "casa-del-bicentenario": [
+    [
+      "Pasá primero por la entrada de la sede para ubicar la cartelera y luego seguí al arroyo de El Viejo Molino.",
+      "¿Puedo contar con una exposición permanente?",
+      "Planificá según la agenda municipal de muestras y talleres."
+    ],
+    [
+      "Stop at the venue entrance for its programme and then continue to the stream at El Viejo Molino.",
+      "Can I count on a permanent exhibition?",
+      "Plan around the municipality’s exhibition and workshop schedule."
+    ],
+    [
+      "先到场馆入口看活动表，再去旧磨坊保护区溪边散步。",
+      "这里有固定展览吗？",
+      "按市政府公布的展览和工作坊日程安排参观。"
+    ],
+    [
+      "Passa prima all’ingresso per il programma e poi prosegui al torrente di El Viejo Molino.",
+      "C’è una mostra permanente?",
+      "Organizza la visita secondo il calendario comunale di mostre e laboratori."
+    ]
+  ],
+  "algarrobo-abuelo": [
+    [
+      "Rodeá el árbol por el perímetro habilitado y buscá el ángulo que separa las ramas bajas del fondo.",
+      "¿Cómo se relaciona con el paseo literario?",
+      "La Casa del Poeta permite completar la historia de Agüero después de ver el árbol."
+    ],
+    [
+      "Circle the tree along the designated perimeter and look for a view that separates the low branches from the background.",
+      "How does it fit the literary route?",
+      "Visit the poet’s house afterward to complete the Agüero story."
+    ],
+    [
+      "沿开放的外围绕树，找能把低垂枝条与背景分开的角度。",
+      "它和文学路线有什么关系？",
+      "看完古树可到诗人故居，继续了解阿圭罗的故事。"
+    ],
+    [
+      "Gira attorno all’albero lungo il perimetro consentito e cerca un’inquadratura che stacchi i rami bassi dallo sfondo.",
+      "Come si collega all’itinerario letterario?",
+      "Prosegui alla Casa del Poeta per approfondire la storia di Agüero."
+    ]
+  ],
+  "mirador-del-sol": [
+    [
+      "Desde el acceso avanzá al punto de observación y orientate con el trazado urbano abajo.",
+      "¿Es la misma parada que el Filo Serrano?",
+      "El mirador está antes, en un punto más bajo de la RP 5."
+    ],
+    [
+      "Walk from the entrance to the viewing area and orient yourself by the town below.",
+      "Is this the same stop as Filo Serrano?",
+      "The viewpoint comes earlier, lower down on RP 5."
+    ],
+    [
+      "从入口走到观景区，用山脚下的街道辨认方向。",
+      "这里就是山脊观景区吗？",
+      "太阳观景台在 5 号省道较低的一段，上山时先经过这里。"
+    ],
+    [
+      "Dall’accesso raggiungi il punto panoramico e orientati con l’abitato sottostante.",
+      "È la stessa sosta del Filo Serrano?",
+      "Il belvedere viene prima, più in basso sulla RP 5."
+    ]
+  ],
+  "filo-serrano": [
+    [
+      "En la cima, recorré las áreas habilitadas y compará los horizontes de ambos lados de la sierra.",
+      "¿Vale la pena llevar abrigo?",
+      "Sí, es una parada expuesta; llevá una capa cortaviento."
+    ],
+    [
+      "At the top, move between the marked viewing areas and compare the horizons on either side of the ridge.",
+      "Should I bring a jacket?",
+      "The stop is exposed, so bring a windproof layer."
+    ],
+    [
+      "到山顶后在开放观景区比较山脊两侧的天际线。",
+      "需要带外套吗？",
+      "山顶无遮蔽，带一件防风外套。"
+    ],
+    [
+      "In cima percorri le zone consentite e confronta gli orizzonti sui due lati della sierra.",
+      "Serve una giacca?",
+      "Il luogo è esposto: porta uno strato antivento."
+    ]
+  ],
+  "balneario-rincon": [
+    [
+      "Localizá primero la zona de asadores bajo los árboles y luego mirá la pileta desde el sector habilitado.",
+      "¿Qué arroyo alimenta la pileta?",
+      "El Juan Pérez."
+    ],
+    [
+      "Find the grills under the trees first, then look at the pool from the designated area.",
+      "Which stream feeds the pool?",
+      "Juan Pérez stream."
+    ],
+    [
+      "先找树荫下的烤炉区，再从开放地带看泳池。",
+      "哪条溪为泳池供水？",
+      "胡安·佩雷斯溪。"
+    ],
+    [
+      "Individua prima i barbecue all’ombra, poi osserva la piscina dalla zona consentita.",
+      "Quale torrente alimenta la piscina?",
+      "Il Juan Pérez."
+    ]
+  ],
+  "arroyo-pasos-malos": [
+    [
+      "Desde el final del tramo asfaltado, elegí una orilla estable para observar el cauce.",
+      "¿Hace falta subir a la cascada para ver el arroyo?",
+      "El sector del arroyo es una parada propia; el salto queda aguas arriba y requiere otra caminata."
+    ],
+    [
+      "From the end of the pavement, choose a firm bank to observe the stream.",
+      "Do I need to hike to see the water?",
+      "The stream is its own stop; the waterfall lies upstream and takes a separate hike."
+    ],
+    [
+      "从柏油路末端找稳固的岸边观察水流。",
+      "必须去瀑布才能看到溪吗？",
+      "溪边本身就可停留，瀑布在上游，要另走一段。"
+    ],
+    [
+      "Dalla fine dell’asfalto scegli una riva stabile.",
+      "Serve salire alla cascata per vedere il torrente?",
+      "Il torrente è una tappa autonoma; la cascata è a monte e richiede un’altra camminata."
+    ]
+  ],
+  "cascada-olvidada": [
+    [
+      "Confirmá el punto de encuentro en Pasos Malos y seguí el recorrido que indique el guía hasta la poza.",
+      "¿Puedo ir directamente en auto?",
+      "El acceso por carretera termina en el sector bajo; la cascada se alcanza a pie."
+    ],
+    [
+      "Confirm your meeting point in Pasos Malos and follow the guide’s route to the pool.",
+      "Can I drive directly to the falls?",
+      "The road reaches the lower area; the waterfall is reached on foot."
+    ],
+    [
+      "先确认在帕索斯马洛斯哪里会合，再随向导走到水潭。",
+      "可以开车直达吗？",
+      "公路只到下方区域，瀑布须步行抵达。"
+    ],
+    [
+      "Conferma il ritrovo a Pasos Malos e segui l’itinerario della guida fino alla pozza.",
+      "Posso arrivare in auto sotto la cascata?",
+      "La strada arriva alla zona bassa; si prosegue a piedi."
+    ]
+  ],
+  "cascada-esmeralda": [
+    [
+      "Empezá en el acceso a Villa Elena, seguí la señalización y observá la poza antes de regresar.",
+      "¿Chorro Chico es otra cascada?",
+      "Es el otro nombre de la Cascada Esmeralda."
+    ],
+    [
+      "Start at the Villa Elena entrance, follow the trail signs and pause at the pool before returning.",
+      "Is Chorro Chico a separate waterfall?",
+      "It is another name for Cascada Esmeralda."
+    ],
+    [
+      "从比利亚埃莱娜入口沿标识走，在水潭前停一停再返回。",
+      "Chorro Chico 是另一座瀑布吗？",
+      "它是翡翠瀑布的别名。"
+    ],
+    [
+      "Parti dall’accesso di Villa Elena, segui i cartelli e fermati alla pozza prima di tornare.",
+      "Chorro Chico è un’altra cascata?",
+      "È un altro nome della Cascada Esmeralda."
+    ]
+  ],
+  "chorro-san-ignacio": [
+    [
+      "Dejá el vehículo en el sector del complejo y caminá hacia la sierra por el sendero junto al arroyo.",
+      "¿Cuál es la última parte del acceso?",
+      "Desde el fin del asfalto hay un tramo a pie antes de ver la caída."
+    ],
+    [
+      "Leave the vehicle at the complex and walk uphill on the streamside trail.",
+      "What is the final part of the approach?",
+      "From the end of the pavement there is a walk before reaching the falls."
+    ],
+    [
+      "车辆停在旅游区，再沿溪边步道往山里走。",
+      "最后一段怎样到达？",
+      "柏油路结束后还要步行一段才见瀑布。"
+    ],
+    [
+      "Lascia il veicolo presso il complesso e prosegui sul sentiero lungo il torrente.",
+      "Com’è l’ultimo tratto?",
+      "Dalla fine dell’asfalto si cammina prima di arrivare alla cascata."
+    ]
+  ],
+  "monasterio-de-belen": [
+    [
+      "Seguí el acceso público, visitá la capilla y fijate si está abierto el espacio de artesanía.",
+      "¿Qué zonas se recorren?",
+      "La capilla y el espacio indicado para visitantes, respetando la clausura."
+    ],
+    [
+      "Follow the public approach, visit the chapel and see whether the craft area is open.",
+      "Which areas can I visit?",
+      "Use the chapel and designated visitor area, respecting the enclosure."
+    ],
+    [
+      "沿公共入口去小堂，再看手工艺区当天是否开放。",
+      "可以走哪些区域？",
+      "只走小堂和标明供访客使用的区域，务必尊重隐修空间。"
+    ],
+    [
+      "Segui l’accesso pubblico, visita la cappella e verifica se l’area dell’artigianato è aperta.",
+      "Quali aree si visitano?",
+      "La cappella e gli spazi indicati per i visitatori, rispettando la clausura."
+    ]
+  ],
+  "capilla-sagrada-familia": [
+    [
+      "Mirá la fachada desde afuera antes de acercarte a la puerta.",
+      "¿Cuándo se celebra la fiesta patronal?",
+      "La ficha turística la sitúa el primer domingo después de Navidad."
+    ],
+    [
+      "View the façade from outside before approaching the door.",
+      "When is the patronal feast?",
+      "The tourism listing places it on the first Sunday after Christmas."
+    ],
+    [
+      "从外面看正立面，再走到门前。",
+      "主保节何时举行？",
+      "旅游局资料列为圣诞节后的第一个星期日。"
+    ],
+    [
+      "Osserva la facciata dall’esterno prima di avvicinarti alla porta.",
+      "Quando si celebra la festa patronale?",
+      "La scheda turistica indica la prima domenica dopo Natale."
+    ]
+  ],
+  "reloj-solar-ojo-del-tiempo": [
+    [
+      "Rodeá el monumento para ver la escala y la posición de la sombra desde lados distintos.",
+      "¿Cuándo se aprecia su funcionamiento?",
+      "Con sol directo, cuando la sombra se distingue sobre las marcas."
+    ],
+    [
+      "Circle the monument to see the scale and shadow from different sides.",
+      "When can I see how it works?",
+      "In direct sun, when the shadow is visible on the markings."
+    ],
+    [
+      "绕雕塑一圈，从不同方向找刻度和影子。",
+      "什么时候能看懂它的工作方式？",
+      "阳光直射、刻度上有清晰影子的时候。"
+    ],
+    [
+      "Gira attorno al monumento per vedere scala e ombra da più lati.",
+      "Quando si vede il funzionamento?",
+      "Con sole diretto, quando l’ombra è visibile sulle tacche."
+    ]
+  ],
+  "arena-arte": [
+    [
+      "Pedí cita y recorré primero la muestra visual, dejando los textiles para el final.",
+      "¿También hay diseño textil?",
+      "La ficha del circuito incluye pañuelos y chalinas pintados a mano."
+    ],
+    [
+      "Call ahead and see the visual art before finishing with the textiles.",
+      "Is there textile design as well?",
+      "The circuit listing includes hand-painted scarves and wraps."
+    ],
+    [
+      "先预约，再看视觉艺术展，最后留时间看织物。",
+      "这里也有纺织设计吗？",
+      "旅游局资料列有手绘围巾与披肩。"
+    ],
+    [
+      "Chiama prima e visita le opere visive prima di passare ai tessuti.",
+      "C’è anche design tessile?",
+      "La scheda del circuito include foulard e scialli dipinti a mano."
+    ]
+  ],
+  "casa-emaus": [
+    [
+      "Coordiná la llegada a Las Tacuaras y empezá por una vista general de la sala.",
+      "¿Qué medios reúne la galería?",
+      "El circuito menciona pintura, fotografía y escultura."
+    ],
+    [
+      "Arrange your arrival at Las Tacuaras and start with a look across the room.",
+      "What media does the gallery show?",
+      "The circuit lists painting, photography and sculpture."
+    ],
+    [
+      "先约好到拉斯塔夸拉斯巷的时间，进门先看看展厅全貌。",
+      "这里有哪些艺术媒介？",
+      "旅游线路资料列出绘画、摄影和雕塑。"
+    ],
+    [
+      "Concorda l’arrivo a Las Tacuaras e osserva prima l’insieme della sala.",
+      "Quali tecniche propone la galleria?",
+      "Il circuito indica pittura, fotografia e scultura."
+    ]
+  ],
+  "la-celina": [
+    [
+      "Ubicá la esquina de El Molino y San Luis, y recorré la selección de cerámica desde las piezas de mayor formato.",
+      "¿Qué conviene mirar de cerca?",
+      "Los cambios de textura y acabado en bordes y superficies."
+    ],
+    [
+      "Find the corner of El Molino and San Luis and start the ceramics visit with the larger pieces.",
+      "What should I look at up close?",
+      "Changes in texture and finish at edges and surfaces."
+    ],
+    [
+      "找埃尔莫利诺街和圣路易斯街的路口，进门从大件陶器看起。",
+      "哪些值得凑近观察？",
+      "边缘和表面的纹理与釉面变化。"
+    ],
+    [
+      "Cerca l’angolo fra El Molino e San Luis e inizia dai pezzi più grandi.",
+      "Cosa osservare da vicino?",
+      "Le variazioni di trama e finitura su bordi e superfici."
+    ]
+  ],
+  "las-casitas-diseno": [
+    [
+      "Entrá desde Dos Venados y recorré el local por conjuntos de objetos para comparar usos y materiales.",
+      "¿Qué puedo preguntar si me interesa una pieza?",
+      "Consultá quién la hizo y cómo se cuida el material."
+    ],
+    [
+      "Enter from Dos Venados and browse by groups of objects to compare materials and uses.",
+      "What can I ask about a piece I like?",
+      "Ask who made it and how to care for the material."
+    ],
+    [
+      "从多斯贝纳多斯大道进店，按展品分区比较材料和用途。",
+      "喜欢一件作品可以问什么？",
+      "可以问作者是谁、材料应怎样保养。"
+    ],
+    [
+      "Entra da Dos Venados e visita i gruppi di oggetti per confrontare materiali e usi.",
+      "Cosa chiedere su un pezzo interessante?",
+      "Chi l’ha realizzato e come curarne il materiale."
+    ]
+  ],
+  "mechon-atelier": [
+    [
+      "Llegá al cruce de la RP 1 y Cuesta del Cerro, y consultá antes de entrar al área de trabajo.",
+      "¿Qué técnicas vale la pena comparar?",
+      "El tufting forma relieves textiles; la sombrerería trabaja copas y alas."
+    ],
+    [
+      "Find the RP 1 junction with Cuesta del Cerro and ask before entering the work area.",
+      "Which techniques should I compare?",
+      "Tufting builds textile relief; millinery shapes crowns and brims."
+    ],
+    [
+      "到 1 号省道与 Cuesta del Cerro 的路口，进入工作区前先询问。",
+      "哪些工艺值得比较？",
+      "簇绒形成织物浮雕，帽饰制作则塑造帽冠与帽檐。"
+    ],
+    [
+      "Raggiungi l’incrocio della RP 1 con Cuesta del Cerro e chiedi prima di entrare nell’area di lavoro.",
+      "Quali tecniche confrontare?",
+      "Il tufting crea rilievi tessili, la cappelleria modella calotte e tese."
+    ]
+  ],
+  "melina-romero-gres": [
+    [
+      "Entrá por avenida del Libertador y observá primero las formas; después mirá las superficies a contraluz.",
+      "¿Qué distingue al gres?",
+      "Es una cerámica cocida a alta temperatura; preguntá por la tierra que usa el taller."
+    ],
+    [
+      "Enter from Avenida del Libertador, look first at the forms, then examine the surfaces in side light.",
+      "What distinguishes stoneware?",
+      "It is a high-fired ceramic; ask about the clay used by the studio."
+    ],
+    [
+      "从解放者大道到店，先看造型，再借侧光看表面。",
+      "炻器有什么特点？",
+      "它经高温烧制，可以询问工作室所用的陶土。"
+    ],
+    [
+      "Entra da Avenida del Libertador, guarda prima le forme e poi le superfici in luce radente.",
+      "Cosa distingue il gres?",
+      "È ceramica cotta ad alta temperatura; chiedi dell’argilla usata dal laboratorio."
+    ]
+  ],
+  "mutuo-atelier": [
+    [
+      "En Pablo Tissera, empezá por las piezas utilitarias y compará su base con el resto del cuerpo.",
+      "¿Cómo puedo leer el diseño de una pieza?",
+      "Fijate por dónde se sostiene y en qué superficie se apoya."
+    ],
+    [
+      "At Pablo Tissera, start with the functional pieces and compare the base with the rest of the form.",
+      "How can I read a piece’s design?",
+      "Look for where it is held and where it rests."
+    ],
+    [
+      "到 Pablo Tissera 后先看实用器物，对比底部与器身。",
+      "怎么读懂一件器物的设计？",
+      "看手握的位置与落在桌上的底面。"
+    ],
+    [
+      "In Pablo Tissera parti dai pezzi utilitari e confronta la base con il corpo.",
+      "Come leggere il design di un pezzo?",
+      "Guarda da dove si impugna e su quale superficie poggia."
+    ]
+  ],
+  "umbral-arte-ceramica": [
+    [
+      "Llegá por la esquina de Los Huarpes y Poeta Agüero y recorré primero la cerámica utilitaria.",
+      "¿Qué comparar con las piezas de exhibición?",
+      "Observá las terminaciones y cómo se resuelve el contacto con la mesa."
+    ],
+    [
+      "Arrive at Los Huarpes and Poeta Agüero and begin with the functional pottery.",
+      "What should I compare with display pieces?",
+      "Examine the finish and the way an object meets the table."
+    ],
+    [
+      "从洛斯瓦尔佩斯街和诗人阿圭罗街交叉口到店，先看实用陶器。",
+      "与展示作品可以比较什么？",
+      "看表面处理，以及器物接触桌面的位置。"
+    ],
+    [
+      "Arriva all’incrocio di Los Huarpes e Poeta Agüero e parti dalla ceramica utilitaria.",
+      "Cosa confrontare con i pezzi da esposizione?",
+      "Osserva le finiture e il modo in cui appoggiano sul tavolo."
+    ]
+  ]
+} as const;
+
+export const detailLabels = {
+  "es": [
+    "Gestión y acceso",
+    "Recorrido recomendado",
+    "Consejos para la visita",
+    "Punto de partida en Google Maps",
+    "Preguntas frecuentes",
+    "¿Dónde consulto los horarios y el ingreso?",
+    "Consultar la ficha del lugar",
+    "¿Qué destino pongo en el mapa?",
+    "Ver la ubicación en Google Maps",
+    "Fotografía y observación"
+  ],
+  "en": [
+    "Management and access",
+    "Suggested route",
+    "Visiting tips",
+    "Starting point in Google Maps",
+    "Frequently asked questions",
+    "Where can I check opening and admission?",
+    "Check the visitor information",
+    "What destination should I enter in the map?",
+    "View location in Google Maps",
+    "Photography and observation"
+  ],
+  "zh": [
+    "管理与参观",
+    "建议游览路线",
+    "游览建议",
+    "在 Google 地图打开出发点",
+    "常见问题",
+    "在哪里看开放时间和入场信息？",
+    "查看景点访客资料",
+    "地图上应该搜索哪个地点？",
+    "在 Google 地图查看位置",
+    "拍摄与观察"
+  ],
+  "it": [
+    "Gestione e accesso",
+    "Percorso consigliato",
+    "Consigli per la visita",
+    "Punto di partenza in Google Maps",
+    "Domande frequenti",
+    "Dove consulto orari e modalità di ingresso?",
+    "Consulta le informazioni per i visitatori",
+    "Quale destinazione devo indicare sulla mappa?",
+    "Vedi la posizione in Google Maps",
+    "Fotografia e osservazione"
+  ]
+} as const;
+
+export const placeManagement = {
+  "viejo-molino": [
+    "Municipalidad de Villa de Merlo",
+    "https://villademerlo.tur.ar/circuitos/"
+  ],
+  "mogote-bayo": [
+    "Gobierno de la Provincia de San Luis · Áreas Naturales Protegidas",
+    "https://ambiente.sanluis.gov.ar/areas-naturales-protegidas/mogote-bayo/"
+  ],
+  "bajo-de-veliz": [
+    "Gobierno de la Provincia de San Luis · Áreas Naturales Protegidas",
+    "https://ambiente.sanluis.gov.ar/dieron-a-conocer-los-horarios-para-visitar-las-areas-naturales-de-san-luis/"
+  ],
+  "capilla-del-rosario": [
+    "Parroquia Nuestra Señora del Rosario · Villa de Merlo",
+    "https://www.infomerlo.com/amp/noticias/2020/11/19/33113-nuevo-parroco-en-villa-de-merlo"
+  ],
+  "casa-del-poeta-aguero": [
+    "Gobierno de la Provincia de San Luis · Cultura",
+    "https://agenciasanluis.com/wp-content/uploads/2022/06/BASES-CONCURSO-POESIA-2022.pdf"
+  ],
+  "plaza-sobremonte": [
+    "Municipalidad de Villa de Merlo",
+    "https://hcdvillademerlo.com/index.php/2022/12/12/ordenanza-n-ix-1081-c-d-2022/"
+  ],
+  "dique-piscu-yaco": [
+    "San Luis Agua",
+    "https://agenciasanluis.com/2026/10/09/1219320-avanzan-con-trabajos-de-renovacion-electrica-e-iluminacion-en-el-dique-piscu-yaco/"
+  ]
+} as const;
+
+export const accessNotes = {
+  "balneario-el-talar": [
+    "La Municipalidad de Los Molles publica los servicios y el acceso al complejo.",
+    "The Municipality of Los Molles publishes the complex’s services and access information.",
+    "洛斯莫列斯市政府发布浴场的设施及到达信息。",
+    "Il Comune di Los Molles pubblica servizi e modalità di accesso al complesso."
+  ],
+  "cascada-esmeralda": [
+    "La Municipalidad de Cortaderas informa sobre el acceso a la Quebrada de Villa Elena.",
+    "The Municipality of Cortaderas provides access information for the Villa Elena ravine.",
+    "科尔塔德拉斯市政府发布比利亚埃莱娜峡谷的入口和访客资料。",
+    "Il Comune di Cortaderas pubblica le informazioni di accesso alla gola di Villa Elena."
+  ],
+  "chorro-san-ignacio": [
+    "El acceso peatonal sale del Complejo Turístico Municipal de Villa Larca.",
+    "The walking approach starts from Villa Larca’s municipal visitor complex.",
+    "步行入口从比利亚拉尔卡市立旅游区出发。",
+    "Il percorso a piedi parte dal complesso turistico comunale di Villa Larca."
+  ]
+} as const;
+
+export const managementLabels = {
+  "es": [
+    "Gestionado por",
+    "Mantenimiento de la infraestructura",
+    "La visita se coordina directamente con la galería, el taller o la tienda desde su ficha del circuito oficial.",
+    "Para consultar el acceso y las condiciones de visita, usá la ficha del lugar."
+  ],
+  "en": [
+    "Managed by",
+    "Infrastructure maintained by",
+    "Arrange your visit directly with this gallery, studio or shop through its listing on the official circuit.",
+    "Use the visitor listing for access information and current visiting conditions."
+  ],
+  "zh": [
+    "管理机构",
+    "设施维护机构",
+    "通过旅游局路线名录联系这家画廊、工作室或店铺，咨询营业及参观安排。",
+    "可通过景点资料了解入口和参观安排。"
+  ],
+  "it": [
+    "Gestito da",
+    "Manutenzione dell’infrastruttura",
+    "Concorda la visita direttamente con la galleria, il laboratorio o il negozio tramite la scheda del circuito ufficiale.",
+    "Consulta la scheda del luogo per accesso e modalità di visita."
+  ]
+} as const;
+
+export const photoSpots = {
+  "viejo-molino": [
+    "Desde el sendero, encuadrá un tramo de agua con raíces o ramas en el primer plano.",
+    "Frame a stretch of stream from the path with roots or branches in the foreground.",
+    "站在步道上拍一段溪流，用树根或枝条作前景。",
+    "Dal sentiero inquadra un tratto d’acqua con radici o rami in primo piano."
+  ],
+  "museo-lolma": [
+    "En el exterior, incluí el cartel de entrada y el entorno inmediato. En sala, consultá antes de sacar fotos.",
+    "Outside, include the entrance sign and its setting. Ask before photographing displays.",
+    "外景可把入口标识和周边环境拍在一起。展厅内拍摄前请先询问。",
+    "All’esterno includi il cartello d’ingresso e il contesto. Chiedi prima di fotografare le sale."
+  ],
+  "mogote-bayo": [
+    "En un claro señalizado, colocá la vegetación baja en primer plano y el valle al fondo.",
+    "At a marked clearing, frame low vegetation in the foreground and the valley beyond.",
+    "在标识清楚的开阔处，用低矮植被作前景、河谷作背景。",
+    "Da una radura segnalata inquadra la vegetazione bassa davanti e la valle sullo sfondo."
+  ],
+  "bajo-de-veliz": [
+    "Buscá un perfil de roca que muestre varias capas juntas; mantenete en el recorrido autorizado.",
+    "Find a rock face that shows several layers together and stay on the approved route.",
+    "找一面同时露出多层岩层的岩壁，从开放路线取景。",
+    "Cerca una parete con più strati visibili e resta sul percorso autorizzato."
+  ],
+  "capilla-del-rosario": [
+    "Tomá una foto frontal desde la plaza y otra en diagonal desde el lateral sur para separar la torre de la nave.",
+    "Take a frontal shot from the square and an oblique shot from the south side to distinguish tower and nave.",
+    "先从广场拍正面，再从南侧斜拍，让钟楼与中殿轮廓分开。",
+    "Fotografa la facciata dalla piazza e poi di sbieco dal lato sud per distinguere torre e navata."
+  ],
+  "casa-del-poeta-aguero": [
+    "Desde el patio, mirá por el eje del corredor para incluir los soportes y la sombra en profundidad.",
+    "From the courtyard, look along the passage to capture its supports and receding shade.",
+    "在庭院顺着廊道轴线拍，把支撑构件和层层阴影纳入画面。",
+    "Dal cortile guarda lungo il portico per riprendere sostegni e ombra in profondità."
+  ],
+  "casa-museo-palmira-scrosoppi": [
+    "Desde la vereda mirá el frente de la antigua vivienda. Para fotografiar obras, preguntá al personal de sala.",
+    "View the former home from the pavement. Ask staff before photographing the artwork.",
+    "从人行道观察旧宅正面，拍展品前先问馆员。",
+    "Dal marciapiede osserva la facciata dell’ex abitazione. Chiedi al personale prima di fotografare le opere."
+  ],
+  "balneario-el-talar": [
+    "En la zona habilitada junto al arroyo, aprovechá los árboles para dar escala al cauce.",
+    "From the designated area beside the stream, use the trees to give the channel scale.",
+    "在溪边开放区域用树木衬托溪道宽度。",
+    "Dall’area consentita accanto al torrente usa gli alberi per dare scala al corso d’acqua."
+  ],
+  "dique-piscu-yaco": [
+    "Desde la playa, encuadrá la línea curva de la orilla y el perfil de los cerros.",
+    "From the beach, frame the curving shoreline and the outline of the hills.",
+    "从沙滩拍弯曲的岸线和远山轮廓。",
+    "Dalla spiaggia inquadra la curva della riva e il profilo dei rilievi."
+  ],
+  "plaza-sobremonte": [
+    "Desde un borde de la plaza, incluí las farolas y uno de los elementos históricos en el mismo encuadre.",
+    "From the edge of the square, include the lamps and one of its historic features in the same frame.",
+    "从广场边缘把路灯与一处历史构件同框。",
+    "Dal bordo della piazza includi lampioni e un elemento storico nella stessa foto."
+  ],
+  "museo-kurteff": [
+    "Con permiso, elegí un ángulo lateral que haga visibles las uniones y los reflejos del metal.",
+    "With permission, choose a side angle that shows joins and reflections in the metal.",
+    "获得允许后从侧面拍，让金属接缝和反光更清晰。",
+    "Con il permesso, scegli un’inquadratura laterale che mostri giunzioni e riflessi del metallo."
+  ],
+  "casa-del-bicentenario": [
+    "La entrada es la referencia exterior; en las muestras o talleres, consultá antes de fotografiar a participantes.",
+    "The entrance is the exterior reference point. Ask before photographing anyone at an exhibition or workshop.",
+    "外景以场馆入口为参照，拍摄展览或工作坊的参加者前先征求同意。",
+    "L’ingresso è il riferimento esterno; chiedi prima di fotografare chi partecipa a mostre o laboratori."
+  ],
+  "algarrobo-abuelo": [
+    "Desde el perímetro, bajá la cámara para incluir las ramas bajas sin ocultar el tronco.",
+    "From the perimeter, lower the camera to include low branches without hiding the trunk.",
+    "从树外围降低机位，在拍到低枝的同时保留清晰的树干。",
+    "Dal perimetro abbassa la fotocamera per includere i rami bassi senza coprire il tronco."
+  ],
+  "mirador-del-sol": [
+    "Desde la terraza, alineá la carretera de montaña con la trama de calles abajo para que se lea el desnivel.",
+    "From the terrace, align the winding road with the town grid below to show the elevation change.",
+    "在平台上把盘山路与山下街网纳入同一画面，突出高差。",
+    "Dalla terrazza allinea la strada montana con la trama urbana sottostante per mostrare il dislivello."
+  ],
+  "filo-serrano": [
+    "Fotografiá cada horizonte por separado: la cresta en primer plano ayuda a distinguir los valles.",
+    "Photograph the horizons separately; the ridge in the foreground helps distinguish the valleys.",
+    "分开拍山脊两侧的地平线，利用前景山脊区分河谷。",
+    "Fotografa separatamente i due orizzonti: il crinale in primo piano aiuta a distinguere le valli."
+  ],
+  "balneario-rincon": [
+    "Desde el sector público, encuadrá la lámina de agua y la sombra de la arboleda, evitando identificar a bañistas.",
+    "From the public area, frame the pool and tree shade without identifying swimmers.",
+    "从公共区拍水面和树荫，避免让游泳者清晰入镜。",
+    "Dall’area pubblica inquadra acqua e ombra degli alberi senza rendere riconoscibili i bagnanti."
+  ],
+  "arroyo-pasos-malos": [
+    "Desde una orilla firme, usá las rocas cercanas para guiar la mirada hacia el cauce.",
+    "From a firm bank, use nearby rocks to lead the eye into the stream.",
+    "站在稳固的岸上，用前景岩石把视线引向溪流。",
+    "Da una riva stabile usa le rocce vicine per guidare lo sguardo verso il torrente."
+  ],
+  "cascada-olvidada": [
+    "Desde terreno estable, enmarcá la caída con las paredes de roca y dejá espacio para la poza abajo.",
+    "From firm ground, frame the falls with rock walls and leave space for the pool below.",
+    "从稳固地面以岩壁为边框，给下方水潭留出画面空间。",
+    "Da terreno stabile inquadra la cascata con le pareti di roccia e lascia spazio alla pozza."
+  ],
+  "cascada-esmeralda": [
+    "Buscá un ángulo donde se vea la transición entre la roca clara y el agua verdosa sin acercarte al borde.",
+    "Look for an angle that shows the transition from pale rock to green water without getting close to the edge.",
+    "保持与边缘的距离，找能拍出浅色岩石过渡到绿色潭水的角度。",
+    "Cerca un punto che mostri il passaggio dalla roccia chiara all’acqua verde senza avvicinarti al bordo."
+  ],
+  "chorro-san-ignacio": [
+    "Un encuadre vertical desde un punto firme permite mostrar la caída junto a las paredes laterales.",
+    "A vertical frame from firm ground shows the drop together with the flanking rock walls.",
+    "站在稳固地面用竖幅拍瀑布，把两侧岩壁一并纳入。",
+    "Un’inquadratura verticale da terreno stabile mostra la cascata insieme alle pareti laterali."
+  ],
+  "monasterio-de-belen": [
+    "Desde el acceso público, colocá la fachada clara contra el fondo de monte y respetá las zonas de clausura.",
+    "From the public approach, frame the pale façade against the hillside and respect the enclosure.",
+    "从公共入口将浅色立面与山坡同框，避开隐修区。",
+    "Dall’accesso pubblico inquadra la facciata chiara sullo sfondo dei monti e rispetta la clausura."
+  ],
+  "capilla-sagrada-familia": [
+    "Desde fuera, un encuadre frontal permite leer el nombre sobre la entrada y el perfil del pequeño templo.",
+    "A frontal exterior shot lets you read the name above the entrance and see the profile of the small chapel.",
+    "从外面正面拍摄，可以同时读到门上方的名称、看清小堂轮廓。",
+    "Dall’esterno un’inquadratura frontale mostra il nome sopra l’ingresso e il profilo della cappella."
+  ],
+  "reloj-solar-ojo-del-tiempo": [
+    "En sol directo, buscá una vista que muestre a la vez la pieza coloreada y dónde termina la sombra.",
+    "In direct sunlight, look for a view showing both the colourful structure and where its shadow ends.",
+    "在阳光直射时找一个能把彩色雕塑和影子末端同时拍下来的角度。",
+    "Con sole diretto cerca un punto che mostri sia la struttura colorata sia dove finisce l’ombra."
+  ],
+  "arena-arte": [
+    "Con permiso, compará en el encuadre la superficie pintada de un textil con un soporte rígido.",
+    "With permission, frame the painted surface of a textile next to a rigid medium.",
+    "获得允许后，可将手绘织物与硬质媒介一起取景。",
+    "Con il permesso, accosta nell’inquadratura un tessuto dipinto e un supporto rigido."
+  ],
+  "casa-emaus": [
+    "Si la galería permite fotos, encuadrá una obra con su pared y su entorno para mostrar la relación con la sala.",
+    "If the gallery permits photography, frame a work with its wall and surroundings to show its place in the room.",
+    "画廊允许拍摄时，将作品与所在墙面和周边空间一同入镜。",
+    "Se la galleria permette foto, inquadra l’opera con la parete e il contesto per mostrarne il rapporto con la sala."
+  ],
+  "la-celina": [
+    "Pedí permiso y buscá un ángulo lateral para que la luz distinga textura y acabado.",
+    "Ask permission and choose a side angle that lets the light distinguish texture and finish.",
+    "征得同意后从侧面观察，让光线区分纹理与表面处理。",
+    "Chiedi il permesso e scegli un angolo laterale per distinguere trama e finitura."
+  ],
+  "las-casitas-diseno": [
+    "Pedí permiso para encuadrar una agrupación de objetos que muestre cómo se combinan materiales y tamaños.",
+    "Ask permission to frame a group of objects that shows how materials and sizes are combined.",
+    "先征得同意，再拍一组陈列，呈现材料和尺寸的搭配。",
+    "Chiedi il permesso di inquadrare un gruppo di oggetti per mostrare l’accostamento di materiali e dimensioni."
+  ],
+  "mechon-atelier": [
+    "Si el taller da permiso, fotografiá de cerca un relieve textil desde un ángulo bajo.",
+    "If the studio allows it, photograph the raised textile from a low angle.",
+    "工作室允许时，用较低机位近拍簇绒的立体表面。",
+    "Se l’atelier lo consente, fotografa da vicino il rilievo tessile da un angolo basso."
+  ],
+  "melina-romero-gres": [
+    "Con permiso, acercate a un borde para ver el espesor y cómo termina el esmalte.",
+    "With permission, look closely at a rim to see the thickness and where the glaze ends.",
+    "获得允许后近看器沿，观察厚度与釉层收边。",
+    "Con il permesso osserva da vicino un bordo, lo spessore e dove termina lo smalto."
+  ],
+  "mutuo-atelier": [
+    "Con permiso, encuadrá un objeto a la altura de la mesa para mostrar cómo se apoya.",
+    "With permission, frame an object at table height to show how it rests on the surface.",
+    "获得允许后，把机位降到桌面高度，拍器物怎样落在平面上。",
+    "Con il permesso, inquadra un oggetto all’altezza del tavolo per mostrare come poggia."
+  ],
+  "umbral-arte-ceramica": [
+    "Pedí permiso y compará visualmente una superficie lisa y otra con relieve en un encuadre cercano.",
+    "Ask permission and compare a smooth finish with a raised surface in a close view.",
+    "先征得同意，再用近景比较光滑表面和浮凸纹理。",
+    "Chiedi il permesso e confronta da vicino una finitura liscia e una superficie in rilievo."
+  ]
+} as const;
