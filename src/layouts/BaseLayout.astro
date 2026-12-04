@@ -39,7 +39,7 @@ const breadcrumbSchema = breadcrumb
       '@context': 'https://schema.org',
       '@type': 'BreadcrumbList',
       itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Inicio', item: `${site}/${locale}/` },
+        { '@type': 'ListItem', position: 1, name: ({ es: 'Inicio', en: 'Home', zh: '首页', it: 'Home' })[locale], item: `${site}/${locale}/` },
         ...breadcrumb.map((b, i) => ({
           '@type': 'ListItem',
           position: i + 2,
