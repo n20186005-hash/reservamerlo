@@ -14,9 +14,10 @@ interface Props {
   ogTitle?: string;
   ogDescription?: string;
   includeSchema?: boolean;
+  image?: string;
 }
 
-const { locale, title, description, path, breadcrumb, ogTitle, ogDescription, includeSchema = true } = Astro.props as Props;
+const { locale, title, description, path, breadcrumb, ogTitle, ogDescription, includeSchema = true, image } = Astro.props as Props;
 const cfg = localeConfig[locale] || localeConfig.es;
 const site = Astro.site ? Astro.site.href.replace(/\/$/, '') : 'https://reservamerlo.com';
 const relPath = path ?? `/${locale}/`;
@@ -30,7 +31,7 @@ const alternates: Record<string, string> = localeMatch
       it: `${site}/it${localeMatch[2] || '/'}`,
     }
   : {};
-const ogImage = `${site}/gallery/reservamerlo-1.jpg`;
+const ogImage = image ?? `${site}/gallery/reservamerlo-1.jpg`;
 const seo = getSeo(locale);
 const schema = includeSchema ? generateSchema(locale, site) : null;
 const breadcrumbSchema = breadcrumb
@@ -83,8 +84,8 @@ const breadcrumbSchema = breadcrumb
     <meta property="og:site_name" content={seo.siteName} />
     <meta property="og:image" content={ogImage} />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content={seo.ogTitle} />
-    <meta name="twitter:description" content={seo.ogDescription} />
+    <meta name="twitter:title" content={ogTitle ?? seo.ogTitle} />
+    <meta name="twitter:description" content={ogDescription ?? seo.ogDescription} />
     <meta name="twitter:image" content={ogImage} />
     <meta name="robots" content="index, follow" />
     <meta name="theme-color" media="(prefers-color-scheme: light)" content="#faf8f5" />
