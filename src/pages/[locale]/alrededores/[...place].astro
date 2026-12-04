@@ -18,7 +18,8 @@ const [nearby, directions, about, info, location, startingPoint, highlights, rev
 const directory = `/${locale}/alrededores/`;
 const path = place ? `${directory}${place[0]}/` : directory;
 const title = place ? place[1] : nearby;
-const description = place ? place[6][languageIndex][0] : nearby;
+const visit = place?.[6][languageIndex];
+const description = visit ? `${visit[0]}. ${visit[1].split('. ')[0].replace(/\.$/, '')}.` : nearby;
 const map = place ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place[1] + ', ' + place[2])}` : '';
 const routes = nearbyRoutes.map(([id, slugs, translations]) => ({
   id,
@@ -27,7 +28,6 @@ const routes = nearbyRoutes.map(([id, slugs, translations]) => ({
   stops: slugs.map((slug) => places.find((item) => item[0] === slug)!),
 }));
 const currentRoute = routes.find(({ stops }) => place && stops.includes(place));
-const visit = place?.[6][languageIndex];
 const breadcrumb = [{ name: nearby, url: directory }, ...(place ? [{ name: title, url: path }] : [])];
 ---
 
@@ -43,7 +43,7 @@ const breadcrumb = [{ name: nearby, url: directory }, ...(place ? [{ name: title
     <div class="section-divider"></div>
     {place && (
       <>
-        <p class="about-text">{description}</p>
+        <p class="about-text">{visit?.[0]}</p>
         <a class="google-maps-btn" href={map}>{directions}</a>
         <figure>
           <img src={place[3]} alt={title} style="width:100%;max-height:28rem;object-fit:contain" />
@@ -61,7 +61,7 @@ const breadcrumb = [{ name: nearby, url: directory }, ...(place ? [{ name: title
         <h2>{highlights}</h2>
         <p class="about-text">{place[6][languageIndex][2]}</p>
         <h2>{directions}</h2>
-        {visit && visit.length > 4 && <p class="about-text">{visit[4]}</p>}
+        {visit && visit.length > 4 && visit[4] !== visit[2] && <p class="about-text">{visit[4]}</p>}
         <p><a href={map}>{place[1]} · {place[2]}</a></p>
         <h2>{reviews}</h2>
         <p><a href={map}>{reviews}</a></p>
