@@ -3,6 +3,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { locales, type Locale } from '../../../i18n/config';
 
 import { places, labels, nearbyRoutes } from '../../../i18n/nearby';
+import { accessNotes, detailLabels, managementLabels, photoSpots, placeManagement, visitDetails } from '../../../i18n/nearby-visit';
 
 export function getStaticPaths() {
   return locales.flatMap((locale) => [
@@ -14,7 +15,7 @@ export function getStaticPaths() {
 const locale = Astro.params.locale as Locale;
 const { place } = Astro.props as { place: (typeof places)[number] | null };
 const languageIndex = locales.indexOf(locale);
-const [nearby, directions, about, info, location, startingPoint, highlights, reviews, sources, hours, hoursText, more] = labels[locale];
+const [nearby, directions, , info, location, startingPoint, highlights, reviews, sources, hours, hoursText, more] = labels[locale];
 const directory = `/${locale}/alrededores/`;
 const path = place ? `${directory}${place[0]}/` : directory;
 const title = place ? place[1] : nearby;
@@ -28,6 +29,19 @@ const routes = nearbyRoutes.map(([id, slugs, translations]) => ({
   stops: slugs.map((slug) => places.find((item) => item[0] === slug)!),
 }));
 const currentRoute = routes.find(({ stops }) => place && stops.includes(place));
+const detail = place ? visitDetails[place[0]][languageIndex] : null;
+const managerRecord = place && placeManagement[place[0] as keyof typeof placeManagement];
+const manager = managerRecord ? managerRecord[0] : place?.[5];
+const managerSource = managerRecord ? managerRecord[1] : place?.[4];
+const accessNote = place && accessNotes[place[0] as keyof typeof accessNotes]?.[languageIndex];
+const [management, routeHeading, tips, mapStart, faq, hoursQuestion, checkHours, mapQuestion, mapLocation, photos] = detailLabels[locale];
+const [managedBy, maintainedBy, galleryContact, visitorContact] = managementLabels[locale];
+const aboutTitle: Record<Locale, string> = {
+  es: `Sobre ${title}`,
+  en: `About ${title}`,
+  zh: `关于${title}`,
+  it: `Informazioni su ${title}`,
+};
 const breadcrumb = [{ name: nearby, url: directory }, ...(place ? [{ name: title, url: path }] : [])];
 ---
 
@@ -41,28 +55,71 @@ const breadcrumb = [{ name: nearby, url: directory }, ...(place ? [{ name: title
   <main class="section" style="padding-top:8rem">
     <h1 class="section-title">{title}</h1>
     <div class="section-divider"></div>
-    {place && (
+    {place && visit && detail && (
       <>
         <p class="about-text">{visit?.[0]}</p>
         <a class="google-maps-btn" href={map}>{directions}</a>
-        <figure>
+        <figure class="attraction-photo">
           <img src={place[3]} alt={title} style="width:100%;max-height:28rem;object-fit:contain" />
           <figcaption><a href={place[4]}>{title}</a></figcaption>
         </figure>
-        <h2>{about}</h2>
-        <p class="about-text">{place[6][languageIndex][1]}</p>
-        {place[5] && <p>{place[5]}</p>}
-        <h2>{info}</h2>
-        <dl>
-          <dt>{location}</dt><dd>{place[2]}</dd>
-          <dt>{startingPoint}</dt><dd><a href={map}>{place[1]}</a></dd>
-          <dt>{hours}</dt><dd><a href={place[4]}>{hoursText}</a></dd>
-        </dl>
-        <h2>{highlights}</h2>
-        <p class="about-text">{place[6][languageIndex][2]}</p>
-        <h2>{directions}</h2>
-        {visit && visit.length > 4 && visit[4] !== visit[2] && <p class="about-text">{visit[4]}</p>}
-        <p><a href={map}>{place[1]} · {place[2]}</a></p>
+        <section class="attraction-about" aria-labelledby="about-place">
+          <h2 id="about-place">{aboutTitle[locale]}</h2>
+          <h3>{management}</h3>
+          {manager ? (
+            <p>{place[0] === 'dique-piscu-yaco' ? maintainedBy : managedBy} <a href={managerSource}>{manager}</a>.</p>
+          ) : (
+            <p>{accessNote ?? (currentRoute?.id === 'arte-y-diseno' ? galleryContact : visitorContact)} <a href={place[4]}>{sources}</a></p>
+          )}
+          <p class="about-text">{visit[1]}</p>
+        </section>
+
+        <section aria-labelledby="visit-info">
+          <h2 id="visit-info">{info}</h2>
+          <dl class="attraction-facts">
+            <dt>{location}</dt><dd>{place[2]}</dd>
+            <dt>{startingPoint}</dt><dd><a href={map}>{place[1]}</a></dd>
+            <dt>{hours}</dt><dd><a href={place[4]}>{hoursText}</a></dd>
+          </dl>
+        </section>
+
+        <section aria-labelledby="visit-route">
+          <h2 id="visit-route">{routeHeading}</h2>
+          <ol class="attraction-steps">
+            <li><a href={map}>{mapStart}</a></li>
+            <li>{detail[0]}</li>
+          </ol>
+        </section>
+
+        <section aria-labelledby="visit-observation">
+          <h2 id="visit-observation">{highlights}</h2>
+          <p class="about-text">{visit[2]}</p>
+          <h3>{tips}</h3>
+          {visit.length > 4 && visit[4] !== visit[2] ? (
+            <p class="about-text">{visit[4]}</p>
+          ) : (
+            <p><a href={place[4]}>{checkHours}</a></p>
+          )}
+        </section>
+
+        <section aria-labelledby="visit-photos">
+          <h2 id="visit-photos">{photos}</h2>
+          <p class="about-text">{photoSpots[place[0]][languageIndex]}</p>
+          <p><a href={place[3]}>{place[1]}</a></p>
+        </section>
+
+        <section aria-labelledby="visit-transport">
+          <h2 id="visit-transport">{directions}</h2>
+          {currentRoute && <p class="about-text">{currentRoute.summary}</p>}
+          <p><a href={map}>{place[1]} · {place[2]}</a></p>
+        </section>
+
+        <section class="attraction-faq" aria-labelledby="visit-faq">
+          <h2 id="visit-faq">{faq}</h2>
+          <details><summary>{detail[1]}</summary><p>{detail[2]}</p></details>
+          <details><summary>{mapQuestion}</summary><p>{place[1]} · {place[2]}. <a href={map}>{mapLocation}</a></p></details>
+          <details><summary>{hoursQuestion}</summary><p>{hoursText} <a href={place[4]}>{checkHours}</a></p></details>
+        </section>
         <h2>{reviews}</h2>
         <p><a href={map}>{reviews}</a></p>
         <p><a href={place[4]}>{sources}</a></p>
@@ -103,6 +160,42 @@ const breadcrumb = [{ name: nearby, url: directory }, ...(place ? [{ name: title
 </BaseLayout>
 
 <style>
+  .attraction-photo {
+    margin: 1.5rem 0 2rem;
+  }
+
+  .attraction-about {
+    border-inline-start: 3px solid var(--color-gold);
+    padding: 1rem clamp(1rem, 4vw, 2rem);
+    background: color-mix(in srgb, var(--color-gold) 9%, transparent);
+  }
+
+  .attraction-about p {
+    margin-block: .5rem;
+  }
+
+  .attraction-facts dt {
+    font-weight: 600;
+  }
+
+  .attraction-facts dd {
+    margin: 0 0 .75rem;
+    overflow-wrap: anywhere;
+  }
+
+  .attraction-steps li, .attraction-faq details {
+    margin-block: .75rem;
+  }
+
+  .attraction-faq summary {
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  .attraction-faq details p {
+    margin: .5rem 0;
+  }
+
   .route-links {
     display: flex;
     flex-wrap: wrap;
