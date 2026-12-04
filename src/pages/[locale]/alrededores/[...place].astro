@@ -1,0 +1,292 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { locales, type Locale } from '../../../i18n/config';
+
+import { places, labels, nearbyRoutes } from '../../../i18n/nearby';
+import { accessNotes, detailLabels, managementLabels, photoSpots, placeManagement, visitDetails } from '../../../i18n/nearby-visit';
+
+import { itineraryAdvice, localHighlights, placeKinds, practicalByKind, practicalLabels, venueDetails } from '../../../i18n/nearby-practical';
+
+export function getStaticPaths() {
+  return locales.flatMap((locale) => [
+    { params: { locale, place: undefined }, props: { place: null } },
+    ...places.map((place) => ({ params: { locale, place: place[0] }, props: { place } })),
+  ]);
+}
+
+const locale = Astro.params.locale as Locale;
+const { place } = Astro.props as { place: (typeof places)[number] | null };
+const languageIndex = locales.indexOf(locale);
+const [nearby, directions, , info, location, startingPoint, highlights, reviews, sources, hours, hoursText, more] = labels[locale];
+const directory = `/${locale}/alrededores/`;
+const path = place ? `${directory}${place[0]}/` : directory;
+const title = place ? place[1] : nearby;
+const visit = place?.[6][languageIndex];
+const description = visit
+  ? locale === 'zh'
+    ? `${visit[0]}。${visit[1].split('。')[0]}。`
+    : `${visit[0]}. ${visit[1].split('. ')[0].replace(/\.$/, '')}.`
+  : nearby;
+const map = place ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place[1] + ', ' + place[2])}` : '';
+const routes = nearbyRoutes.map(([id, slugs, translations]) => ({
+  id,
+  title: translations[languageIndex][0],
+  summary: translations[languageIndex][1],
+  stops: slugs.map((slug) => places.find((item) => item[0] === slug)!),
+}));
+const currentRoute = routes.find(({ stops }) => place && stops.includes(place));
+const detail = place ? visitDetails[place[0]][languageIndex] : null;
+const managerRecord = place && placeManagement[place[0] as keyof typeof placeManagement];
+const manager = managerRecord ? managerRecord[0] : place?.[5];
+const managerSource = managerRecord ? managerRecord[1] : place?.[4];
+const accessNote = place && accessNotes[place[0] as keyof typeof accessNotes]?.[languageIndex];
+const [management, routeHeading, tips, mapStart, faq, hoursQuestion, checkHours, mapQuestion, mapLocation, photos] = detailLabels[locale];
+const [managedBy, maintainedBy, galleryContact, visitorContact] = managementLabels[locale];
+const aboutTitle: Record<Locale, string> = {
+  es: `Sobre ${title}`,
+  en: `About ${title}`,
+  zh: `关于${title}`,
+  it: `Informazioni su ${title}`,
+};
+const practical = place && practicalByKind[placeKinds[place[0]]][locale];
+const venue = place && venueDetails[place[0]];
+const routeAdvice = currentRoute && itineraryAdvice[currentRoute.id][languageIndex];
+const [explore, typeLabel, circuit, opening, admission, transport, discover, precautions, lodging, mapGuide, openMap, nextQuestion, lodgingDirectory, privacy, terms, cookies, , separateTrip] = practicalLabels[locale];
+const currentStopIndex = currentRoute?.stops.findIndex((item) => item === place) ?? -1;
+const followingStops = currentRoute?.stops.slice(currentStopIndex + 1, currentStopIndex + 3) ?? [];
+const relatedStops = followingStops.length > 0 ? followingStops : currentRoute?.stops.slice(Math.max(0, currentStopIndex - 2), currentStopIndex) ?? [];
+const visitSource = venue ? venue.source : place?.[4];
+const breadcrumb = [{ name: nearby, url: directory }, ...(place ? [{ name: title, url: path }] : [])];
+---
+
+<BaseLayout locale={locale} title={title} description={description} path={path} breadcrumb={breadcrumb} ogTitle={title} ogDescription={description} includeSchema={false} image={place?.[3]}>
+  <nav class="site-nav" aria-label={nearby}>
+    <a href={`/${locale}/`} style="color:white">Rincón del Este</a>
+    <div class="lang-switcher">
+      {locales.map((language) => <a class:list={['lang-btn', { active: language === locale }]} href={path.replace(`/${locale}/`, `/${language}/`)} hreflang={language}>{language === 'zh' ? '中文' : language.toUpperCase()}</a>)}
+    </div>
+  </nav>
+  <main class="section" style="padding-top:8rem">
+    <h1 class="section-title">{title}</h1>
+    <div class="section-divider"></div>
+    {place && visit && detail && practical && (
+      <>
+        <p class="about-text">{visit?.[0]}</p>
+        <div class="attraction-actions">
+          <a class="google-maps-btn" href={map}>{directions}</a>
+          <a href="#visit-hours">{venue?.hours ? venue.hours[locale] : opening}</a>
+          <a href="#visit-reviews">{reviews}</a>
+        </div>
+        <figure class="attraction-photo">
+          <img src={place[3]} alt={title} style="width:100%;max-height:28rem;object-fit:contain" />
+          <figcaption><a href={place[4]}>{title}</a></figcaption>
+        </figure>
+        <section aria-labelledby="visit-explore">
+          <h2 id="visit-explore">{explore}</h2>
+          <p class="about-text">{practical.kind} · {place[2]}</p>
+          <h3>{tips}</h3>
+          <p class="about-text">{practical.when}</p>
+          <h3>{highlights}</h3>
+          <p class="about-text">{visit[2]}</p>
+        </section>
+        <section class="attraction-about" aria-labelledby="about-place">
+          <h2 id="about-place">{aboutTitle[locale]}</h2>
+          <h3>{management}</h3>
+          {manager ? (
+            <p>{place[0] === 'dique-piscu-yaco' ? maintainedBy : managedBy} <a href={managerSource}>{manager}</a>.</p>
+          ) : (
+            <p>{accessNote ?? (currentRoute?.id === 'arte-y-diseno' ? galleryContact : visitorContact)} <a href={place[4]}>{sources}</a></p>
+          )}
+          <p class="about-text">{visit[1]}</p>
+        </section>
+
+        <section aria-labelledby="visit-info">
+          <h2 id="visit-info">{info}</h2>
+          <dl class="attraction-facts">
+            <dt>{typeLabel}</dt><dd>{practical.kind}</dd>
+            <dt>{location}</dt><dd>{place[2]}</dd>
+            <dt>{startingPoint}</dt><dd><a href={map}>{place[1]}</a></dd>
+            {currentRoute && <><dt>{circuit}</dt><dd><a href={`${directory}#${currentRoute.id}`}>{currentRoute.title}</a></dd></>}
+            <dt>{hours}</dt><dd><a href="#visit-hours">{venue?.hours ? venue.hours[locale] : opening}</a></dd>
+          </dl>
+        </section>
+
+        <section aria-labelledby="visit-hours">
+          <h2 id="visit-hours">{opening}</h2>
+          <p class="about-text">{venue?.hours?.[locale] ?? hoursText}</p>
+          <p><a href={visitSource}>{checkHours}</a></p>
+        </section>
+
+        <section aria-labelledby="visit-admission">
+          <h2 id="visit-admission">{admission}</h2>
+          <p class="about-text">{venue?.costs?.[locale] ?? practical.costs}</p>
+          <p><a href={visitSource}>{sources}</a></p>
+        </section>
+
+        <section aria-labelledby="visit-transport">
+          <h2 id="visit-transport">{transport}</h2>
+          {routeAdvice && <p class="about-text">{routeAdvice[0]}</p>}
+          {visit.length > 4 && visit[4] !== visit[2] && <p class="about-text">{visit[4]}</p>}
+          <p><a href={map}>{place[1]} · {place[2]}</a></p>
+        </section>
+
+        <section aria-labelledby="visit-discover">
+          <h2 id="visit-discover">{discover}</h2>
+          <p class="about-text">{localHighlights[place[0]][languageIndex]}</p>
+          <p><a href={place[4]}>{sources}</a></p>
+        </section>
+
+        <section aria-labelledby="visit-route">
+          <h2 id="visit-route">{routeHeading}</h2>
+          <ol class="attraction-steps">
+            <li><a href={map}>{mapStart}</a></li>
+            <li>{detail[0]}</li>
+            {currentRoute?.id !== 'otras-excursiones' && followingStops[0] && <li><a href={`${directory}${followingStops[0][0]}/`}>{followingStops[0][1]}</a></li>}
+          </ol>
+        </section>
+
+        <section aria-labelledby="visit-precautions">
+          <h2 id="visit-precautions">{precautions}</h2>
+          <p class="about-text">{practical.advice}</p>
+        </section>
+
+        <section aria-labelledby="visit-photos">
+          <h2 id="visit-photos">{photos}</h2>
+          <p class="about-text">{photoSpots[place[0]][languageIndex]}</p>
+          <p><a href={place[3]}>{place[1]}</a></p>
+        </section>
+
+        <section aria-labelledby="visit-lodging">
+          <h2 id="visit-lodging">{lodging}</h2>
+          {routeAdvice && <p class="about-text">{routeAdvice[1]}</p>}
+          <p><a href="https://villademerlo.tur.ar/pagina/planifica-tu-viaje/">{lodgingDirectory}</a></p>
+        </section>
+
+        <section aria-labelledby="visit-reviews">
+          <h2 id="visit-reviews">{reviews}</h2>
+          <p><a href={map}>{reviews} · {place[1]}</a></p>
+        </section>
+
+        <section aria-labelledby="visit-map">
+          <h2 id="visit-map">{mapGuide}</h2>
+          <address>{place[1]} · {place[2]}</address>
+          <p><a href={map}>{openMap}</a></p>
+        </section>
+
+        <section class="attraction-faq" aria-labelledby="visit-faq">
+          <h2 id="visit-faq">{faq}</h2>
+          <details><summary>{detail[1]}</summary><p>{detail[2]}</p></details>
+          <details><summary>{mapQuestion}</summary><p>{place[1]} · {place[2]}. <a href={map}>{mapLocation}</a></p></details>
+          <details><summary>{hoursQuestion}</summary><p>{venue?.hours?.[locale] ?? hoursText} <a href={visitSource}>{checkHours}</a></p></details>
+          <details><summary>{practical.question}</summary><p>{practical.advice}</p></details>
+          {relatedStops.length > 0 && <details>
+            <summary>{currentRoute?.id === 'otras-excursiones' ? separateTrip : nextQuestion}</summary>
+            <ul>{relatedStops.map((item) => <li><a href={`${directory}${item[0]}/`}>{item[1]}</a></li>)}</ul>
+          </details>}
+        </section>
+        <p><a href={place[4]}>{sources}</a></p>
+        <h2>{more}</h2>
+      </>
+    )}
+    {!place && (
+      <nav aria-label={nearby}>
+        <ul class="route-links">
+          {routes.map((route) => <li><a href={`#${route.id}`}>{route.title}</a></li>)}
+        </ul>
+      </nav>
+    )}
+    {(place && currentRoute ? [currentRoute] : routes).map((route) => (
+      <section id={route.id} class="nearby-route">
+        <h2>{route.title}</h2>
+        <p class="about-text">{route.summary}</p>
+        <ol class="quick-links-grid">
+          {route.stops.map((item) => (
+            <li>
+              <a class="quick-link-card" href={`${directory}${item[0]}/`} aria-current={item === place ? 'page' : undefined}>
+                <h3 class="quick-link-title">{item[1]}</h3>
+                <p class="quick-link-desc">{item[6][languageIndex][0]}</p>
+              </a>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))}
+    {place && <p><a href={`${directory}${currentRoute ? '#' + currentRoute.id : ''}`}>{nearby}</a></p>}
+  </main>
+  <footer class="site-footer">
+    <div class="footer-links"><a href={`/${locale}/`} class="footer-links-title">Rincón del Este</a></div>
+    <div class="footer-legal" style="text-align:center">
+      <a href="/privacy">{privacy}</a> · <a href="/terms">{terms}</a> · <a href="/cookies">{cookies}</a>
+    </div>
+  </footer>
+</BaseLayout>
+
+<style>
+  .attraction-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .75rem 1.25rem;
+  }
+
+  .attraction-photo {
+    margin: 1.5rem 0 2rem;
+  }
+
+  .attraction-about {
+    border-inline-start: 3px solid var(--color-gold);
+    padding: 1rem clamp(1rem, 4vw, 2rem);
+    background: color-mix(in srgb, var(--color-gold) 9%, transparent);
+  }
+
+  .attraction-about p {
+    margin-block: .5rem;
+  }
+
+  .attraction-facts dt {
+    font-weight: 600;
+  }
+
+  .attraction-facts dd {
+    margin: 0 0 .75rem;
+    overflow-wrap: anywhere;
+  }
+
+  .attraction-steps li, .attraction-faq details {
+    margin-block: .75rem;
+  }
+
+  .attraction-faq summary {
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  .attraction-faq details p {
+    margin: .5rem 0;
+  }
+
+  .route-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem 1.5rem;
+    padding: 0;
+    list-style: none;
+  }
+
+  .nearby-route {
+    margin-block: 2rem;
+    scroll-margin-top: 7rem;
+  }
+
+  .nearby-route ol {
+    padding-inline-start: 1.25rem;
+  }
+
+  .nearby-route li {
+    min-width: 0;
+  }
+
+  .nearby-route [aria-current="page"] {
+    outline: 2px solid var(--color-gold);
+  }
+</style>

@@ -1,4 +1,5 @@
 ---
+import { labels as nearbyLabels, places as nearbyPlaces } from '../../i18n/nearby';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { translations, type Locale } from '../../i18n/translations';
 import { getSeo } from '../../lib/seo';
@@ -480,10 +481,10 @@ const extra = PAGE_ENHANCEMENTS[locale];
         <a href="#reviews">{t.nav.reviews}</a>
         <a href="#faq">{t.nav.faq}</a>
         <a href="#location">{t.nav.location}</a>
-        <a href={SUB('/entradas/')}>{QUICK.entradas}</a>
-        <a href={SUB('/horarios/')}>{QUICK.horarios}</a>
-        <a href={SUB('/como-llegar/')}>{QUICK.llegar}</a>
-        <a href={SUB('/fotos/')}>{QUICK.fotos}</a>
+        <a href={SUB('/entradas/')}>{QUICK[locale].entradas}</a>
+        <a href={SUB('/horarios/')}>{QUICK[locale].horarios}</a>
+        <a href={SUB('/como-llegar/')}>{QUICK[locale].llegar}</a>
+        <a href={SUB('/fotos/')}>{QUICK[locale].fotos}</a>
         <a href={SUB('/que-hacer-en-merlo-san-luis/')}>Merlo</a>
         <a href="#sitemap">{t.siteMap.title}</a>
         <a href="#itinerary">{t.itinerary.title}</a>
@@ -554,10 +555,10 @@ const extra = PAGE_ENHANCEMENTS[locale];
         <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" class="hero-cta-secondary">{t.location.openMaps}</a>
       </div>
       <div class="hero-quicklinks">
-        <a href={SUB('/entradas/')} class="hero-quicklink">{QUICK.entradas}</a>
-        <a href={SUB('/horarios/')} class="hero-quicklink">{QUICK.horarios}</a>
-        <a href={SUB('/como-llegar/')} class="hero-quicklink">{QUICK.llegar}</a>
-        <a href={SUB('/fotos/')} class="hero-quicklink">{QUICK.fotos}</a>
+        <a href={SUB('/entradas/')} class="hero-quicklink">{QUICK[locale].entradas}</a>
+        <a href={SUB('/horarios/')} class="hero-quicklink">{QUICK[locale].horarios}</a>
+        <a href={SUB('/como-llegar/')} class="hero-quicklink">{QUICK[locale].llegar}</a>
+        <a href={SUB('/fotos/')} class="hero-quicklink">{QUICK[locale].fotos}</a>
       </div>
     </div>
     <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;">
@@ -1163,6 +1164,14 @@ const extra = PAGE_ENHANCEMENTS[locale];
       <div style="background:#fff;border-radius:12px;padding:2.5rem;border:1px solid rgba(0,0,0,0.05);box-shadow:0 10px 30px rgba(0,0,0,0.03);">
         <h3 style="font-family:var(--font-display);font-size:1.4rem;font-weight:600;color:var(--color-deep);margin-bottom:1rem;text-align:center;">{t.reviews.nearbyTitle}</h3>
         <p style="text-align:center;color:var(--color-earth-soft);margin-bottom:2rem;" set:html={renderText(t.reviews.nearbyIntro)}></p>
+        <p style="text-align:center;margin-bottom:2rem;"><a class="quick-link-card" href={`/${locale}/alrededores/`}>{nearbyLabels[locale][0]}</a></p>
+        <div class="quick-links-grid" style="margin-bottom:2rem;">
+          {nearbyPlaces.filter(([slug]) => ['viejo-molino', 'capilla-del-rosario', 'dique-piscu-yaco'].includes(slug)).map(([slug, name]) => (
+            <a class="quick-link-card" href={`/${locale}/alrededores/${slug}/`}>
+              <h4 class="quick-link-title">{name}</h4>
+            </a>
+          ))}
+        </div>
         <div style="display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));">
           {
             t.reviews.nearbyItems.map((item: any) => (

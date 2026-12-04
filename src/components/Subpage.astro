@@ -1,4 +1,5 @@
 ---
+import { labels as nearbyLabels } from '../i18n/nearby';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import type { Locale } from '../i18n/config';
 import { subpages, subpageLabel, slugFor, type SubpageKey } from '../i18n/subpages';
@@ -8,6 +9,29 @@ interface Props {
   locale: Locale;
   pageKey: SubpageKey;
 }
+
+const visitInfo = {
+  "es": [
+    "Información para la visita",
+    "La Reserva Florofaunística de Rincón del Este es un área protegida municipal de Villa de Merlo. El acceso está en el circuito serrano de Rincón del Este. Para el último tramo desde el centro, seguí la señalización de la Ruta Provincial 5 hacia la reserva.",
+    "Ficha de Turismo de Villa de Merlo"
+  ],
+  "en": [
+    "Visitor information",
+    "Rincón del Este is a municipal nature reserve in Villa de Merlo. The entrance is on the Rincón del Este mountain circuit. From the town centre, follow Provincial Route 5 and the signs for the reserve.",
+    "Villa de Merlo Tourism information"
+  ],
+  "zh": [
+    "游览资料",
+    "林孔德尔埃斯特是梅尔洛市的市立自然保护区，入口位于林孔德尔埃斯特山间游览线路上。从市中心沿 5 号省道行驶，按保护区路牌抵达。",
+    "梅尔洛旅游局景点资料"
+  ],
+  "it": [
+    "Informazioni per la visita",
+    "Rincón del Este è una riserva naturale comunale di Villa de Merlo. L’ingresso si trova sul circuito montano di Rincón del Este. Dal centro, segui la strada provinciale 5 e le indicazioni per la riserva.",
+    "Scheda turistica di Villa de Merlo"
+  ]
+};
 
 const { locale, pageKey } = Astro.props;
 const page = subpages[pageKey][locale];
@@ -75,6 +99,19 @@ const seo = subpages[pageKey][locale];
       <h1 class="section-title">{page.h1}</h1>
       <div class="section-divider"></div>
       <p class="about-text" style="white-space:pre-line;" set:html={renderText(page.lede)}></p>
+    </div>
+
+
+    <div class="reveal">
+      {pageKey !== 'merloGuide' && (
+        <>
+          <h2>{visitInfo[locale][0]}</h2>
+          <p class="about-text">{visitInfo[locale][1]}</p>
+          <p><a href="https://villademerlo.tur.ar/circuitos/">{visitInfo[locale][2]}</a></p>
+          <p><a href={MAPS_URL}>{nearbyLabels[locale][7]}</a></p>
+        </>
+      )}
+      <p><a class="quick-link-card" href={`/${locale}/alrededores/`}>{nearbyLabels[locale][0]}</a></p>
     </div>
 
     {
