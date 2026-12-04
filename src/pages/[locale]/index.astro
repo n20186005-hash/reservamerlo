@@ -481,10 +481,10 @@ const extra = PAGE_ENHANCEMENTS[locale];
         <a href="#reviews">{t.nav.reviews}</a>
         <a href="#faq">{t.nav.faq}</a>
         <a href="#location">{t.nav.location}</a>
-        <a href={SUB('/entradas/')}>{QUICK.entradas}</a>
-        <a href={SUB('/horarios/')}>{QUICK.horarios}</a>
-        <a href={SUB('/como-llegar/')}>{QUICK.llegar}</a>
-        <a href={SUB('/fotos/')}>{QUICK.fotos}</a>
+        <a href={SUB('/entradas/')}>{QUICK[locale].entradas}</a>
+        <a href={SUB('/horarios/')}>{QUICK[locale].horarios}</a>
+        <a href={SUB('/como-llegar/')}>{QUICK[locale].llegar}</a>
+        <a href={SUB('/fotos/')}>{QUICK[locale].fotos}</a>
         <a href={SUB('/que-hacer-en-merlo-san-luis/')}>Merlo</a>
         <a href="#sitemap">{t.siteMap.title}</a>
         <a href="#itinerary">{t.itinerary.title}</a>
@@ -555,10 +555,10 @@ const extra = PAGE_ENHANCEMENTS[locale];
         <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" class="hero-cta-secondary">{t.location.openMaps}</a>
       </div>
       <div class="hero-quicklinks">
-        <a href={SUB('/entradas/')} class="hero-quicklink">{QUICK.entradas}</a>
-        <a href={SUB('/horarios/')} class="hero-quicklink">{QUICK.horarios}</a>
-        <a href={SUB('/como-llegar/')} class="hero-quicklink">{QUICK.llegar}</a>
-        <a href={SUB('/fotos/')} class="hero-quicklink">{QUICK.fotos}</a>
+        <a href={SUB('/entradas/')} class="hero-quicklink">{QUICK[locale].entradas}</a>
+        <a href={SUB('/horarios/')} class="hero-quicklink">{QUICK[locale].horarios}</a>
+        <a href={SUB('/como-llegar/')} class="hero-quicklink">{QUICK[locale].llegar}</a>
+        <a href={SUB('/fotos/')} class="hero-quicklink">{QUICK[locale].fotos}</a>
       </div>
     </div>
     <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;">
