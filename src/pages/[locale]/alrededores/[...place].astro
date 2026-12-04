@@ -2,7 +2,7 @@
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { locales, type Locale } from '../../../i18n/config';
 
-import { places, labels } from '../../../i18n/nearby';
+import { places, labels, nearbyRoutes } from '../../../i18n/nearby';
 
 export function getStaticPaths() {
   return locales.flatMap((locale) => [
@@ -20,6 +20,14 @@ const path = place ? `${directory}${place[0]}/` : directory;
 const title = place ? place[1] : nearby;
 const description = place ? place[6][languageIndex][0] : nearby;
 const map = place ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place[1] + ', ' + place[2])}` : '';
+const routes = nearbyRoutes.map(([id, slugs, translations]) => ({
+  id,
+  title: translations[languageIndex][0],
+  summary: translations[languageIndex][1],
+  stops: slugs.map((slug) => places.find((item) => item[0] === slug)!),
+}));
+const currentRoute = routes.find(({ stops }) => place && stops.includes(place));
+const visit = place?.[6][languageIndex];
 const breadcrumb = [{ name: nearby, url: directory }, ...(place ? [{ name: title, url: path }] : [])];
 ---
 
@@ -53,6 +61,7 @@ const breadcrumb = [{ name: nearby, url: directory }, ...(place ? [{ name: title
         <h2>{highlights}</h2>
         <p class="about-text">{place[6][languageIndex][2]}</p>
         <h2>{directions}</h2>
+        {visit && visit.length > 4 && <p class="about-text">{visit[4]}</p>}
         <p><a href={map}>{place[1]} · {place[2]}</a></p>
         <h2>{reviews}</h2>
         <p><a href={map}>{reviews}</a></p>
@@ -60,15 +69,30 @@ const breadcrumb = [{ name: nearby, url: directory }, ...(place ? [{ name: title
         <h2>{more}</h2>
       </>
     )}
-    <div class="quick-links-grid">
-      {places.filter((item) => item !== place).map((item) => (
-        <a class="quick-link-card" href={`${directory}${item[0]}/`}>
-          <h3 class="quick-link-title">{item[1]}</h3>
-          <p class="quick-link-desc">{item[6][languageIndex][0]}</p>
-        </a>
-      ))}
-    </div>
-    {place && <p><a href={directory}>{nearby}</a></p>}
+    {!place && (
+      <nav aria-label={nearby}>
+        <ul class="route-links">
+          {routes.map((route) => <li><a href={`#${route.id}`}>{route.title}</a></li>)}
+        </ul>
+      </nav>
+    )}
+    {(place && currentRoute ? [currentRoute] : routes).map((route) => (
+      <section id={route.id} class="nearby-route">
+        <h2>{route.title}</h2>
+        <p class="about-text">{route.summary}</p>
+        <ol class="quick-links-grid">
+          {route.stops.map((item) => (
+            <li>
+              <a class="quick-link-card" href={`${directory}${item[0]}/`} aria-current={item === place ? 'page' : undefined}>
+                <h3 class="quick-link-title">{item[1]}</h3>
+                <p class="quick-link-desc">{item[6][languageIndex][0]}</p>
+              </a>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))}
+    {place && <p><a href={`${directory}${currentRoute ? '#' + currentRoute.id : ''}`}>{nearby}</a></p>}
   </main>
   <footer class="site-footer">
     <div class="footer-links"><a href={`/${locale}/`} class="footer-links-title">Rincón del Este</a></div>
@@ -77,3 +101,30 @@ const breadcrumb = [{ name: nearby, url: directory }, ...(place ? [{ name: title
     </div>
   </footer>
 </BaseLayout>
+
+<style>
+  .route-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem 1.5rem;
+    padding: 0;
+    list-style: none;
+  }
+
+  .nearby-route {
+    margin-block: 2rem;
+    scroll-margin-top: 7rem;
+  }
+
+  .nearby-route ol {
+    padding-inline-start: 1.25rem;
+  }
+
+  .nearby-route li {
+    min-width: 0;
+  }
+
+  .nearby-route [aria-current="page"] {
+    outline: 2px solid var(--color-gold);
+  }
+</style>
