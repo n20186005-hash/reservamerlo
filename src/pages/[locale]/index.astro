@@ -609,8 +609,7 @@ const extra = PAGE_ENHANCEMENTS[locale];
           <tbody>
             {
               extra.comparison.rows.map((row) => (
-                <tr class={row.focus ? 'is-focus' : undefined
-        <p style="text-align:center;margin-bottom:2rem;"><a class="quick-link-card" href={`/${locale}/alrededores/`}>{nearbyLabels[locale][0]}</a></p>}>
+                <tr class={row.focus ? 'is-focus' : undefined}>
                   <td>{row.name}</td>
                   <td>{row.province}</td>
                   <td>{row.landscape}</td>
@@ -1165,6 +1164,7 @@ const extra = PAGE_ENHANCEMENTS[locale];
       <div style="background:#fff;border-radius:12px;padding:2.5rem;border:1px solid rgba(0,0,0,0.05);box-shadow:0 10px 30px rgba(0,0,0,0.03);">
         <h3 style="font-family:var(--font-display);font-size:1.4rem;font-weight:600;color:var(--color-deep);margin-bottom:1rem;text-align:center;">{t.reviews.nearbyTitle}</h3>
         <p style="text-align:center;color:var(--color-earth-soft);margin-bottom:2rem;" set:html={renderText(t.reviews.nearbyIntro)}></p>
+        <p style="text-align:center;margin-bottom:2rem;"><a class="quick-link-card" href={`/${locale}/alrededores/`}>{nearbyLabels[locale][0]}</a></p>
         <div style="display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));">
           {
             t.reviews.nearbyItems.map((item: any) => (
