@@ -341,6 +341,57 @@ export const practicalLabels = {
 } as const;
 
 export const venueDetails: Partial<Record<PlaceId, { hours?: Localized; costs?: Localized; source: string }>> = {
+  "casa-del-poeta-aguero": {
+    "hours": {
+      "es": "Lunes a viernes 8:00–14:00 y 15:00–21:00; sábados, domingos y feriados 8:00–13:00 y 16:00–21:00.",
+      "en": "Monday to Friday 8:00–14:00 and 15:00–21:00. Weekends and public holidays 8:00–13:00 and 16:00–21:00.",
+      "zh": "周一至周五 8:00–14:00、15:00–21:00；周末与法定假日 8:00–13:00、16:00–21:00。",
+      "it": "Da lunedì a venerdì 8:00–14:00 e 15:00–21:00. Sabato, domenica e festivi 8:00–13:00 e 16:00–21:00."
+    },
+    "costs": {
+      "es": "Entrada libre a la casa museo.",
+      "en": "Free admission to the house museum.",
+      "zh": "故居博物馆免门票。",
+      "it": "Ingresso gratuito alla casa museo."
+    },
+    "source": "https://villademerlo.gob.ar/comenzaron-los-talleres-culturales-en-la-casa-del-poeta/"
+  },
+  "la-celina": {
+    "hours": {
+      "es": "Lunes a sábado, 11:00–19:00.",
+      "en": "Monday to Saturday, 11:00–19:00.",
+      "zh": "周一至周六 11:00–19:00。",
+      "it": "Da lunedì a sabato, 11:00–19:00."
+    },
+    "source": "https://villademerlo.tur.ar/circuito-arte-y-diseno/"
+  },
+  "algarrobo-abuelo": {
+    "hours": {
+      "es": "El pasaporte turístico indica apertura diaria de 9:30 a 18:30.",
+      "en": "The tourism passport lists daily opening from 9:30 to 18:30.",
+      "zh": "旅游手册列出的开放时间为每天 9:30–18:30。",
+      "it": "Il passaporto turistico indica apertura tutti i giorni dalle 9:30 alle 18:30."
+    },
+    "source": "https://villademerlotur.com/wp-content/uploads/2025/01/PASAPORTE-2025.pdf#page=6"
+  },
+  "balneario-el-talar": {
+    "costs": {
+      "es": "Consultá en el complejo los importes vigentes para pasar el día, acampar y contratar una excursión con guía.",
+      "en": "Ask at the complex for current rates for day use, camping and guided hikes.",
+      "zh": "日间入场、露营和向导徒步的费用，请分别向浴场咨询。",
+      "it": "Chiedi al complesso le tariffe per la giornata, il campeggio e le escursioni guidate."
+    },
+    "source": "https://losmolles.gob.ar/camping-el-talar/"
+  },
+  "capilla-san-pedro-papagayos": {
+    "hours": {
+      "es": "Misa los sábados a las 18:00; consultá a la administración pastoral para una visita interior.",
+      "en": "Mass on Saturday at 18:00. Ask the pastoral administration about visiting the interior.",
+      "zh": "周六 18:00 举行弥撒；参观内部可向牧灵管理处咨询。",
+      "it": "Messa il sabato alle 18:00. Per visitare l’interno rivolgiti all’amministrazione pastorale."
+    },
+    "source": "https://capillasdelacosta.com.ar/papagayos/"
+  },
   "parque-yucat": {
     "hours": {
       "es": "De marzo a diciembre, jueves a sábado de 10:00 a 17:30. En enero y febrero, todos los días de 10:00 a 13:00 y de 17:00 a 20:30. Cierra cuando llueve.",

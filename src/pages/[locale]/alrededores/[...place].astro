@@ -1,5 +1,5 @@
 ---
-import { nearbyEditorial, supplementaryPhotos, visitorStewardship } from '../../../i18n/nearby-editorial';
+import { guideFactLabels, legacyVisitorFaq, nearbyEditorial, province, supplementaryPhotos, translatedPlaceNames, visitorStewardship } from '../../../i18n/nearby-editorial';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import { locales, type Locale } from '../../../i18n/config';
 
@@ -18,17 +18,22 @@ export function getStaticPaths() {
 const locale = Astro.params.locale as Locale;
 const { place } = Astro.props as { place: (typeof places)[number] | null };
 const languageIndex = locales.indexOf(locale);
-const [nearby, directions, , info, location, startingPoint, highlights, reviews, sources, hours, hoursText, more] = labels[locale];
+const [nearby, directions, , info, location, startingPoint, , reviews, sources, , hoursText, more] = labels[locale];
 const directory = `/${locale}/alrededores/`;
 const path = place ? `${directory}${place[0]}/` : directory;
 type Place = (typeof places)[number];
-const displayName = (item: Place) => additionalPlaceNames[item[0] as keyof typeof additionalPlaceNames]?.[languageIndex]
-  ?? (locale === 'zh' ? existingChineseNames[item[0]] : undefined)
-  ?? item[1];
+const displayName = (item: Place) => {
+  const localizedName = additionalPlaceNames[item[0] as keyof typeof additionalPlaceNames]?.[languageIndex];
+  const translations = translatedPlaceNames[item[0] as keyof typeof translatedPlaceNames];
+  return localizedName
+    ?? (locale === 'zh' ? existingChineseNames[item[0]] : locale === 'en' ? translations?.[0] : locale === 'it' ? translations?.[1] : undefined)
+    ?? item[1];
+};
 const title = place ? displayName(place) : nearby;
 const photoSource = place && (photoSources[place[0] as keyof typeof photoSources] ?? place[4]);
 const visit = place?.[6][languageIndex];
 const editorial = place && nearbyEditorial[place[0] as keyof typeof nearbyEditorial]?.[languageIndex];
+const additionalFaq = place && legacyVisitorFaq[place[0] as keyof typeof legacyVisitorFaq]?.[languageIndex];
 const extraPhoto = place && supplementaryPhotos[place[0] as keyof typeof supplementaryPhotos];
 const stewardship = place && visitorStewardship[place[0] as keyof typeof visitorStewardship];
 const rating = place && placeRatings[place[0]];
@@ -85,6 +90,7 @@ const currentStopIndex = currentRoute?.stops.findIndex((item) => item === place)
 const followingStops = currentRoute?.stops.slice(currentStopIndex + 1, currentStopIndex + 3) ?? [];
 const relatedStops = followingStops.length > 0 ? followingStops : currentRoute?.stops.slice(Math.max(0, currentStopIndex - 2), currentStopIndex) ?? [];
 const visitSource = venue ? venue.source : place?.[4];
+const facts = guideFactLabels[locale];
 const breadcrumb = [{ name: nearby, url: directory }, ...(place ? [{ name: title, url: path }] : [])];
 ---
 
@@ -110,6 +116,14 @@ const breadcrumb = [{ name: nearby, url: directory }, ...(place ? [{ name: title
           <img src={place[3]} alt={title} style="width:100%;max-height:28rem;object-fit:contain" />
           <figcaption><a href={photoSource || place[4]}>{title}</a></figcaption>
         </figure>
+        <section aria-labelledby="visit-explore">
+          <h2 id="visit-explore">{explore}</h2>
+          <p class="about-text">{practical.kind} · {place[2]}</p>
+          <h3>{tips}</h3>
+          <p class="about-text">{editorial?.[0] ?? practical.when}</p>
+          <h3>{facts.character}</h3>
+          <p class="about-text">{visit[2]}</p>
+        </section>
         <section class="attraction-about" aria-labelledby="about-place">
           <h2 id="about-place">{aboutTitle[locale]}</h2>
           <h3>{management}</h3>
@@ -122,23 +136,20 @@ const breadcrumb = [{ name: nearby, url: directory }, ...(place ? [{ name: title
           )}
           <p class="about-text">{visit[1]}</p>
         </section>
-        <section aria-labelledby="visit-explore">
-          <h2 id="visit-explore">{explore}</h2>
-          <p class="about-text">{practical.kind} · {place[2]}</p>
-          <h3>{tips}</h3>
-          <p class="about-text">{editorial?.[0] ?? practical.when}</p>
-          <h3>{highlights}</h3>
-          <p class="about-text">{visit[2]}</p>
-        </section>
 
         <section aria-labelledby="visit-info">
           <h2 id="visit-info">{info}</h2>
           <dl class="attraction-facts">
+            <dt>{facts.localName}</dt><dd><span lang="es">{place[1]}</span></dd>
             <dt>{typeLabel}</dt><dd>{practical.kind}</dd>
-            <dt>{location}</dt><dd>{place[2]}</dd>
+            <dt>{facts.municipality}</dt><dd>{province[locale]}</dd>
+            <dt>{location}</dt><dd><a href={map}>{place[2]}</a></dd>
+            {manager && !stewardship && <><dt>{management}</dt><dd><a href={managerSource}>{manager}</a></dd></>}
+            <dt>{facts.rating}</dt><dd><a href="#visit-reviews">{ratingText ?? reviews}</a></dd>
             <dt>{startingPoint}</dt><dd><a href={trailhead ?? map}>{trailhead ? trailheadLabel : title}</a></dd>
             {currentRoute && <><dt>{circuit}</dt><dd><a href={`${directory}#${currentRoute.id}`}>{currentRoute.title}</a></dd></>}
-            <dt>{hours}</dt><dd><a href="#visit-hours">{venue?.hours ? venue.hours[locale] : opening}</a></dd>
+            <dt>{opening}</dt><dd><a href="#visit-hours">{venue?.hours?.[locale] ?? checkHours}</a></dd>
+            <dt>{admission}</dt><dd><a href="#visit-admission">{venue?.costs?.[locale] ?? admission}</a></dd>
           </dl>
         </section>
 
@@ -209,7 +220,7 @@ const breadcrumb = [{ name: nearby, url: directory }, ...(place ? [{ name: title
           <h2 id="visit-map">{mapGuide}</h2>
           <address>{title} · {place[2]}</address>
           <p><a href={map}>{openMap}</a></p>
-          {editorial && map !== reviewMap && <p><a href={reviewMap}>Google Maps · {title}</a></p>}
+          {map !== reviewMap && <p><a href={reviewMap}>Google Maps · {title}</a></p>}
           {trailhead && <p><a href={trailhead}>{trailheadLabel}</a></p>}
         </section>
 
@@ -217,6 +228,7 @@ const breadcrumb = [{ name: nearby, url: directory }, ...(place ? [{ name: title
           <h2 id="visit-faq">{faq}</h2>
           <details><summary>{detail[1]}</summary><p>{detail[2]}</p></details>
           {editorial && <details><summary>{editorial[3]}</summary><p>{editorial[4]}</p></details>}
+          {additionalFaq && <details><summary>{additionalFaq[0]}</summary><p>{additionalFaq[1]}</p></details>}
           <details><summary>{mapQuestion}</summary><p>{title} · {place[2]}. <a href={map}>{mapLocation}</a></p></details>
           <details><summary>{hoursQuestion}</summary><p>{venue?.hours?.[locale] ?? hoursText} <a href={visitSource}>{checkHours}</a></p></details>
           <details><summary>{practical.question}</summary><p>{practical.advice}</p></details>

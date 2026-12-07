@@ -1520,6 +1520,14 @@ export const photoSources = {
 } as const;
 
 export const officialMaps = {
+  "arena-arte": "https://www.google.com/maps/search/?api=1&query=Arena+Arte,+San+Luis+1940,+Merlo,+San+Luis",
+  "casa-emaus": "https://www.google.com/maps/search/?api=1&query=Casa+Ema%C3%BAs,+Pasaje+Las+Tacuaras,+Rinc%C3%B3n+del+Este,+Merlo,+San+Luis",
+  "la-celina": "https://www.google.com/maps/search/?api=1&query=La+Celina,+El+Molino+y+San+Luis,+Merlo,+San+Luis",
+  "las-casitas-diseno": "https://www.google.com/maps/search/?api=1&query=Las+Casitas+Tienda,+Av.+Dos+Venados+3000,+Merlo,+San+Luis",
+  "mechon-atelier": "https://www.google.com/maps/search/?api=1&query=Mech%C3%B3n+Atelier,+Ruta+1+y+Cuesta+del+Cerro,+Merlo,+San+Luis",
+  "melina-romero-gres": "https://www.google.com/maps/search/?api=1&query=Melina+Romero+Gres,+Av.+del+Libertador+815,+Merlo,+San+Luis",
+  "mutuo-atelier": "https://www.google.com/maps/search/?api=1&query=Mutuo+Atelier,+Pablo+Tissera+1324,+Merlo,+San+Luis",
+  "umbral-arte-ceramica": "https://www.google.com/maps?q=Los+Huarpes+169,+D5883+Merlo,+San+Luis,+Argentina&ftid=0x95d2e145c7bbd17b:0xa5c6e2d6dae50282",
   "mirador-penon-colorado": "https://www.google.com/maps?cid=5791106671648760417",
   "mirador-del-tala-caido": "https://maps.app.goo.gl/RPxbJX4M8DPW5d8M6",
   "mogote-bayo": "https://maps.app.goo.gl/shwaSRKBMVzc1Lvw7",
