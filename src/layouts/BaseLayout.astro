@@ -31,7 +31,7 @@ const alternates: Record<string, string> = localeMatch
       it: `${site}/it${localeMatch[2] || '/'}`,
     }
   : {};
-const ogImage = image ?? `${site}/gallery/reservamerlo-1.jpg`;
+const ogImage = new URL(image ?? '/gallery/reservamerlo-1.jpg', site).href;
 const seo = getSeo(locale);
 const schema = includeSchema ? generateSchema(locale, site) : null;
 const breadcrumbSchema = breadcrumb

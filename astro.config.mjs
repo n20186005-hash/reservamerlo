@@ -1,3 +1,4 @@
+import { copyFile } from 'node:fs/promises';
 import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
@@ -27,6 +28,15 @@ export default defineConfig({
         },
       },
     }),
+    {
+      name: 'sitemap-alias',
+      hooks: {
+        'astro:build:done': ({ dir }) => copyFile(
+          new URL('sitemap-index.xml', dir),
+          new URL('sitemap.xml', dir),
+        ),
+      },
+    },
   ],
   vite: {
     plugins: [tailwindcss()],

@@ -1160,6 +1160,196 @@ export const places = [
         "Cerca l’angolo con Poeta Agüero e chiedi allo studio prima di scattare da vicino."
       ]
     ]
+  ],
+  [
+    "mirador-del-tala-caido",
+    "Mirador del Tala Caído",
+    "Ruta Provincial 5, Villa de Merlo, San Luis",
+    "/nearby/tala-caido.webp",
+    "https://visitarsanluis.com/localidad/villa-de-merlo/mirador-del-tala-caido",
+    null,
+    [
+      [
+        "Un balcón sobre el valle del Conlara",
+        "En la subida al Filo Serrano, hacé una pausa en el mirador del cartel de Villa de Merlo. Desde el balcón se ve la llanura del Conlara extenderse hasta las sierras del horizonte.",
+        "Desde la plataforma, encuadrá el cartel abajo y dejá espacio para el valle detrás.",
+        "",
+        "Subí por la RP 5 desde Rincón del Este y usá el acceso señalizado al mirador."
+      ],
+      [
+        "A balcony overlooking the Conlara Valley",
+        "Pause by the Villa de Merlo sign on the drive up to Filo Serrano. From the balcony, the Conlara plain stretches all the way to the hills on the horizon.",
+        "From the platform, frame the sign low in the shot with plenty of room for the valley behind it.",
+        "",
+        "Take RP 5 uphill from Rincón del Este and use the signed viewpoint entrance."
+      ],
+      [
+        "俯瞰孔拉拉河谷的山间平台",
+        "沿山路前往菲洛塞拉诺时，在写着梅尔洛地名的观景台停一停。站在平台上，可以望见孔拉拉平原一直延伸到远处的山脊。",
+        "站在平台上，把地名标牌放在画面下方，给后方的河谷留出空间。",
+        "",
+        "从林孔德尔埃斯特沿第 5 号省道上山，走有标识的观景台入口。"
+      ],
+      [
+        "Un balcone sulla valle del Conlara",
+        "Durante la salita al Filo Serrano, fermati al belvedere con la scritta Villa de Merlo. Dal balcone, la pianura del Conlara si estende fino alle colline all’orizzonte.",
+        "Dalla piattaforma, tieni la scritta nella parte bassa dell’inquadratura e lascia spazio alla valle sullo sfondo.",
+        "",
+        "Sali lungo la RP 5 da Rincón del Este e usa l’accesso segnalato al belvedere."
+      ]
+    ]
+  ],
+  [
+    "salto-del-tabaquillo",
+    "Salto del Tabaquillo",
+    "Rincón del Este, Villa de Merlo, San Luis",
+    "/nearby/tabaquillo.webp",
+    "https://agenciasanluis.com/2025/10/18/1107403-salto-del-tabaquillo-agua-naturaleza-y-sierras-para-conectar-con-la-vida/",
+    null,
+    [
+      [
+        "Una cascada serrana al final de una caminata guiada",
+        "La excursión parte de la reserva de Rincón del Este y remonta una quebrada de las Comechingones. Al final, el agua cae unos 18 metros sobre la roca.",
+        "Desde el punto que indique el guía, incluí la pared rocosa y la poza en un mismo encuadre.",
+        "",
+        "Llegá al punto de encuentro acordado con el guía; la reserva se alcanza por la RP 5 desde Merlo."
+      ],
+      [
+        "A mountain waterfall at the end of a guided hike",
+        "The hike starts at the Rincón del Este Reserve and climbs a gorge in the Comechingones. At the end, water drops about 18 metres over the rock face.",
+        "From the spot your guide points out, frame the cliff and pool together.",
+        "",
+        "Go to the meeting point agreed with your guide. RP 5 leads from Merlo to the reserve."
+      ],
+      [
+        "沿山谷徒步抵达的瀑布",
+        "从林孔德尔埃斯特保护区出发，沿科梅钦戈内斯山的一道溪谷上行。终点的水流沿岩壁落下约 18 米。",
+        "站在向导指示的位置，把岩壁和水潭拍进同一画面。",
+        "",
+        "按与向导约定的位置集合。从梅尔洛出发可沿第 5 号省道到保护区。"
+      ],
+      [
+        "Una cascata di montagna al termine di un’escursione guidata",
+        "Il percorso parte dalla riserva di Rincón del Este e risale una gola delle Comechingones. Alla fine l’acqua scende per circa 18 metri lungo la parete rocciosa.",
+        "Dal punto indicato dalla guida, inquadra insieme la parete e la pozza.",
+        "",
+        "Raggiungi il punto concordato con la guida. Da Merlo si arriva alla riserva lungo la RP 5."
+      ]
+    ]
+  ],
+  [
+    "biblioteca-leopoldo-lugones",
+    "Biblioteca Popular Leopoldo Lugones",
+    "Piedra Blanca Arriba, Villa de Merlo, San Luis",
+    "/nearby/biblioteca-lugones.jpg",
+    "https://visitarsanluis.com/localidad/villa-de-merlo/biblioteca-popular-leopoldo-lugones",
+    "Biblioteca Popular Leopoldo Lugones",
+    [
+      [
+        "De depósito del molino a biblioteca de barrio",
+        "La casita rosada de Piedra Blanca Arriba guardaba el grano y la harina del molino hidráulico. Hoy alberga una biblioteca popular con obras de escritores de la zona.",
+        "Desde el frente, componé una foto con el rótulo de la biblioteca y los bancos de colores.",
+        "",
+        "Andá a Piedra Blanca Arriba y usá la entrada de la biblioteca, cerca del arroyo y de El Viejo Molino."
+      ],
+      [
+        "From mill storehouse to neighbourhood library",
+        "The little pink house in Piedra Blanca Arriba once stored grain and flour for the watermill. Now it houses a community library with works by local writers.",
+        "Photograph the library sign and colourful benches together from the front.",
+        "",
+        "Head to Piedra Blanca Arriba and use the library entrance near the stream and El Viejo Molino."
+      ],
+      [
+        "从磨坊粮仓到社区图书馆",
+        "彼德拉布兰卡上区这座粉色小屋曾替水磨坊储存谷物和面粉，如今是收藏当地作家作品的社区图书馆。",
+        "从正面把图书馆招牌和彩色长椅拍进同一画面。",
+        "",
+        "前往彼德拉布兰卡上区，从靠近小溪和旧磨坊保护区的图书馆入口进入。"
+      ],
+      [
+        "Da granaio del mulino a biblioteca di quartiere",
+        "La casetta rosa di Piedra Blanca Arriba un tempo custodiva grano e farina per il mulino ad acqua. Oggi ospita una biblioteca di quartiere con opere di scrittori locali.",
+        "Dal davanti, fotografa insieme l’insegna della biblioteca e le panchine colorate.",
+        "",
+        "Vai a Piedra Blanca Arriba e usa l’ingresso della biblioteca, vicino al torrente e a El Viejo Molino."
+      ]
+    ]
+  ],
+  [
+    "parque-recreativo",
+    "Parque Recreativo de Villa de Merlo",
+    "Avenida del Libertador San Martín, Barranca Colorada, Villa de Merlo, San Luis",
+    "/nearby/parque-recreativo.jpg",
+    "https://visitarsanluis.com/localidad/villa-de-merlo/parque-recreativo",
+    "Municipalidad de Villa de Merlo",
+    [
+      [
+        "Juegos y canchas en Barranca Colorada",
+        "El parque reúne espacios verdes, juegos y canchas. Para una salida corta en familia, empezá por los juegos y dejá las canchas para una segunda vuelta.",
+        "Desde el camino público, encuadrá el césped y las canchas con la sierra al fondo.",
+        "",
+        "Buscá el acceso por avenida del Libertador San Martín en el barrio Barranca Colorada."
+      ],
+      [
+        "Playgrounds and sports courts in Barranca Colorada",
+        "The park brings together lawns, playgrounds and sports courts. For a short family visit, start at the playground and try the courts on a second lap.",
+        "From a public path, frame the lawn and courts with the hills in the background.",
+        "",
+        "Find the entrance on Avenida del Libertador San Martín in the Barranca Colorada neighbourhood."
+      ],
+      [
+        "巴兰卡科洛拉达的游乐区和运动场",
+        "公园里有草地、儿童游乐区和运动场。带孩子短游时可以先玩游乐设施，之后再去球场转一圈。",
+        "站在公共小路上，把草地、球场和远处的山一起拍进画面。",
+        "",
+        "入口位于巴兰卡科洛拉达街区的解放者圣马丁大道。"
+      ],
+      [
+        "Giochi e campi sportivi a Barranca Colorada",
+        "Il parco riunisce prati, giochi e campi sportivi. Per una breve visita in famiglia, parti dai giochi e passa ai campi in un secondo giro.",
+        "Da un vialetto pubblico, inquadra il prato e i campi con le colline sullo sfondo.",
+        "",
+        "Cerca l’ingresso su Avenida del Libertador San Martín, nel quartiere Barranca Colorada."
+      ]
+    ]
+  ],
+  [
+    "santuario-medalla-milagrosa",
+    "Santuario Nuestra Señora de la Medalla Milagrosa",
+    "Rincón del Este, Villa de Merlo, San Luis",
+    "/nearby/medalla-milagrosa.jpg",
+    "https://villademerlo.tur.ar/como-moverse-en-la-ciudad/colectivo-urbano/",
+    null,
+    [
+      [
+        "Una parada de devoción en el barrio de Rincón",
+        "Antes de subir a las reservas, acercate al santuario del barrio. La fachada de ladrillo y el techo a dos aguas marcan la entrada.",
+        "Desde el frente, incluí el vértice del techo, el rótulo y las placas junto a la puerta.",
+        "",
+        "Desde la Terminal Vieja de Merlo, tomá el colectivo El Merlino con cartel Rincón, que pasa por el santuario."
+      ],
+      [
+        "A place of devotion in Rincón",
+        "Stop at the neighbourhood shrine before heading uphill to the reserves. The brick façade and pitched roof mark the entrance.",
+        "From the front, include the roof peak, the sign and the plaques by the door.",
+        "",
+        "From Merlo’s old bus terminal, take the El Merlino bus marked Rincón. It passes the shrine."
+      ],
+      [
+        "林孔街区的一处信仰地标",
+        "上山去保护区前，可先到这座街区朝圣堂。砖砌立面和双坡屋顶是辨认入口的标志。",
+        "从正面把屋脊尖顶、招牌和门边纪念牌一起拍入画面。",
+        "",
+        "从梅尔洛旧客运站乘车牌写着 Rincón 的 El Merlino 公交，线路途经朝圣堂。"
+      ],
+      [
+        "Una sosta di devozione nel quartiere di Rincón",
+        "Prima di salire verso le riserve, fermati al santuario del quartiere. La facciata in mattoni e il tetto a due falde segnalano l’ingresso.",
+        "Dal davanti, inquadra il colmo del tetto, l’insegna e le targhe vicino alla porta.",
+        "",
+        "Dalla vecchia autostazione di Merlo prendi l’autobus El Merlino con la scritta Rincón, che passa davanti al santuario."
+      ]
+    ]
   ]
 ] as const;
 export const labels = {
@@ -1229,7 +1419,8 @@ export const nearbyRoutes = [
       "plaza-sobremonte",
       "capilla-del-rosario",
       "casa-del-poeta-aguero",
-      "casa-museo-palmira-scrosoppi"
+      "casa-museo-palmira-scrosoppi",
+      "parque-recreativo"
     ],
     [
       [
@@ -1256,6 +1447,7 @@ export const nearbyRoutes = [
       "museo-lolma",
       "viejo-molino",
       "casa-del-bicentenario",
+      "biblioteca-leopoldo-lugones",
       "algarrobo-abuelo"
     ],
     [
@@ -1308,8 +1500,11 @@ export const nearbyRoutes = [
     "circuito-serrano",
     [
       "balneario-rincon",
+      "santuario-medalla-milagrosa",
       "museo-kurteff",
       "mogote-bayo",
+      "salto-del-tabaquillo",
+      "mirador-del-tala-caido",
       "mirador-del-sol",
       "filo-serrano"
     ],

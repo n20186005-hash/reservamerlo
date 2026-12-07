@@ -6,6 +6,11 @@ type Localized = Record<Locale, string>;
 type Kind = 'reserve' | 'museum' | 'chapel' | 'beach' | 'waterfall' | 'viewpoint' | 'public' | 'studio';
 
 export const placeKinds: Record<PlaceId, Kind> = {
+  "mirador-del-tala-caido": "viewpoint",
+  "salto-del-tabaquillo": "waterfall",
+  "biblioteca-leopoldo-lugones": "museum",
+  "parque-recreativo": "public",
+  "santuario-medalla-milagrosa": "chapel",
   'viejo-molino': 'reserve',
   'museo-lolma': 'museum',
   'mogote-bayo': 'reserve',
@@ -328,6 +333,19 @@ export const practicalLabels = {
 } as const;
 
 export const venueDetails: Partial<Record<PlaceId, { hours?: Localized; costs?: Localized; source: string }>> = {
+  'mirador-del-tala-caido': {
+    costs: { es: 'Acceso gratuito.', en: 'Free admission.', zh: '免费开放。', it: 'Ingresso gratuito.' },
+    source: 'https://villademerlo.tur.ar/como-moverse-en-la-ciudad/vehiculo-propio/',
+  },
+  'salto-del-tabaquillo': {
+    costs: {
+      es: 'Consultá al guía por el precio de la excursión y qué incluye.',
+      en: 'Ask your guide for the excursion price and what it includes.',
+      zh: '请向向导询问徒步费用及所含服务。',
+      it: 'Chiedi alla guida il prezzo dell’escursione e che cosa comprende.',
+    },
+    source: 'https://villademerlo.tur.ar/circuitos/',
+  },
   "bajo-de-veliz": {
     "hours": {
       "es": "Todos los días, 9:00–15:00.",
@@ -441,6 +459,36 @@ export const venueDetails: Partial<Record<PlaceId, { hours?: Localized; costs?: 
 };
 
 export const localHighlights = {
+  "mirador-del-tala-caido": [
+    "El tala inclinado que da nombre al mirador es un árbol nativo. Mirá cómo el paisaje cambia del monte del primer plano a las parcelas del valle.",
+    "The leaning tala tree that gives the viewpoint its name is a native species. Watch the landscape shift from the scrub in the foreground to the fields on the valley floor.",
+    "观景台得名于一棵倾斜的本地塔拉树。留意视野如何从近处的灌木过渡到谷底的田块。",
+    "Il tala inclinato da cui prende il nome il belvedere è un albero autoctono. Osserva il passaggio dalla vegetazione in primo piano ai campi sul fondovalle."
+  ],
+  "salto-del-tabaquillo": [
+    "El salto lleva el nombre del tabaquillo, árbol nativo de las sierras altas. Mirá cómo cambia la vegetación entre el cauce y las laderas.",
+    "The waterfall takes its name from the tabaquillo, a tree native to the high hills. Watch how the vegetation changes between the streambed and the slopes.",
+    "瀑布以高山原生树种塔巴基略命名。沿途留意溪床与坡地植被的变化。",
+    "La cascata prende il nome dal tabaquillo, un albero autoctono delle zone più alte. Osserva come cambia la vegetazione tra il letto del torrente e i pendii."
+  ],
+  "biblioteca-leopoldo-lugones": [
+    "La construcción de adobe data de 1840. Las cañas del techo y las vigas de algarrobo muestran los materiales empleados en las antiguas construcciones de la zona.",
+    "The adobe building dates to 1840. The reed roof and carob beams show the materials used in old buildings in the area.",
+    "土坯小屋建于 1840 年。屋顶的芦苇和角豆木梁保留了当地旧式建筑的用材特色。",
+    "L’edificio in adobe risale al 1840. Il tetto in canne e le travi di carrubo mostrano i materiali delle vecchie costruzioni della zona."
+  ],
+  "parque-recreativo": [
+    "El predio combina espacios de paseo con instalaciones deportivas. La pileta y las canchas tienen condiciones de uso propias.",
+    "The grounds combine walking areas and sports facilities. The pool and courts have their own conditions of use.",
+    "园内有步行区和运动设施。游泳池和球场各有使用规则。",
+    "Il parco abbina zone per passeggiare e impianti sportivi. La piscina e i campi hanno regole di utilizzo proprie."
+  ],
+  "santuario-medalla-milagrosa": [
+    "Las placas junto a la entrada recuerdan la proclamación del templo como santuario en 1984 y su décimo aniversario.",
+    "Plaques at the entrance mark the church’s designation as a shrine in 1984 and its tenth anniversary.",
+    "入口旁的纪念牌记录了教堂在 1984 年获定为朝圣堂，以及此事十周年的纪念。",
+    "Le targhe all’ingresso ricordano la proclamazione della chiesa a santuario nel 1984 e il suo decimo anniversario."
+  ],
   "viejo-molino": [
     "Los cimientos del molino explican el nombre de la reserva. Compará ese rastro de trabajo junto al agua con el cauce y el monte que se cuidan hoy.",
     "The mill foundations explain the reserve’s name. Compare that trace of work beside the water with the stream and woodland conserved today.",

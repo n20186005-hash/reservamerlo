@@ -1,4 +1,114 @@
 export const visitDetails = {
+  "mirador-del-tala-caido": [
+    [
+      "Después de mirar el valle desde el cartel, buscá el inicio señalizado del sendero de la Vieja Calera si querés alargar la parada.",
+      "¿Se cobra entrada al mirador?",
+      "Turismo de Merlo indica que la visita al mirador es gratuita."
+    ],
+    [
+      "After taking in the valley from the sign, look for the marked start of the Old Lime Kiln Trail if you want a longer stop.",
+      "Is admission to the viewpoint free?",
+      "Merlo Tourism lists the viewpoint as free to visit."
+    ],
+    [
+      "在标牌旁看完河谷，想多走一段可找旧石灰窑步道的起点标志。",
+      "观景台收费吗？",
+      "梅尔洛旅游部门将观景台列为免费景点。"
+    ],
+    [
+      "Dopo aver guardato la valle dalla scritta, cerca l’imbocco segnalato del sentiero della Vecchia Fornace se vuoi allungare la sosta.",
+      "Si paga per entrare al belvedere?",
+      "L’ufficio turistico di Merlo indica che la visita è gratuita."
+    ]
+  ],
+  "salto-del-tabaquillo": [
+    [
+      "Encontrate con el guía en la reserva, seguí la quebrada hasta el salto y regresá con el grupo.",
+      "¿Hace falta contratar guía?",
+      "Turismo de Merlo indica que la caminata al salto se realiza con guía habilitado."
+    ],
+    [
+      "Meet your guide at the reserve, follow the gorge to the falls and return with the group.",
+      "Do I need to hire a guide?",
+      "Merlo Tourism lists the waterfall hike as an outing with a licensed guide."
+    ],
+    [
+      "在保护区与向导会合，沿溪谷走到瀑布，再随队返回。",
+      "需要预约向导吗？",
+      "梅尔洛旅游部门指引游客由持证向导带领前往瀑布。"
+    ],
+    [
+      "Incontra la guida alla riserva, risali la gola fino alla cascata e rientra con il gruppo.",
+      "Occorre prenotare una guida?",
+      "L’ufficio turistico di Merlo indica che l’escursione si svolge con una guida abilitata."
+    ]
+  ],
+  "biblioteca-leopoldo-lugones": [
+    [
+      "Mirá la casa desde el frente, preguntá por la colección local si la sala está abierta y seguí hacia la reserva del molino.",
+      "¿Por qué lleva el nombre de Leopoldo Lugones?",
+      "El escritor pasó temporadas en Piedra Blanca, donde vivía la familia de su esposa."
+    ],
+    [
+      "Look at the front of the house, ask about the local collection if the reading room is open and continue to the mill reserve.",
+      "Why is it named after Leopoldo Lugones?",
+      "The writer spent time in Piedra Blanca, where his wife’s family lived."
+    ],
+    [
+      "先看小屋正面，阅览室开放时可询问本地作家馆藏，然后前往旧磨坊保护区。",
+      "为何以卢戈内斯命名？",
+      "作家卢戈内斯曾在彼德拉布兰卡住过一段时间，他妻子的家人住在这里。"
+    ],
+    [
+      "Guarda la facciata, chiedi della raccolta locale se la sala è aperta e prosegui verso la riserva del mulino.",
+      "Perché è intitolata a Leopoldo Lugones?",
+      "Lo scrittore soggiornò a Piedra Blanca, dove abitava la famiglia di sua moglie."
+    ]
+  ],
+  "parque-recreativo": [
+    [
+      "Ubicá primero los juegos y las canchas; elegí una actividad y dejá tiempo para caminar por el predio.",
+      "¿El ingreso al parque incluye la pileta?",
+      "Organizá el paseo y la visita a la pileta por separado: la pileta tiene horarios propios."
+    ],
+    [
+      "Find the playground and the courts first, choose an activity and leave time to walk around the grounds.",
+      "Does park entry include the pool?",
+      "Plan the park visit and a swim separately. The pool has its own opening hours."
+    ],
+    [
+      "先找到游乐区和球场，选一项活动，再留点时间绕公园走一圈。",
+      "入园后就能游泳吗？",
+      "逛公园和游泳可以分开安排，泳池有独立的开放时间。"
+    ],
+    [
+      "Individua prima i giochi e i campi, scegli un’attività e tieni un po’ di tempo per una passeggiata nel parco.",
+      "L’ingresso al parco include la piscina?",
+      "Organizza separatamente la passeggiata e il bagno. La piscina ha orari propri."
+    ]
+  ],
+  "santuario-medalla-milagrosa": [
+    [
+      "Empezá por las placas de la fachada. Si el templo está abierto, entrá en silencio antes de seguir al Museo Kurteff.",
+      "¿Puedo llegar sin auto?",
+      "Sí. La línea urbana de El Merlino con cartel Rincón pasa por el santuario."
+    ],
+    [
+      "Start at the plaques on the façade. If the church is open, step in quietly before continuing to the Kurteff Museum.",
+      "Can I get there without a car?",
+      "Yes. Take the El Merlino city bus marked Rincón for the shrine."
+    ],
+    [
+      "先看立面上的纪念牌。教堂开放时可安静入内，然后再前往库尔捷夫博物馆。",
+      "不开车能到吗？",
+      "可以。车牌写着 Rincón 的 El Merlino 市内公交经过教堂。"
+    ],
+    [
+      "Comincia dalle targhe sulla facciata. Se la chiesa è aperta, entra in silenzio prima di proseguire al Museo Kurteff.",
+      "Ci si arriva senza auto?",
+      "Sì. L’autobus urbano El Merlino con la scritta Rincón passa dal santuario."
+    ]
+  ],
   "viejo-molino": [
     [
       "Desde Piedra Blanca Arriba, seguí el sendero sombreado hasta el arroyo y regresá por el mismo acceso.",
@@ -735,6 +845,14 @@ export const detailLabels = {
 } as const;
 
 export const placeManagement = {
+  "biblioteca-leopoldo-lugones": [
+    "Biblioteca Popular Leopoldo Lugones",
+    "https://noticiasvillademerlo.com/la-biblioteca-popular-lugones-celebra-30-anos-de-historia-en-piedra-blanca/"
+  ],
+  "parque-recreativo": [
+    "Municipalidad de Villa de Merlo",
+    "https://www.infomerlo.com/noticias/2019/03/21/27724-el-parque-recreativo-de-villa-de-merlo-suma-obras-de-acondicionamiento"
+  ],
   "viejo-molino": [
     "Municipalidad de Villa de Merlo",
     "https://villademerlo.tur.ar/circuitos/"
@@ -766,6 +884,24 @@ export const placeManagement = {
 } as const;
 
 export const accessNotes = {
+  "salto-del-tabaquillo": [
+    "Coordiná la salida con un guía habilitado y consultá a Turismo de Merlo por el acceso.",
+    "Arrange the hike with a licensed guide and consult Merlo Tourism about access.",
+    "请与持证向导约定出发时间，向梅尔洛旅游部门咨询入口。",
+    "Organizza l’escursione con una guida abilitata e chiedi all’ufficio turistico di Merlo informazioni sull’accesso."
+  ],
+  "mirador-del-tala-caido": [
+    "Para el acceso y los senderos, consultá a la Secretaría de Turismo de Villa de Merlo.",
+    "For access and trails, contact the Villa de Merlo tourism office.",
+    "有关入口与步道，请联系梅尔洛旅游部门。",
+    "Per l’accesso e i sentieri, rivolgiti all’ufficio turistico di Villa de Merlo."
+  ],
+  "santuario-medalla-milagrosa": [
+    "Consultá los avisos del santuario para las celebraciones y el ingreso.",
+    "Check the shrine’s notices for services and visiting access.",
+    "礼拜和参观安排请看教堂公告。",
+    "Consulta gli avvisi del santuario per le celebrazioni e l’accesso."
+  ],
   "balneario-el-talar": [
     "La Municipalidad de Los Molles publica los servicios y el acceso al complejo.",
     "The Municipality of Los Molles publishes the complex’s services and access information.",
@@ -814,6 +950,36 @@ export const managementLabels = {
 } as const;
 
 export const photoSpots = {
+  "mirador-del-tala-caido": [
+    "Desde la plataforma, encuadrá el cartel abajo y dejá espacio para el valle detrás.",
+    "From the platform, frame the sign low in the shot with plenty of room for the valley behind it.",
+    "站在平台上，把地名标牌放在画面下方，给后方的河谷留出空间。",
+    "Dalla piattaforma, tieni la scritta nella parte bassa dell’inquadratura e lascia spazio alla valle sullo sfondo."
+  ],
+  "salto-del-tabaquillo": [
+    "Desde el punto que indique el guía, incluí la pared rocosa y la poza en un mismo encuadre.",
+    "From the spot your guide points out, frame the cliff and pool together.",
+    "站在向导指示的位置，把岩壁和水潭拍进同一画面。",
+    "Dal punto indicato dalla guida, inquadra insieme la parete e la pozza."
+  ],
+  "biblioteca-leopoldo-lugones": [
+    "Desde el frente, componé una foto con el rótulo de la biblioteca y los bancos de colores.",
+    "Photograph the library sign and colourful benches together from the front.",
+    "从正面把图书馆招牌和彩色长椅拍进同一画面。",
+    "Dal davanti, fotografa insieme l’insegna della biblioteca e le panchine colorate."
+  ],
+  "parque-recreativo": [
+    "Desde el camino público, encuadrá el césped y las canchas con la sierra al fondo.",
+    "From a public path, frame the lawn and courts with the hills in the background.",
+    "站在公共小路上，把草地、球场和远处的山一起拍进画面。",
+    "Da un vialetto pubblico, inquadra il prato e i campi con le colline sullo sfondo."
+  ],
+  "santuario-medalla-milagrosa": [
+    "Desde el frente, incluí el vértice del techo, el rótulo y las placas junto a la puerta.",
+    "From the front, include the roof peak, the sign and the plaques by the door.",
+    "从正面把屋脊尖顶、招牌和门边纪念牌一起拍入画面。",
+    "Dal davanti, inquadra il colmo del tetto, l’insegna e le targhe vicino alla porta."
+  ],
   "viejo-molino": [
     "Desde el sendero, encuadrá un tramo de agua con raíces o ramas en el primer plano.",
     "Frame a stretch of stream from the path with roots or branches in the foreground.",
@@ -1001,3 +1167,106 @@ export const photoSpots = {
     "Chiedi il permesso e confronta da vicino una finitura liscia e una superficie in rilievo."
   ]
 } as const;
+
+export const additionalPlaceNames = {
+  "mirador-del-tala-caido": [
+    "Mirador del Tala Caído",
+    "Tala Caído Viewpoint",
+    "塔拉卡伊多观景台",
+    "Belvedere del Tala Caído"
+  ],
+  "salto-del-tabaquillo": [
+    "Salto del Tabaquillo",
+    "Tabaquillo Falls",
+    "塔巴基略瀑布",
+    "Cascata del Tabaquillo"
+  ],
+  "biblioteca-leopoldo-lugones": [
+    "Biblioteca Popular Leopoldo Lugones",
+    "Leopoldo Lugones Public Library",
+    "莱奥波尔多·卢戈内斯公共图书馆",
+    "Biblioteca popolare Leopoldo Lugones"
+  ],
+  "parque-recreativo": [
+    "Parque Recreativo de Villa de Merlo",
+    "Villa de Merlo Recreational Park",
+    "梅尔洛休闲公园",
+    "Parco ricreativo di Villa de Merlo"
+  ],
+  "santuario-medalla-milagrosa": [
+    "Santuario de la Medalla Milagrosa",
+    "Our Lady of the Miraculous Medal Shrine",
+    "圣母显灵圣牌朝圣堂",
+    "Santuario della Madonna della Medaglia Miracolosa"
+  ]
+} as const;
+
+export const photoSources = {
+  "mirador-del-tala-caido": "https://visitarsanluis.com/blog/post/mirador-del-tala-caido-sacate-una-foto-en-merlo",
+  "salto-del-tabaquillo": "https://www.tur.com/merlo-174/trekking-al-salto-del-tabaquillo-desde-merlo-2626",
+  "biblioteca-leopoldo-lugones": "https://noticiasvillademerlo.com/la-biblioteca-popular-lugones-celebra-30-anos-de-historia-en-piedra-blanca/",
+  "parque-recreativo": "https://www.infomerlo.com/noticias/2019/03/21/27724-el-parque-recreativo-de-villa-de-merlo-suma-obras-de-acondicionamiento",
+  "santuario-medalla-milagrosa": "https://www.tripadvisor.com/Attraction_Review-g312787-d32851742-Reviews-Santuario_Nuestra_Senora_de_La_Medalla_Milagrosa-Merlo_Province_of_San_Luis_Cuyo.html"
+} as const;
+
+export const officialMaps = {
+  "mirador-del-tala-caido": "https://maps.app.goo.gl/RPxbJX4M8DPW5d8M6",
+  "mogote-bayo": "https://maps.app.goo.gl/shwaSRKBMVzc1Lvw7",
+  "mirador-del-sol": "https://maps.app.goo.gl/T2GCThCPPwPTLKHn9",
+  "filo-serrano": "https://maps.app.goo.gl/SgVnfHZ9nSnfMQ8d6",
+  "arroyo-pasos-malos": "https://maps.app.goo.gl/RmNZgVobwURCEk848",
+  "viejo-molino": "https://maps.app.goo.gl/dkA773ommVLs8zuX9",
+  "algarrobo-abuelo": "https://maps.app.goo.gl/CApVeZAHtMh9zx3x7",
+  "balneario-el-talar": "https://maps.app.goo.gl/WgUcQDYLbLrk7Gcj9",
+  "dique-piscu-yaco": "https://maps.app.goo.gl/sTFN6KHbyMJsTzrb8",
+  "chorro-san-ignacio": "https://maps.app.goo.gl/qUQWDfWfe3dXhx9K9"
+} as const;
+
+export const existingChineseNames: Partial<Record<string, string>> = {
+  "viejo-molino": "旧磨坊市立自然保护区",
+  "museo-lolma": "洛尔马地方博物馆",
+  "mogote-bayo": "莫戈特巴约省立保护区",
+  "bajo-de-veliz": "巴霍德韦利斯省立公园",
+  "capilla-del-rosario": "玫瑰圣母历史小堂",
+  "casa-del-poeta-aguero": "诗人阿圭罗故居",
+  "casa-museo-palmira-scrosoppi": "帕尔米拉·斯科罗皮故居博物馆",
+  "balneario-el-talar": "埃尔塔拉尔溪畔浴场",
+  "dique-piscu-yaco": "皮斯库亚科水库",
+  "plaza-sobremonte": "索夫雷蒙特广场",
+  "museo-kurteff": "库尔捷夫博物馆",
+  "casa-del-bicentenario": "二百周年文化馆",
+  "algarrobo-abuelo": "古角豆树",
+  "mirador-del-sol": "太阳观景台",
+  "filo-serrano": "菲洛塞拉诺山脊",
+  "balneario-rincon": "林孔溪畔浴场",
+  "arroyo-pasos-malos": "帕索斯马洛斯溪",
+  "cascada-olvidada": "遗忘瀑布",
+  "cascada-esmeralda": "翡翠瀑布",
+  "chorro-san-ignacio": "圣伊格纳西奥瀑布",
+  "monasterio-de-belen": "贝伦修道院",
+  "capilla-sagrada-familia": "圣家小堂",
+  "reloj-solar-ojo-del-tiempo": "时间之眼日晷",
+  "arena-arte": "阿雷纳艺术馆",
+  "casa-emaus": "埃马乌斯艺术之家",
+  "la-celina": "拉塞利纳",
+  "las-casitas-diseno": "拉斯卡西塔斯设计工坊",
+  "mechon-atelier": "梅琼工作室",
+  "melina-romero-gres": "梅丽娜·罗梅罗炻器工坊",
+  "mutuo-atelier": "穆图奥工作室",
+  "umbral-arte-ceramica": "乌姆布拉尔陶艺工坊"
+};
+
+const googleTravelSnapshot = {
+  date: '2026-12-07',
+  source: 'https://www.google.com/travel/hotels/entity/CgoI-Z6E1fanh7UmEAE?gl=ar&hl=es-419',
+} as const;
+
+export const placeRatings: Partial<Record<string, readonly [number, number]>> = {
+  'salto-del-tabaquillo': [4.7, 258],
+  'mogote-bayo': [4.7, 123],
+  'casa-del-poeta-aguero': [4.7, 2045],
+  'viejo-molino': [4.2, 1568],
+  'algarrobo-abuelo': [4.2, 10745],
+};
+
+export { googleTravelSnapshot };
