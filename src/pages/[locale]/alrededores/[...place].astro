@@ -45,7 +45,8 @@ const isSieteSaltos = place?.[0] === 'los-siete-saltos';
 const mapQuery = isSieteSaltos ? 'Los 7 Saltos, Los Molles, San Luis, Argentina' : place && `${place[1]}, ${place[2]}`;
 const reviewMap = mapQuery ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQuery)}` : '';
 const map = place ? (officialMaps[place[0] as keyof typeof officialMaps] ?? reviewMap) : '';
-const trailhead = isSieteSaltos ? officialMaps['balneario-el-talar'] : null;
+const beginsAtElTalar = isSieteSaltos || place?.[0] === 'cascada-del-aguilucho';
+const trailhead = beginsAtElTalar ? officialMaps['balneario-el-talar'] : null;
 const trailheadLabel = {
   es: 'Punto de partida en El Talar',
   en: 'Trail start at El Talar',

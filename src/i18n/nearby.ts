@@ -1502,6 +1502,158 @@ export const places = [
         "Lascia la RP 1 verso il centro di Papagayos e cerca la cappella di fronte a Plaza Sarmiento."
       ]
     ]
+  ],
+  [
+    "mirador-penon-colorado",
+    "Mirador del Peñón Colorado",
+    "Camino a Pasos Malos, Villa de Merlo, San Luis",
+    "/nearby/penon-colorado.webp",
+    "https://visitarsanluis.com/localidad/villa-de-merlo/mirador-del-penon-colorado",
+    null,
+    [
+      [
+        "Una loma con vista al arroyo El Tigre",
+        "Subí al monolito por el sendero de ripio. Desde arriba se distinguen las laderas del arroyo El Tigre, Chumamaya y la planicie del Conlara.",
+        "Desde el monolito, encuadrá las casas de Chumamaya abajo y el valle al fondo.",
+        "",
+        "Buscá el camino peatonal al norte del ex Casino Dos Venados, o acercate desde avenida Dos Venados por el camino a Pasos Malos."
+      ],
+      [
+        "A hill overlooking El Tigre stream",
+        "Follow the gravel path up to the stone marker. From the top you can see the slopes along El Tigre stream, Chumamaya and the Conlara plain.",
+        "From the stone marker, frame the houses of Chumamaya below and the valley beyond.",
+        "",
+        "Look for the footpath north of the former Dos Venados Casino, or approach from Avenida Dos Venados along the road to Pasos Malos."
+      ],
+      [
+        "俯瞰埃尔蒂格雷溪的山丘",
+        "沿碎石步道走到山顶石碑，从这里可以看见埃尔蒂格雷溪两侧山坡、丘马马亚和孔拉拉平原。",
+        "从石碑旁把下方的丘马马亚房屋与远处河谷拍进同一画面。",
+        "",
+        "可从多斯韦纳多斯旧赌场北侧步道上山，也可从多斯韦纳多斯大道经帕索斯马洛斯公路接近。"
+      ],
+      [
+        "Una collina sopra il torrente El Tigre",
+        "Sali fino al cippo lungo il sentiero di ghiaia. Dalla cima si vedono i pendii del torrente El Tigre, Chumamaya e la pianura del Conlara.",
+        "Dal cippo inquadra le case di Chumamaya in basso e la valle sullo sfondo.",
+        "",
+        "Cerca il sentiero a nord dell’ex casinò Dos Venados, oppure segui la strada per Pasos Malos da Avenida Dos Venados."
+      ]
+    ]
+  ],
+  [
+    "mirador-cabeza-del-indio",
+    "Mirador Cabeza del Indio",
+    "Camino a Pasos Malos, Villa de Merlo, San Luis",
+    "/nearby/cabeza-del-indio.webp",
+    "https://visitarsanluis.com/localidad/villa-de-merlo/mirador-cabeza-del-indio",
+    null,
+    [
+      [
+        "Una torre al pie de las Comechingones",
+        "Desde el predio se abre la vista sobre Merlo y los pueblos del Conlara. La torre y el patio gastronómico se distinguen entre los molles del lugar.",
+        "Encuadrá la torre desde el patio, con la piedra y la madera en primer plano.",
+        "",
+        "Cerca del final del camino asfaltado a Pasos Malos, seguí el cartel del mirador hacia la calle angosta de tierra."
+      ],
+      [
+        "A tower at the foot of the Comechingones",
+        "The grounds overlook Merlo and the towns of the Conlara Valley. The viewing tower and dining courtyard stand among native molle trees.",
+        "Photograph the tower from the courtyard with stone and timber in the foreground.",
+        "",
+        "Near the end of the paved road to Pasos Malos, follow the viewpoint sign onto the narrow dirt lane."
+      ],
+      [
+        "科梅钦戈内斯山脚下的观景塔",
+        "从园区可以俯瞰梅尔洛和孔拉拉河谷的城镇。观景塔和餐饮庭院坐落在当地的莫列树之间。",
+        "从庭院拍观景塔，可以用石墙和木构件作前景。",
+        "",
+        "快到帕索斯马洛斯铺装道路尽头时，按观景台指示牌转入狭窄土路。"
+      ],
+      [
+        "Una torre ai piedi delle Comechingones",
+        "Dal complesso si vedono Merlo e i paesi della valle del Conlara. La torre panoramica e il cortile del ristorante emergono tra gli alberi di molle.",
+        "Fotografa la torre dal cortile, con pietra e legno in primo piano.",
+        "",
+        "Verso la fine della strada asfaltata per Pasos Malos, segui il cartello del belvedere sulla stretta strada sterrata."
+      ]
+    ]
+  ],
+  [
+    "cascada-del-aguilucho",
+    "Cascada del Aguilucho",
+    "Arroyo Los Molles, Los Molles, San Luis",
+    "/nearby/cascada-aguilucho.webp",
+    "https://losmolles.gob.ar/que-hacer-en-los-molles/",
+    null,
+    [
+      [
+        "Una caída de agua al final de un recorrido por el cauce",
+        "El sendero sigue el arroyo Los Molles y pasa por sectores de roca. El municipio clasifica la excursión como de dificultad media y exige guía habilitado.",
+        "Desde donde indique el guía, encuadrá el agua sobre los escalones de roca.",
+        "",
+        "Entrá en Los Molles desde la RP 1 y acordá con el guía el encuentro en El Talar."
+      ],
+      [
+        "A cascade at the end of a streambed hike",
+        "The route follows Los Molles stream across rocky sections. The municipality grades the hike as moderate and requires a licensed guide.",
+        "From the spot your guide selects, frame the water spilling over the ledges.",
+        "",
+        "Turn into Los Molles from RP 1 and confirm your meeting point at El Talar with the guide."
+      ],
+      [
+        "沿溪床抵达的一道山间瀑布",
+        "路线沿洛斯莫列斯溪前行，途中经过岩石路段。镇政府将徒步列为中等难度，并要求持证向导带领。",
+        "站在向导指示的位置，拍下水流跌过岩阶的画面。",
+        "",
+        "从 1 号省道转入洛斯莫列斯，向向导确认在埃尔塔拉尔的集合地点。"
+      ],
+      [
+        "Una cascata alla fine di un percorso lungo il torrente",
+        "Il percorso segue il torrente Los Molles e attraversa tratti rocciosi. Il comune indica una difficoltà media e richiede una guida abilitata.",
+        "Dal punto indicato dalla guida inquadra l’acqua che scende sui gradoni di roccia.",
+        "",
+        "Dalla RP 1 entra a Los Molles e conferma con la guida il punto d’incontro a El Talar."
+      ]
+    ]
+  ],
+  [
+    "arroyo-papagayos",
+    "Arroyo Papagayos",
+    "Acceso al balneario natural, Papagayos, San Luis",
+    "/nearby/arroyo-papagayos.webp",
+    "https://visitarsanluis.com/blog/post/arroyo-papagayos",
+    null,
+    [
+      [
+        "Pozones entre paredes de roca",
+        "El balneario natural ocupa un tramo serrano del arroyo. Desde el acceso se ofrecen caminatas hacia Pozo Cristal y por el Circuito Corralito, junto a un afluente.",
+        "Desde la orilla firme, incluí el agua y ambas paredes de la quebrada.",
+        "",
+        "Desde Papagayos, seguí por la RP 1 hacia el sur, cruzá el puente del arroyo y girá al este. El acceso queda a unos dos kilómetros del desvío."
+      ],
+      [
+        "Rock-walled pools in the foothills",
+        "The natural swimming area lies on a mountain stretch of the stream. From the access area, walks lead toward Pozo Cristal and along the Corralito route beside a tributary.",
+        "From solid ground on the bank, frame the water with both sides of the gorge.",
+        "",
+        "From Papagayos, take RP 1 south, cross the stream bridge and turn east. The access is about two kilometres from the turnoff."
+      ],
+      [
+        "岩壁之间的山间水潭",
+        "天然浴场位于溪流的山间河段。从入口可走向水晶潭，也可沿支流走科拉利托环线。",
+        "站在稳固的岸边，把水面和两侧峡谷岩壁放进同一画面。",
+        "",
+        "从帕帕加约斯沿 1 号省道南行，过溪桥后向东转，沿支路约两公里到入口。"
+      ],
+      [
+        "Pozze tra pareti di roccia",
+        "Il balneario naturale occupa un tratto montano del torrente. Dall’accesso partono passeggiate verso Pozo Cristal e lungo il circuito Corralito, accanto a un affluente.",
+        "Da un punto stabile sulla riva, inquadra l’acqua e le due pareti della gola.",
+        "",
+        "Da Papagayos segui la RP 1 verso sud, attraversa il ponte sul torrente e gira a est. L’accesso dista circa due chilometri dalla deviazione."
+      ]
+    ]
   ]
 ] as const;
 export const labels = {
@@ -1626,11 +1778,13 @@ export const nearbyRoutes = [
     [
       "balneario-el-talar",
       "los-siete-saltos",
+      "cascada-del-aguilucho",
       "dique-piscu-yaco",
       "cascada-esmeralda",
       "chorro-san-ignacio",
       "balneario-papagayos",
-      "capilla-san-pedro-papagayos"
+      "capilla-san-pedro-papagayos",
+      "arroyo-papagayos"
     ],
     [
       [
@@ -1686,7 +1840,9 @@ export const nearbyRoutes = [
     "pasos-malos",
     [
       "arroyo-pasos-malos",
-      "cascada-olvidada"
+      "cascada-olvidada",
+      "mirador-penon-colorado",
+      "mirador-cabeza-del-indio"
     ],
     [
       [

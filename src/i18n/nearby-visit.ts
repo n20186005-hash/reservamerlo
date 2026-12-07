@@ -1,4 +1,92 @@
 export const visitDetails = {
+  "mirador-penon-colorado": [
+    [
+      "Subí a pie por el ripio, hacé una pausa junto al monolito y bajá por el mismo camino.",
+      "¿Hay que caminar para llegar a la vista?",
+      "Sí. El acceso final es empinado y de ripio. Usá calzado con suela de buen agarre."
+    ],
+    [
+      "Walk up the gravel path, pause beside the stone marker and descend the same way.",
+      "Do I have to walk to reach the view?",
+      "Yes. The final approach is steep and gravelly. Wear shoes with good grip."
+    ],
+    [
+      "步行上碎石坡，在石碑旁停留观景，然后原路下山。",
+      "到观景点需要走路吗？",
+      "需要。最后一段坡陡且有碎石，建议穿防滑鞋。"
+    ],
+    [
+      "Sali a piedi sulla ghiaia, fermati al cippo e scendi dalla stessa parte.",
+      "Bisogna camminare per arrivare al panorama?",
+      "Sì. L’ultimo tratto è ripido e ghiaioso. Indossa scarpe con una buona presa."
+    ]
+  ],
+  "mirador-cabeza-del-indio": [
+    [
+      "Tomá el desvío señalizado, ubicá el patio y consultá el acceso a la torre antes de subir.",
+      "¿Dónde está el mirador?",
+      "La torre está dentro del complejo gastronómico, al final del desvío señalizado."
+    ],
+    [
+      "Take the signed turn, find the courtyard and ask about tower access before climbing.",
+      "Where is the viewpoint?",
+      "The tower is inside the dining complex at the end of the signed turnoff."
+    ],
+    [
+      "按标牌转入支路，找到庭院，问清观景塔的通行安排后再上楼。",
+      "观景塔具体在哪里？",
+      "它在餐饮园区内，沿有指示牌的支路走到底即可到达。"
+    ],
+    [
+      "Prendi la deviazione segnalata, trova il cortile e chiedi dell’accesso alla torre prima di salire.",
+      "Dove si trova il belvedere?",
+      "La torre è nel complesso del ristorante, alla fine della deviazione segnalata."
+    ]
+  ],
+  "cascada-del-aguilucho": [
+    [
+      "Reunite con el guía, seguí los pasos que indique en el cauce y regresá con el grupo.",
+      "¿El acceso es apto para un paseo sin guía?",
+      "El municipio indica que la excursión se hace con guía habilitado."
+    ],
+    [
+      "Meet your guide, follow the crossings they point out and return with the group.",
+      "Can I walk there on my own?",
+      "The municipality says to take this hike with a licensed guide."
+    ],
+    [
+      "与向导会合，按指示通过溪床路段，再随队返回。",
+      "可以不跟向导自己走吗？",
+      "洛斯莫列斯镇政府规定这段徒步需由持证向导带领。"
+    ],
+    [
+      "Incontra la guida, segui i passaggi che indica e rientra con il gruppo.",
+      "Si può andare senza guida?",
+      "Il comune indica che l’escursione si fa con una guida abilitata."
+    ]
+  ],
+  "arroyo-papagayos": [
+    [
+      "Llegá al balneario natural, elegí uno de los recorridos y regresá por el acceso. Si el cauce viene crecido, quedate fuera del agua.",
+      "¿La entrada es la del camping municipal?",
+      "Para el arroyo, cruzá el puente de la RP 1 y tomá el desvío hacia el este."
+    ],
+    [
+      "Reach the natural swimming area, choose one of the walks and return by the access road. Stay out of the water when the stream is high.",
+      "Is this the municipal campsite entrance?",
+      "For the stream, cross the bridge on RP 1 and take the turn east."
+    ],
+    [
+      "抵达天然浴场后选一条步道，走完由入口返回。溪水上涨时留在岸上。",
+      "这里从市立营地进吗？",
+      "去溪谷要沿 1 号省道过溪桥，然后转入向东的支路。"
+    ],
+    [
+      "Raggiungi il balneario naturale, scegli un percorso e torna dall’accesso. Se il torrente è in piena, resta fuori dall’acqua.",
+      "L’ingresso è quello del campeggio comunale?",
+      "Per il torrente attraversa il ponte sulla RP 1 e prendi la deviazione verso est."
+    ]
+  ],
   "parque-yucat": [
     [
       "Entrá por Laurel 398, empezá con la cartelería o la audioguía por QR y recorré las escenas del sendero a tu ritmo.",
@@ -984,6 +1072,18 @@ export const placeManagement = {
 } as const;
 
 export const accessNotes = {
+  "cascada-del-aguilucho": [
+    "Coordiná con un guía habilitado a través de Turismo de Los Molles.",
+    "Arrange a licensed guide through Los Molles Tourism.",
+    "可通过洛斯莫列斯旅游部门联系持证向导。",
+    "Organizza l’escursione con una guida abilitata tramite l’ufficio turistico di Los Molles."
+  ],
+  "mirador-cabeza-del-indio": [
+    "Consultá al personal del complejo por el acceso a la torre.",
+    "Ask the complex staff about access to the tower.",
+    "观景塔通行安排可向园区工作人员咨询。",
+    "Chiedi al personale del complesso come accedere alla torre."
+  ],
   "los-siete-saltos": [
     "Coordiná con un guía habilitado a través de Turismo de Los Molles.",
     "Arrange the outing with a licensed guide through Los Molles Tourism.",
@@ -1056,6 +1156,30 @@ export const managementLabels = {
 } as const;
 
 export const photoSpots = {
+  "mirador-penon-colorado": [
+    "Desde el monolito, encuadrá las casas de Chumamaya abajo y el valle al fondo.",
+    "From the stone marker, frame the houses of Chumamaya below and the valley beyond.",
+    "从石碑旁把下方的丘马马亚房屋与远处河谷拍进同一画面。",
+    "Dal cippo inquadra le case di Chumamaya in basso e la valle sullo sfondo."
+  ],
+  "mirador-cabeza-del-indio": [
+    "Encuadrá la torre desde el patio, con la piedra y la madera en primer plano.",
+    "Photograph the tower from the courtyard with stone and timber in the foreground.",
+    "从庭院拍观景塔，可以用石墙和木构件作前景。",
+    "Fotografa la torre dal cortile, con pietra e legno in primo piano."
+  ],
+  "cascada-del-aguilucho": [
+    "Desde donde indique el guía, encuadrá el agua sobre los escalones de roca.",
+    "From the spot your guide selects, frame the water spilling over the ledges.",
+    "站在向导指示的位置，拍下水流跌过岩阶的画面。",
+    "Dal punto indicato dalla guida inquadra l’acqua che scende sui gradoni di roccia."
+  ],
+  "arroyo-papagayos": [
+    "Desde la orilla firme, incluí el agua y ambas paredes de la quebrada.",
+    "From solid ground on the bank, frame the water with both sides of the gorge.",
+    "站在稳固的岸边，把水面和两侧峡谷岩壁放进同一画面。",
+    "Da un punto stabile sulla riva, inquadra l’acqua e le due pareti della gola."
+  ],
   "parque-yucat": [
     "Fotografiá el acceso con sus barandas blancas. En el sendero, incluí la vegetación del lugar alrededor de una de las viviendas recreadas.",
     "Photograph the entrance with its white railings. On the trail, frame one of the recreated homes with the surrounding vegetation.",
@@ -1299,6 +1423,30 @@ export const photoSpots = {
 } as const;
 
 export const additionalPlaceNames = {
+  "mirador-penon-colorado": [
+    "Mirador del Peñón Colorado",
+    "Peñón Colorado Viewpoint",
+    "红岩观景台",
+    "Belvedere del Peñón Colorado"
+  ],
+  "mirador-cabeza-del-indio": [
+    "Mirador Cabeza del Indio",
+    "Cabeza del Indio Viewpoint",
+    "印第安人头像观景台",
+    "Belvedere Cabeza del Indio"
+  ],
+  "cascada-del-aguilucho": [
+    "Cascada del Aguilucho",
+    "Aguilucho Waterfall",
+    "阿吉卢乔瀑布",
+    "Cascata dell’Aguilucho"
+  ],
+  "arroyo-papagayos": [
+    "Arroyo Papagayos",
+    "Papagayos Stream",
+    "帕帕加约斯溪",
+    "Torrente Papagayos"
+  ],
   "parque-yucat": [
     "Parque Temático Yucat",
     "Yucat Theme Park",
@@ -1356,6 +1504,10 @@ export const additionalPlaceNames = {
 } as const;
 
 export const photoSources = {
+  "mirador-penon-colorado": "https://tn.com.ar/turismo/2024/09/23/senderismo-en-primavera-el-sorprendente-circuito-con-vistas-y-sonidos-encantadores/",
+  "mirador-cabeza-del-indio": "https://leerdelviaje.com/2019/10/23/merlo-san-luis/",
+  "cascada-del-aguilucho": "https://es.wikiloc.com/rutas-senderismo/los-molles-cascada-del-aguilucho-21100534",
+  "arroyo-papagayos": "https://visitarsanluis.com/blog/post/arroyo-papagayos",
   "parque-yucat": "https://agenciasanluis.com/2022/06/18/795857-yucat-una-experiencia-inolvidable-para-los-turistas-que-visiten-villa-de-merlo/",
   "los-siete-saltos": "https://www.infomerlo.com/noticias/2026/01/12/51470-los-siete-saltos-un-espectaculo-natural-que-brilla-tras-las-lluvias-en-los-molles",
   "balneario-papagayos": "https://visitarsanluis.com/blog/post/balneario-y-camping-municipal-de-papagayos",
@@ -1368,6 +1520,7 @@ export const photoSources = {
 } as const;
 
 export const officialMaps = {
+  "mirador-penon-colorado": "https://www.google.com/maps?cid=5791106671648760417",
   "mirador-del-tala-caido": "https://maps.app.goo.gl/RPxbJX4M8DPW5d8M6",
   "mogote-bayo": "https://maps.app.goo.gl/shwaSRKBMVzc1Lvw7",
   "mirador-del-sol": "https://maps.app.goo.gl/T2GCThCPPwPTLKHn9",
@@ -1422,6 +1575,8 @@ const googleTravelSnapshot = {
 export const placeRatings: Partial<Record<string, readonly [number, number]>> = {
   'salto-del-tabaquillo': [4.7, 258],
   'parque-yucat': [4.6, 2480],
+  'mirador-penon-colorado': [4.4, 1058],
+  'mirador-cabeza-del-indio': [4.4, 5316],
   'mogote-bayo': [4.7, 123],
   'casa-del-poeta-aguero': [4.7, 2045],
   'viejo-molino': [4.2, 1568],

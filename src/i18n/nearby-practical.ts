@@ -6,6 +6,10 @@ type Localized = Record<Locale, string>;
 type Kind = 'reserve' | 'museum' | 'chapel' | 'beach' | 'waterfall' | 'viewpoint' | 'public' | 'studio';
 
 export const placeKinds: Record<PlaceId, Kind> = {
+  "mirador-penon-colorado": "viewpoint",
+  "mirador-cabeza-del-indio": "viewpoint",
+  "cascada-del-aguilucho": "waterfall",
+  "arroyo-papagayos": "reserve",
   "parque-yucat": "museum",
   "los-siete-saltos": "waterfall",
   "balneario-papagayos": "beach",
@@ -487,6 +491,30 @@ export const venueDetails: Partial<Record<PlaceId, { hours?: Localized; costs?: 
 };
 
 export const localHighlights = {
+  "mirador-penon-colorado": [
+    "En el suelo arcilloso crecen chilcas. Desde la cima, seguí con la vista el cauce del arroyo El Tigre entre las laderas.",
+    "Chilca shrubs grow on the clay soil. From the top, follow El Tigre stream with your eyes as it cuts between the slopes.",
+    "黏土上长着奇尔卡灌木。到山顶后，可以顺着埃尔蒂格雷溪观察它如何从山坡之间流过。",
+    "Sull’argilla crescono arbusti di chilca. Dalla cima segui con lo sguardo il torrente El Tigre fra i pendii."
+  ],
+  "mirador-cabeza-del-indio": [
+    "El nombre alude al perfil de una formación de la sierra. Mirá el conjunto de troncos, piedra y techos de caña y paja alrededor del patio.",
+    "The name refers to the profile of a rock formation in the hills. Look for the logs, stone and reed-and-thatch roofs around the courtyard.",
+    "名称来自山中一处岩体的轮廓。庭院周围可以看到原木、石墙以及芦苇和茅草屋顶。",
+    "Il nome richiama il profilo di una formazione rocciosa. Intorno al cortile osserva tronchi, pietra e tetti di canne e paglia."
+  ],
+  "cascada-del-aguilucho": [
+    "El cauce y las piedras forman parte del recorrido; cerca del salto se ve cómo el agua se abre paso entre las paredes rocosas.",
+    "The streambed and rocks are part of the route. Near the falls you can see how the water passes between the rock walls.",
+    "溪床和岩石是徒步的一部分。到瀑布附近时，可以看见水流从岩壁之间穿过。",
+    "Il letto del torrente e le rocce fanno parte del percorso. Vicino alla cascata si vede l’acqua farsi strada fra le pareti rocciose."
+  ],
+  "arroyo-papagayos": [
+    "En las partes angostas, las paredes de roca enmarcan los pozones. Observá el cambio entre el cauce principal y el afluente en Corralito.",
+    "Rock walls frame pools where the gorge narrows. Look for the change from the main stream to the tributary on the Corralito route.",
+    "溪谷收窄处，两边的岩壁围出水潭。走科拉利托路线时，可以留意主溪与支流的地貌变化。",
+    "Nei tratti stretti, le pareti rocciose incorniciano le pozze. Osserva il passaggio dal torrente principale all’affluente lungo il circuito Corralito."
+  ],
   "parque-yucat": [
     "Compará las viviendas recreadas y las escenas de molienda. La muestra presenta una interpretación de la vida comechingona del siglo XVI mediante ambientaciones contemporáneas.",
     "Compare the recreated houses and grinding scenes. The displays interpret 16th-century Comechingón life through modern reconstructions.",
