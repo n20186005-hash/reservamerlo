@@ -1350,6 +1350,158 @@ export const places = [
         "Dalla vecchia autostazione di Merlo prendi l’autobus El Merlino con la scritta Rincón, che passa davanti al santuario."
       ]
     ]
+  ],
+  [
+    "parque-yucat",
+    "Yucat Parque Temático",
+    "Laurel 398, Cerro de Oro, Villa de Merlo, San Luis",
+    "/nearby/yucat.jpg",
+    "https://www.yucatparquetematico.com.ar/",
+    "Yucat Parque Temático",
+    [
+      [
+        "Un paseo por una aldea comechingona recreada",
+        "En Cerro de Oro, seguí un sendero al aire libre entre escenas a escala real. Las viviendas recreadas y los objetos cotidianos ayudan a imaginar cómo se organizaba la vida en una aldea serrana hacia 1550.",
+        "Fotografiá el acceso con sus barandas blancas. En el sendero, incluí la vegetación del lugar alrededor de una de las viviendas recreadas.",
+        "",
+        "Desde el centro de Merlo, dirigite a Cerro de Oro y buscá la entrada en Laurel 398."
+      ],
+      [
+        "A walk through a recreated Comechingón village",
+        "Follow an outdoor trail past life-size scenes in Cerro de Oro. Recreated dwellings and everyday objects show how life in a mountain village was organised around 1550.",
+        "Photograph the entrance with its white railings. On the trail, frame one of the recreated homes with the surrounding vegetation.",
+        "",
+        "From central Merlo, head to Cerro de Oro and look for the entrance at Laurel 398."
+      ],
+      [
+        "沿步道走进重建的科梅钦贡村落",
+        "在塞罗德奥罗沿露天步道走过等比例场景。重建的住宅和日常器物展示山间村落约在 1550 年的生活。",
+        "在入口拍下白色栏杆。进园后，可把重建住宅和周围植物放进同一画面。",
+        "",
+        "从梅尔洛市中心前往塞罗德奥罗，入口在劳雷尔街 398 号。"
+      ],
+      [
+        "Una passeggiata in un villaggio comechingón ricostruito",
+        "A Cerro de Oro segui un sentiero all’aperto tra scene a grandezza naturale. Le abitazioni ricostruite e gli oggetti quotidiani raccontano la vita in un villaggio di montagna intorno al 1550.",
+        "Fotografa l’ingresso con le ringhiere bianche. Sul sentiero, inquadra una delle abitazioni con la vegetazione intorno.",
+        "",
+        "Dal centro di Merlo vai a Cerro de Oro e cerca l’ingresso in Laurel 398."
+      ]
+    ]
+  ],
+  [
+    "los-siete-saltos",
+    "Los Siete Saltos",
+    "Arroyo Los Molles, Los Molles, San Luis",
+    "/nearby/siete-saltos.webp",
+    "https://visitarsanluis.com/localidad/los-molles/los-7-saltos",
+    null,
+    [
+      [
+        "Siete cascadas en la ladera de las Comechingones",
+        "El arroyo Los Molles desciende por una serie de siete saltos. Empezá por coordinar el recorrido con un guía habilitado: la subida desde El Talar es una excursión de varias horas.",
+        "Desde el punto que indique el guía, incluí distintos escalones de roca para que se vea la secuencia del agua.",
+        "",
+        "Viajá por la RP 1 hasta Los Molles y seguí el camino pavimentado a El Talar. Confirmá allí el punto de encuentro con el guía."
+      ],
+      [
+        "Seven cascades on a Comechingones hillside",
+        "The Los Molles stream tumbles down a series of seven cascades. Arrange the hike with a licensed guide first. The climb from El Talar is an outing of several hours.",
+        "From the spot your guide points out, frame several rock steps to show the sequence of falls.",
+        "",
+        "Take RP 1 to Los Molles and the paved road to El Talar. Confirm the meeting point with your guide."
+      ],
+      [
+        "科梅钦戈内斯山坡上的七道瀑布",
+        "洛斯莫列斯溪沿山坡跌落，形成七道瀑布。先与持证向导约好行程，从埃尔塔拉尔上山需要数小时。",
+        "在向导指示的位置，把不同高度的岩阶拍在一起，呈现水流逐级落下的样子。",
+        "",
+        "沿 1 号省道到洛斯莫列斯，再沿铺装道路到埃尔塔拉尔。事先确认与向导的集合地点。"
+      ],
+      [
+        "Sette cascate sul versante delle Comechingones",
+        "Il torrente Los Molles scende attraverso sette cascate. Organizza prima l’escursione con una guida abilitata. La salita da El Talar richiede diverse ore.",
+        "Dal punto indicato dalla guida, inquadra più gradoni di roccia per mostrare la successione delle cascate.",
+        "",
+        "Segui la RP 1 fino a Los Molles e la strada asfaltata per El Talar. Conferma il punto d’incontro con la guida."
+      ]
+    ]
+  ],
+  [
+    "balneario-papagayos",
+    "Balneario y Camping Municipal de Papagayos",
+    "Los Aguaribayes y Ruta Provincial 1, Papagayos, San Luis",
+    "/nearby/camping-papagayos.jpg",
+    "https://visitarsanluis.com/blog/post/balneario-y-camping-municipal-de-papagayos",
+    "Municipalidad de Papagayos",
+    [
+      [
+        "Pileta y área de picnic a la entrada del pueblo",
+        "La parada queda al llegar a Papagayos por la RP 1. El predio reúne una pileta al aire libre, mesas, asadores y canchas.",
+        "Desde el borde del sector de picnic, encuadrá la pileta con el arbolado y las sierras detrás.",
+        "",
+        "Entrá por el cruce de Los Aguaribayes y la RP 1."
+      ],
+      [
+        "An outdoor pool and picnic area at the village entrance",
+        "The stop is at the entrance to Papagayos on RP 1. The grounds have an outdoor pool, tables, barbecue grills and sports courts.",
+        "From the edge of the picnic area, frame the pool with the trees and hills behind it.",
+        "",
+        "Enter at the junction of Los Aguaribayes and RP 1."
+      ],
+      [
+        "镇口的露天泳池和野餐区",
+        "沿 1 号省道抵达帕帕加约斯时，这处休闲区就在镇口。园内有露天泳池、桌椅、烤台和运动场。",
+        "站在野餐区边缘，把泳池、树木和背后的山一起收入画面。",
+        "",
+        "从洛斯阿瓜里瓦耶斯街与 1 号省道交叉口进入。"
+      ],
+      [
+        "Piscina all’aperto e area picnic all’ingresso del paese",
+        "La sosta è all’ingresso di Papagayos sulla RP 1. Il complesso comprende una piscina all’aperto, tavoli, griglie e campi sportivi.",
+        "Dal bordo dell’area picnic inquadra la piscina con gli alberi e le colline sullo sfondo.",
+        "",
+        "Entra all’incrocio tra Los Aguaribayes e la RP 1."
+      ]
+    ]
+  ],
+  [
+    "capilla-san-pedro-papagayos",
+    "Capilla San Pedro Apóstol",
+    "Frente a Plaza Sarmiento, Papagayos, San Luis",
+    "/nearby/capilla-san-pedro.webp",
+    "https://capillasdelacosta.com.ar/papagayos/",
+    "Administración Pastoral de la Costa · Diócesis de San Luis",
+    [
+      [
+        "Una capilla de piedra frente a la plaza",
+        "Desde la Plaza Sarmiento, mirá la fachada de piedra y el campanario situado a un lado de la entrada. Es una parada breve en el centro del pueblo.",
+        "Desde la plaza, enmarcá la fachada con el campanario en el lado izquierdo de la imagen.",
+        "",
+        "Salí de la RP 1 hacia el centro de Papagayos y localizá la capilla frente a la Plaza Sarmiento."
+      ],
+      [
+        "A stone chapel facing the village square",
+        "From Plaza Sarmiento, look at the stone façade and the bell tower beside the entrance. This is a short stop in the village centre.",
+        "From the square, frame the façade with the bell tower on the left of the image.",
+        "",
+        "Leave RP 1 for central Papagayos and find the chapel opposite Plaza Sarmiento."
+      ],
+      [
+        "面对镇中心广场的石砌小堂",
+        "从萨米恩托广场望过去，可以看到石砌立面和入口侧边的钟楼。小堂位于镇中心，适合短暂停留。",
+        "从广场拍摄，把钟楼留在画面左侧，同时纳入完整立面。",
+        "",
+        "离开 1 号省道进入帕帕加约斯镇中心，小堂就在萨米恩托广场对面。"
+      ],
+      [
+        "Una cappella in pietra di fronte alla piazza",
+        "Da Plaza Sarmiento osserva la facciata in pietra e il campanile accanto all’ingresso. È una breve sosta nel centro del paese.",
+        "Dalla piazza inquadra la facciata con il campanile sulla sinistra dell’immagine.",
+        "",
+        "Lascia la RP 1 verso il centro di Papagayos e cerca la cappella di fronte a Plaza Sarmiento."
+      ]
+    ]
   ]
 ] as const;
 export const labels = {
@@ -1473,26 +1625,29 @@ export const nearbyRoutes = [
     "corredor-sur",
     [
       "balneario-el-talar",
+      "los-siete-saltos",
       "dique-piscu-yaco",
       "cascada-esmeralda",
-      "chorro-san-ignacio"
+      "chorro-san-ignacio",
+      "balneario-papagayos",
+      "capilla-san-pedro-papagayos"
     ],
     [
       [
         "Comechingones sur en auto",
-        "Tomá la RP 1 hacia Los Molles y seguí a Cortaderas para visitar el dique."
+        "Tomá la RP 1 hacia Los Molles y seguí a Cortaderas para visitar el dique. Más al sur quedan Villa Larca y Papagayos. Reservá otra franja del día para la caminata guiada a Los Siete Saltos."
       ],
       [
         "Southern Comechingones by car",
-        "Take Provincial Route 1 to Los Molles, then continue to Cortaderas for the dam."
+        "Take Provincial Route 1 to Los Molles, then continue to Cortaderas for the dam. Farther south are Villa Larca and Papagayos. Set aside a separate block of time for the guided Los Siete Saltos hike."
       ],
       [
         "科梅钦戈内斯南线自驾",
-        "沿 1 号省道先到洛斯莫列斯的埃尔塔拉尔浴场，再开往科尔塔德拉斯水坝。"
+        "沿 1 号省道先到洛斯莫列斯的埃尔塔拉尔浴场，再开往科尔塔德拉斯水坝。继续向南是比利亚拉尔卡和帕帕加约斯，七叠瀑布的向导徒步需单独留时间。"
       ],
       [
         "Comechingones meridionali in auto",
-        "Prendi la provinciale 1 verso Los Molles e prosegui per Cortaderas e la diga."
+        "Prendi la provinciale 1 verso Los Molles e prosegui per Cortaderas e la diga. Più a sud trovi Villa Larca e Papagayos. Riserva una fascia a parte per l’escursione guidata a Los Siete Saltos."
       ]
     ]
   ],
@@ -1556,24 +1711,25 @@ export const nearbyRoutes = [
     "cerro-de-oro",
     [
       "capilla-sagrada-familia",
-      "monasterio-de-belen"
+      "monasterio-de-belen",
+      "parque-yucat"
     ],
     [
       [
         "Cerro de Oro",
-        "Combiná la capilla del barrio con una visita a los espacios abiertos al público del monasterio."
+        "Combiná la capilla del barrio con una visita a los espacios abiertos al público del monasterio. Sumá Yucat si querés recorrer la recreación de la aldea comechingona."
       ],
       [
         "Cerro de Oro",
-        "Pair the neighbourhood chapel with the monastery’s public visitor areas."
+        "Pair the neighbourhood chapel with the monastery’s public visitor areas. Add Yucat to walk through the recreated Comechingón village."
       ],
       [
         "塞罗德奥罗",
-        "把社区小堂和修道院的访客区域排在一起。"
+        "把社区小堂和修道院的访客区域排在一起，也可到尤卡特走访重建的科梅钦贡村落。"
       ],
       [
         "Cerro de Oro",
-        "Abbina la cappella del quartiere agli spazi pubblici del monastero."
+        "Abbina la cappella del quartiere agli spazi pubblici del monastero. Aggiungi Yucat per visitare il villaggio comechingón ricostruito."
       ]
     ]
   ],

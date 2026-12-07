@@ -41,8 +41,17 @@ const description = visit
     zh: '在林孔德尔埃斯特保护区周边安排游览，探索梅尔洛与科梅钦戈内斯山的观景台、博物馆和溪畔步道。',
     it: 'Cosa visitare vicino alla riserva di Rincón del Este, tra belvedere, torrenti, musei e passeggiate a Villa de Merlo e nelle Comechingones.',
   }[locale];
-const reviewMap = place ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place[1] + ', ' + place[2])}` : '';
+const isSieteSaltos = place?.[0] === 'los-siete-saltos';
+const mapQuery = isSieteSaltos ? 'Los 7 Saltos, Los Molles, San Luis, Argentina' : place && `${place[1]}, ${place[2]}`;
+const reviewMap = mapQuery ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mapQuery)}` : '';
 const map = place ? (officialMaps[place[0] as keyof typeof officialMaps] ?? reviewMap) : '';
+const trailhead = isSieteSaltos ? officialMaps['balneario-el-talar'] : null;
+const trailheadLabel = {
+  es: 'Punto de partida en El Talar',
+  en: 'Trail start at El Talar',
+  zh: '徒步起点：埃尔塔拉尔',
+  it: 'Partenza del sentiero a El Talar',
+}[locale];
 const routes = nearbyRoutes.map(([id, slugs, translations]) => ({
   id,
   title: translations[languageIndex][0],
@@ -120,7 +129,7 @@ const breadcrumb = [{ name: nearby, url: directory }, ...(place ? [{ name: title
           <dl class="attraction-facts">
             <dt>{typeLabel}</dt><dd>{practical.kind}</dd>
             <dt>{location}</dt><dd>{place[2]}</dd>
-            <dt>{startingPoint}</dt><dd><a href={map}>{title}</a></dd>
+            <dt>{startingPoint}</dt><dd><a href={trailhead ?? map}>{trailhead ? trailheadLabel : title}</a></dd>
             {currentRoute && <><dt>{circuit}</dt><dd><a href={`${directory}#${currentRoute.id}`}>{currentRoute.title}</a></dd></>}
             <dt>{hours}</dt><dd><a href="#visit-hours">{venue?.hours ? venue.hours[locale] : opening}</a></dd>
           </dl>
@@ -154,7 +163,7 @@ const breadcrumb = [{ name: nearby, url: directory }, ...(place ? [{ name: title
         <section aria-labelledby="visit-route">
           <h2 id="visit-route">{routeHeading}</h2>
           <ol class="attraction-steps">
-            <li><a href={map}>{mapStart}</a></li>
+            <li><a href={trailhead ?? map}>{trailhead ? trailheadLabel : mapStart}</a></li>
             <li>{detail[0]}</li>
             {currentRoute?.id !== 'otras-excursiones' && followingStops[0] && <li><a href={`${directory}${followingStops[0][0]}/`}>{displayName(followingStops[0])}</a></li>}
           </ol>
@@ -187,6 +196,7 @@ const breadcrumb = [{ name: nearby, url: directory }, ...(place ? [{ name: title
           <h2 id="visit-map">{mapGuide}</h2>
           <address>{title} · {place[2]}</address>
           <p><a href={map}>{openMap}</a></p>
+          {trailhead && <p><a href={trailhead}>{trailheadLabel}</a></p>}
         </section>
 
         <section class="attraction-faq" aria-labelledby="visit-faq">

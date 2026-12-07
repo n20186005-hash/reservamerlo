@@ -6,6 +6,10 @@ type Localized = Record<Locale, string>;
 type Kind = 'reserve' | 'museum' | 'chapel' | 'beach' | 'waterfall' | 'viewpoint' | 'public' | 'studio';
 
 export const placeKinds: Record<PlaceId, Kind> = {
+  "parque-yucat": "museum",
+  "los-siete-saltos": "waterfall",
+  "balneario-papagayos": "beach",
+  "capilla-san-pedro-papagayos": "chapel",
   "mirador-del-tala-caido": "viewpoint",
   "salto-del-tabaquillo": "waterfall",
   "biblioteca-leopoldo-lugones": "museum",
@@ -333,6 +337,30 @@ export const practicalLabels = {
 } as const;
 
 export const venueDetails: Partial<Record<PlaceId, { hours?: Localized; costs?: Localized; source: string }>> = {
+  "parque-yucat": {
+    "hours": {
+      "es": "De marzo a diciembre, jueves a sábado de 10:00 a 17:30. En enero y febrero, todos los días de 10:00 a 13:00 y de 17:00 a 20:30. Cierra cuando llueve.",
+      "en": "March to December, Thursday to Saturday from 10:00 to 17:30. January and February, daily from 10:00 to 13:00 and 17:00 to 20:30. Closed in rain.",
+      "zh": "3–12 月周四至周六 10:00–17:30，1–2 月每天 10:00–13:00、17:00–20:30。下雨时闭园。",
+      "it": "Da marzo a dicembre, da giovedì a sabato, 10:00–17:30. A gennaio e febbraio tutti i giorni, 10:00–13:00 e 17:00–20:30. Chiuso in caso di pioggia."
+    },
+    "source": "https://www.yucatparquetematico.com.ar/"
+  },
+  "los-siete-saltos": {
+    "hours": {
+      "es": "Acordá hora de salida y regreso con un guía habilitado.",
+      "en": "Agree a departure and return time with a licensed guide.",
+      "zh": "与持证向导约定出发和返回时间。",
+      "it": "Concorda l’orario di partenza e rientro con una guida abilitata."
+    },
+    "costs": {
+      "es": "Pedí al guía el precio y consultá qué incluye la excursión.",
+      "en": "Ask the guide for the price and what is included.",
+      "zh": "向向导询问费用及所含服务。",
+      "it": "Chiedi alla guida il prezzo e i servizi inclusi."
+    },
+    "source": "https://losmolles.gob.ar/que-hacer-en-los-molles/"
+  },
   'mirador-del-tala-caido': {
     costs: { es: 'Acceso gratuito.', en: 'Free admission.', zh: '免费开放。', it: 'Ingresso gratuito.' },
     source: 'https://villademerlo.tur.ar/como-moverse-en-la-ciudad/vehiculo-propio/',
@@ -459,6 +487,30 @@ export const venueDetails: Partial<Record<PlaceId, { hours?: Localized; costs?: 
 };
 
 export const localHighlights = {
+  "parque-yucat": [
+    "Compará las viviendas recreadas y las escenas de molienda. La muestra presenta una interpretación de la vida comechingona del siglo XVI mediante ambientaciones contemporáneas.",
+    "Compare the recreated houses and grinding scenes. The displays interpret 16th-century Comechingón life through modern reconstructions.",
+    "对照不同住宅和谷物研磨场景。这些现代复原展示了 16 世纪科梅钦贡人的生活。",
+    "Confronta le abitazioni e le scene di macinazione. Le installazioni contemporanee interpretano la vita comechingón del Cinquecento."
+  ],
+  "los-siete-saltos": [
+    "A medida que subís, cambia la vista del cauce. Los escalones de roca separan las caídas, que se destacan especialmente tras las lluvias.",
+    "The view of the stream changes as you climb. Rock steps separate the falls, which stand out especially after rain.",
+    "上山时可以从不同高度观察溪水。岩阶将落差分成数段，雨后瀑布在山坡上格外显眼。",
+    "Durante la salita cambia la prospettiva sul torrente. I gradoni di roccia separano le cascate, particolarmente visibili dopo la pioggia."
+  ],
+  "balneario-papagayos": [
+    "Las mesas y asadores permiten hacer una pausa en la ruta. Para pasar la noche, consultá las condiciones del camping por separado.",
+    "The tables and grills make this a place to break up the drive. Ask separately about campsite conditions if you plan to stay overnight.",
+    "带桌椅和烤台的区域适合在自驾途中歇脚。打算过夜时，请另向营地询问入住条件。",
+    "Tavoli e griglie sono comodi per una pausa durante il viaggio. Per pernottare chiedi a parte le condizioni del campeggio."
+  ],
+  "capilla-san-pedro-papagayos": [
+    "Los vecinos eligieron a San Pedro como patrono en 1954. La fachada y el campanario permiten reconocer la capilla desde la plaza.",
+    "Residents chose St Peter as their patron in 1954. The façade and bell tower make the chapel easy to spot from the square.",
+    "当地居民于 1954 年选定圣伯多禄为主保。站在广场上，可凭石砌立面和钟楼认出小堂。",
+    "Gli abitanti scelsero san Pietro come patrono nel 1954. La facciata e il campanile rendono la cappella riconoscibile dalla piazza."
+  ],
   "mirador-del-tala-caido": [
     "El tala inclinado que da nombre al mirador es un árbol nativo. Mirá cómo el paisaje cambia del monte del primer plano a las parcelas del valle.",
     "The leaning tala tree that gives the viewpoint its name is a native species. Watch the landscape shift from the scrub in the foreground to the fields on the valley floor.",

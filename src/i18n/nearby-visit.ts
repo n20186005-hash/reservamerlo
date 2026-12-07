@@ -1,4 +1,92 @@
 export const visitDetails = {
+  "parque-yucat": [
+    [
+      "Entrá por Laurel 398, empezá con la cartelería o la audioguía por QR y recorré las escenas del sendero a tu ritmo.",
+      "¿Puedo ir con silla de ruedas?",
+      "El parque informa que tiene rampas, estacionamiento reservado y sanitarios adaptados."
+    ],
+    [
+      "Enter at Laurel 398, start with the signs or QR audio guide and explore the trail at your own pace.",
+      "Can I visit in a wheelchair?",
+      "The park lists ramps, reserved parking and accessible toilets."
+    ],
+    [
+      "从劳雷尔街 398 号进入，先看导览牌或扫码听语音，再按自己的节奏走完步道。",
+      "轮椅可以进园吗？",
+      "园方列有坡道、专用停车位和无障碍卫生间。"
+    ],
+    [
+      "Entra da Laurel 398, consulta i pannelli o l’audioguida via QR e segui il percorso al tuo ritmo.",
+      "Il parco è accessibile in sedia a rotelle?",
+      "Il parco indica rampe, parcheggi riservati e servizi igienici accessibili."
+    ]
+  ],
+  "los-siete-saltos": [
+    [
+      "Reunite con el guía en El Talar, ascendé por la cuesta hacia los saltos y volvé al punto acordado con el grupo.",
+      "¿Dónde empieza la caminata?",
+      "El punto de partida es el complejo El Talar. El marcador de las cascadas muestra el destino de la excursión."
+    ],
+    [
+      "Meet your guide at El Talar, climb towards the falls and return with the group to the agreed point.",
+      "Where does the walk start?",
+      "The starting point is the El Talar complex. The waterfall pin shows the destination of the hike."
+    ],
+    [
+      "在埃尔塔拉尔与向导会合，沿山坡走到瀑布，再随队回到约定地点。",
+      "徒步从哪里开始？",
+      "起点是埃尔塔拉尔休闲区。瀑布点位标的是徒步目的地。"
+    ],
+    [
+      "Incontra la guida a El Talar, sali verso le cascate e torna con il gruppo al punto concordato.",
+      "Da dove parte il percorso?",
+      "La partenza è al complesso El Talar. Il segnaposto delle cascate indica la meta dell’escursione."
+    ]
+  ],
+  "balneario-papagayos": [
+    [
+      "Ubicá primero el sector de mesas, recorré las instalaciones y preguntá en el acceso por la pileta o el camping.",
+      "¿Dónde puedo almorzar en el predio?",
+      "El sector de picnic tiene mesas, bancos y asadores."
+    ],
+    [
+      "Find the picnic tables first, look around the grounds and ask at the entrance about swimming or camping.",
+      "Where can I have lunch on the grounds?",
+      "The picnic area has tables, benches and barbecue grills."
+    ],
+    [
+      "先找到野餐桌，再看看园区设施，并在入口询问泳池或露营安排。",
+      "园内哪里可以吃午餐？",
+      "野餐区设有桌子、长椅和烤台。"
+    ],
+    [
+      "Individua prima i tavoli, fai un giro del complesso e chiedi all’ingresso come accedere alla piscina o al campeggio.",
+      "Dove posso pranzare nel complesso?",
+      "L’area picnic ha tavoli, panchine e griglie."
+    ]
+  ],
+  "capilla-san-pedro-papagayos": [
+    [
+      "Empezá en la plaza, cruzá hacia la fachada y entrá en silencio si el templo está abierto.",
+      "¿A qué hora se celebra la misa?",
+      "La administración pastoral publica misa los sábados a las 18:00."
+    ],
+    [
+      "Start in the square, cross to the façade and enter quietly if the chapel is open.",
+      "When is Mass held?",
+      "The pastoral administration lists Mass on Saturdays at 18:00."
+    ],
+    [
+      "从广场出发，走到小堂正面。开放时可以安静入内。",
+      "弥撒什么时候举行？",
+      "牧灵管理处公布的弥撒时间为周六 18:00。"
+    ],
+    [
+      "Comincia dalla piazza, raggiungi la facciata ed entra in silenzio se la cappella è aperta.",
+      "Quando si celebra la messa?",
+      "L’amministrazione pastorale indica la messa il sabato alle 18:00."
+    ]
+  ],
   "mirador-del-tala-caido": [
     [
       "Después de mirar el valle desde el cartel, buscá el inicio señalizado del sendero de la Vieja Calera si querés alargar la parada.",
@@ -845,6 +933,18 @@ export const detailLabels = {
 } as const;
 
 export const placeManagement = {
+  "parque-yucat": [
+    "Yucat Parque Temático",
+    "https://www.yucatparquetematico.com.ar/"
+  ],
+  "balneario-papagayos": [
+    "Municipalidad de Papagayos",
+    "https://visitarsanluis.com/blog/post/balneario-y-camping-municipal-de-papagayos"
+  ],
+  "capilla-san-pedro-papagayos": [
+    "Administración Pastoral de la Costa · Diócesis de San Luis",
+    "https://capillasdelacosta.com.ar/papagayos/"
+  ],
   "biblioteca-leopoldo-lugones": [
     "Biblioteca Popular Leopoldo Lugones",
     "https://noticiasvillademerlo.com/la-biblioteca-popular-lugones-celebra-30-anos-de-historia-en-piedra-blanca/"
@@ -884,6 +984,12 @@ export const placeManagement = {
 } as const;
 
 export const accessNotes = {
+  "los-siete-saltos": [
+    "Coordiná con un guía habilitado a través de Turismo de Los Molles.",
+    "Arrange the outing with a licensed guide through Los Molles Tourism.",
+    "可通过洛斯莫列斯旅游部门联系持证向导。",
+    "Organizza la visita con una guida abilitata tramite l’ufficio turistico di Los Molles."
+  ],
   "salto-del-tabaquillo": [
     "Coordiná la salida con un guía habilitado y consultá a Turismo de Merlo por el acceso.",
     "Arrange the hike with a licensed guide and consult Merlo Tourism about access.",
@@ -950,6 +1056,30 @@ export const managementLabels = {
 } as const;
 
 export const photoSpots = {
+  "parque-yucat": [
+    "Fotografiá el acceso con sus barandas blancas. En el sendero, incluí la vegetación del lugar alrededor de una de las viviendas recreadas.",
+    "Photograph the entrance with its white railings. On the trail, frame one of the recreated homes with the surrounding vegetation.",
+    "在入口拍下白色栏杆。进园后，可把重建住宅和周围植物放进同一画面。",
+    "Fotografa l’ingresso con le ringhiere bianche. Sul sentiero, inquadra una delle abitazioni con la vegetazione intorno."
+  ],
+  "los-siete-saltos": [
+    "Desde el punto que indique el guía, incluí distintos escalones de roca para que se vea la secuencia del agua.",
+    "From the spot your guide points out, frame several rock steps to show the sequence of falls.",
+    "在向导指示的位置，把不同高度的岩阶拍在一起，呈现水流逐级落下的样子。",
+    "Dal punto indicato dalla guida, inquadra più gradoni di roccia per mostrare la successione delle cascate."
+  ],
+  "balneario-papagayos": [
+    "Desde el borde del sector de picnic, encuadrá la pileta con el arbolado y las sierras detrás.",
+    "From the edge of the picnic area, frame the pool with the trees and hills behind it.",
+    "站在野餐区边缘，把泳池、树木和背后的山一起收入画面。",
+    "Dal bordo dell’area picnic inquadra la piscina con gli alberi e le colline sullo sfondo."
+  ],
+  "capilla-san-pedro-papagayos": [
+    "Desde la plaza, enmarcá la fachada con el campanario en el lado izquierdo de la imagen.",
+    "From the square, frame the façade with the bell tower on the left of the image.",
+    "从广场拍摄，把钟楼留在画面左侧，同时纳入完整立面。",
+    "Dalla piazza inquadra la facciata con il campanile sulla sinistra dell’immagine."
+  ],
   "mirador-del-tala-caido": [
     "Desde la plataforma, encuadrá el cartel abajo y dejá espacio para el valle detrás.",
     "From the platform, frame the sign low in the shot with plenty of room for the valley behind it.",
@@ -1169,6 +1299,30 @@ export const photoSpots = {
 } as const;
 
 export const additionalPlaceNames = {
+  "parque-yucat": [
+    "Parque Temático Yucat",
+    "Yucat Theme Park",
+    "尤卡特主题公园",
+    "Parco tematico Yucat"
+  ],
+  "los-siete-saltos": [
+    "Los Siete Saltos",
+    "Los Siete Saltos Waterfalls",
+    "七叠瀑布",
+    "Cascate Los Siete Saltos"
+  ],
+  "balneario-papagayos": [
+    "Balneario y Camping Municipal de Papagayos",
+    "Papagayos Municipal Pool and Campsite",
+    "帕帕加约斯市立泳池与营地",
+    "Piscina e campeggio comunale di Papagayos"
+  ],
+  "capilla-san-pedro-papagayos": [
+    "Capilla San Pedro Apóstol de Papagayos",
+    "St Peter the Apostle Chapel in Papagayos",
+    "帕帕加约斯圣伯多禄小堂",
+    "Cappella di San Pietro Apostolo a Papagayos"
+  ],
   "mirador-del-tala-caido": [
     "Mirador del Tala Caído",
     "Tala Caído Viewpoint",
@@ -1202,6 +1356,10 @@ export const additionalPlaceNames = {
 } as const;
 
 export const photoSources = {
+  "parque-yucat": "https://agenciasanluis.com/2022/06/18/795857-yucat-una-experiencia-inolvidable-para-los-turistas-que-visiten-villa-de-merlo/",
+  "los-siete-saltos": "https://www.infomerlo.com/noticias/2026/01/12/51470-los-siete-saltos-un-espectaculo-natural-que-brilla-tras-las-lluvias-en-los-molles",
+  "balneario-papagayos": "https://visitarsanluis.com/blog/post/balneario-y-camping-municipal-de-papagayos",
+  "capilla-san-pedro-papagayos": "https://capillasdelacosta.com.ar/papagayos/",
   "mirador-del-tala-caido": "https://visitarsanluis.com/blog/post/mirador-del-tala-caido-sacate-una-foto-en-merlo",
   "salto-del-tabaquillo": "https://www.tur.com/merlo-174/trekking-al-salto-del-tabaquillo-desde-merlo-2626",
   "biblioteca-leopoldo-lugones": "https://noticiasvillademerlo.com/la-biblioteca-popular-lugones-celebra-30-anos-de-historia-en-piedra-blanca/",
@@ -1263,6 +1421,7 @@ const googleTravelSnapshot = {
 
 export const placeRatings: Partial<Record<string, readonly [number, number]>> = {
   'salto-del-tabaquillo': [4.7, 258],
+  'parque-yucat': [4.6, 2480],
   'mogote-bayo': [4.7, 123],
   'casa-del-poeta-aguero': [4.7, 2045],
   'viejo-molino': [4.2, 1568],
