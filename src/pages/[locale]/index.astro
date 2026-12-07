@@ -1,5 +1,8 @@
 ---
 import { labels as nearbyLabels, places as nearbyPlaces } from '../../i18n/nearby';
+import { locales } from '../../i18n/config';
+import { nearbyEditorial } from '../../i18n/nearby-editorial';
+import { additionalPlaceNames } from '../../i18n/nearby-visit';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { translations, type Locale } from '../../i18n/translations';
 import { getSeo } from '../../lib/seo';
@@ -11,6 +14,8 @@ export function getStaticPaths() {
 
 const { locale } = Astro.params as { locale: Locale };
 const t = translations[locale];
+const nearbyLanguage = locales.indexOf(locale);
+const nearbyHighlights = nearbyPlaces.filter(([slug]) => Object.hasOwn(nearbyEditorial, slug));
 const seo = getSeo(locale);
 const MAPS_URL = 'https://maps.app.goo.gl/cUvY92vJJYcx1b9n7';
 const GALLERY_PLAN = [
@@ -1172,6 +1177,13 @@ const extra = PAGE_ENHANCEMENTS[locale];
             </a>
           ))}
         </div>
+        <nav aria-label={nearbyLabels[locale][0]} class="quick-links-grid" style="margin-bottom:2rem;">
+          {nearbyHighlights.map(([slug, name]) => (
+            <a class="quick-link-card" href={`/${locale}/alrededores/${slug}/`}>
+              <span class="quick-link-title">{additionalPlaceNames[slug as keyof typeof additionalPlaceNames]?.[nearbyLanguage] ?? name}</span>
+            </a>
+          ))}
+        </nav>
         <div style="display:grid;gap:1.5rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));">
           {
             t.reviews.nearbyItems.map((item: any) => (
